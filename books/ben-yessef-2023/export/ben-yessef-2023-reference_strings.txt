@@ -1,294 +1,1340 @@
-93 work(s) from 107 reference string(s), each work once, as extracted (unresolved, unformatted)
+392 work(s) from 555 reference string(s), each work once, as extracted (unresolved, unformatted)
 
-1. J. Elliott (citando Juan de Solórzano Pereira), A Europe, cit., pp. 52-53.
-   – PDF page 1, footnote 3: J. Elliott (citando Juan de Solórzano Pereira), A Europe, cit., pp. 52-53.
+1. C. Álvarez Nogal, El banquero real. Bartolomé Spinola y Felipe IV, Madrid, Turner Noema, 2022, pp. 21-24
+   – PDF page 12, footnote 1: C. Álvarez Nogal, El banquero real. Bartolomé Spinola y Felipe IV, Madrid, Turner Noema, 2022, pp. 21-24
+   – PDF page 12, footnote 1: Id., La demanda de juros en Castilla durante la Edad Moderna: los juros de alcabalas de Murcia, in «Studia Historica. Historia Moderna», 32, 2010, pp. 47-82
+   – PDF page 12, footnote 1: Id., Oferta y demanda de deuda pública en Castilla
+   – PDF page 156, footnote 82: C. Álvarez Nogal, El banquero real. Bartolomé Spínola y Felipe IV, Madrid, Turner Noema, 2022
 
-2. C. Tilly, Coercion, Capital and European States: AD 990 – 1992, Cambridge, Basil Blackwell, 1992.
-   – PDF page 1, footnote 4: C. Tilly, Coercion, Capital and European States: AD 990 – 1992, Cambridge, Basil Blackwell, 1992.
+2. Juros de alcabalas (1540-1740), Madrid, Banco de España, 2010
+   – PDF page 12, footnote 1: Juros de alcabalas (1540-1740), Madrid, Banco de España, 2010
 
-3. M. Rizzo – G. Sabatini – J. J. Ruiz Ibáñez (a cura di), Le forze del principe: recursos, instrumentos y límites en la práctica del poder soberano en los territorios de la monarquía hispánica: actas del Seminario Internacional, Pavía, 22-24 septiembre del 2000, Murcia, Universidad de Murcia. Servicio de Publicaciones, 2003.
-   – PDF page 1, footnote 5: M. Rizzo – G. Sabatini – J. J. Ruiz Ibáñez (a cura di), Le forze del principe: recursos, instrumentos y límites en la práctica del poder soberano en los territorios de la monarquía hispánica: actas del Seminario Internacional, Pavía, 22-24 septiembre del 2000, Murcia, Universidad de Murcia. Servicio de Publicaciones, 2003.
+3. J. M. Díaz Blanco, Impuestos sobre el comercio de Indias: Almojarifazgos de Indias, Alcabalas, Avería, in Enciclopedia Digital de Andalucía, Almería, Universidad de Almería, 2016. Disponibile in http://www2.ual.es/ideimand/impuestos-sobre-el-comercio-de-indias-almojarifazgos-de-indias-alcabalas-averia/ [consultato: 18/12/2022]
+   – PDF page 12, footnote 1: J. M. Díaz Blanco, Impuestos sobre el comercio de Indias: Almojarifazgos de Indias, Alcabalas, Avería, in Enciclopedia Digital de Andalucía, Almería, Universidad de Almería, 2016. Disponibile in http://www2.ual.es/ideimand/impuestos-sobre-el-comercio-de-indias-almojarifazgos-de-indias-alcabalas-averia/ [consultato: 18/12/2022]
 
-4. A. Musi, L’Italia nel sistema imperiale spagnolo, in Nel sistema imperiale: l’Italia spagnola, a cura di A. Musi, Napoli, Edizioni Scientifiche Italiane, 1994, pp. 51-66
-   – PDF page 2, footnote 6: A. Musi, L’Italia nel sistema imperiale spagnolo, in Nel sistema imperiale: l’Italia spagnola, a cura di A. Musi, Napoli, Edizioni Scientifiche Italiane, 1994, pp. 51-66
+4. B. Maréchaux, Instituciones navales y finanzas internacionales en el Mediterráneo de la época moderna, tesi di dottorato, Universidad Carlos III di Madrid, 2017.
+   – PDF page 12, footnote 1: B. Maréchaux, Instituciones navales y finanzas internacionales en el Mediterráneo de la época moderna, tesi di dottorato, Universidad Carlos III di Madrid, 2017.
 
-5. G. Galasso, Il sistema imperiale spagnolo da Filippo II a Filippo IV, in Lombardia borromaica, Lombardia spagnola (1554-1659), a cura di P. Pissavino - G. Signorotto, vol. I, Roma, Bulzoni Editore, 1995, pp. 13-40.
-   – PDF page 2, footnote 6: G. Galasso, Il sistema imperiale spagnolo da Filippo II a Filippo IV, in Lombardia borromaica, Lombardia spagnola (1554-1659), a cura di P. Pissavino - G. Signorotto, vol. I, Roma, Bulzoni Editore, 1995, pp. 13-40.
+5. A. Castillo Pintado, Los juros de Castilla. Apogeo y fin de un instrumento de crédito, in «Hispania», XXIII, 1963, pp. 43-89
+   – PDF page 12, footnote 1: A. Castillo Pintado, Los juros de Castilla. Apogeo y fin de un instrumento de crédito, in «Hispania», XXIII, 1963, pp. 43-89
 
-6. A. Musi, Mezzogiorno spagnolo. La via napoletana allo stato moderno, Napoli, Guida Editori, 1991.
-   – PDF page 2, footnote 7: A. Musi, Mezzogiorno spagnolo. La via napoletana allo stato moderno, Napoli, Guida Editori, 1991.
+6. A. Marcos Martín, Deuda pública, fiscalidad y arbitrios en la Corona de Castilla, in Banca, crédito y capital. La Monarquía Hispánica y los antiguos Países Bajos, a cura di C. Sanz Ayán - B. J. García García, Madrid, Fundación Carlos de Amberes, 2006, pp. 345-377
+   – PDF page 12, footnote 1: A. Marcos Martín, Deuda pública, fiscalidad y arbitrios en la Corona de Castilla, in Banca, crédito y capital. La Monarquía Hispánica y los antiguos Países Bajos, a cura di C. Sanz Ayán - B. J. García García, Madrid, Fundación Carlos de Amberes, 2006, pp. 345-377
 
-7. A. Musi, L’Italia dei viceré. Integrazione e resistenza nel sistema imperiale spagnolo, Roma, Avagliano, 2000
-   – PDF page 2, footnote 8: A. Musi, L’Italia dei viceré. Integrazione e resistenza nel sistema imperiale spagnolo, Roma, Avagliano, 2000
-   – PDF page 2, footnote 8: Id., L'impero dei viceré, Bologna, Il Mulino, 2013
-   – PDF page 2, footnote 8: Id., La catena di comando. Re e viceré nel sistema imperiale spagnolo, Roma, Società Editrice Dante Alighieri, 2017, p. 8.
+7. C. M. Cremades Griñán, Notas al sistema de encabezamiento de alcabalas (1536-1556), in Homenaje al profesor Juan Torres Fontes, Murcia, Secretariado de Publicaciones Universidad de Murcia - Academia Alfonso X el Sabio, 1987, pp. 319-335.
+   – PDF page 12, footnote 1: C. M. Cremades Griñán, Notas al sistema de encabezamiento de alcabalas (1536-1556), in Homenaje al profesor Juan Torres Fontes, Murcia, Secretariado de Publicaciones Universidad de Murcia - Academia Alfonso X el Sabio, 1987, pp. 319-335.
 
-8. M
-   – PDF page 2, footnote 8: M
+8. G. Felloni, Moneta, credito e banche in Europa: un millennio di Storia, dispense per il corso di Storia di moneta della banca, a cura di Giuseppe Felloni, Genova, corso accademico 1999-2000. Disponibile in http://www.anticabibliotecacoriglianorossano.it/wp-content/uploads/2017/05/Felloni-G .- Moneta-credito-e-banche-in-Europa-un-millennio-di-storia.pdf [consultato: 18/12/2022]
+   – PDF page 12, footnote 1: G. Felloni, Moneta, credito e banche in Europa: un millennio di Storia, dispense per il corso di Storia di moneta della banca, a cura di Giuseppe Felloni, Genova, corso accademico 1999-2000. Disponibile in http://www.anticabibliotecacoriglianorossano.it/wp-content/uploads/2017/05/Felloni-G .- Moneta-credito-e-banche-in-Europa-un-millennio-di-storia.pdf [consultato: 18/12/2022]
 
-9. Rivero Rodríguez, La Edad de Oro de los virreyes, Madrid, Akal, 2011.
-   – PDF page 2, footnote 8: Rivero Rodríguez, La Edad de Oro de los virreyes, Madrid, Akal, 2011.
+9. C. Marsilio, Dove il denaro fa il denaro
+   – PDF page 12, footnote 1: C. Marsilio, Dove il denaro fa il denaro
 
-10. F. Cantù (a cura di), Las cortes virreinales de la Monarquía española: América e Italia, Roma, Viella, 2008
-   – PDF page 2, footnote 8: F. Cantù (a cura di), Las cortes virreinales de la Monarquía española: América e Italia, Roma, Viella, 2008
+10. C. Marsilio, Dove il denaro fa denaro: gli operatori finanziari genovesi nelle fiere di cambio del XVII secolo. Genova, Città del Silenzio, 2008, pp. 63 e 64.
+   – PDF page 12, footnote 1: Gli operatori finanziari genovesi nelle fiere di cambio del XVII secolo, Genova, Città del Silenzio, 2008, glossario a pp. 187-191
+   – PDF page 43, footnote 24: C. Marsilio, Dove il denaro fa denaro: gli operatori finanziari genovesi nelle fiere di cambio del XVII secolo. Genova, Città del Silenzio, 2008, pp. 63 e 64.
 
-11. P. Cardim - T. Herzog - J. J. Ruiz Ibáñez – G. Sabatini (a cura di), Polycentric Monarchies. How did Early Modern Spain and Portugal Achieve and Maintain a Global Hegemony?, Eastbourne, Sussex Academic Press, 2012
-   – PDF page 2, footnote 8: P. Cardim - J. L. Palos, El mundo de los virreyes en las monarquías de España y Portugal, Madrid-Francfort, Iberoamericana-Vervuert, 2012.
-   – PDF page 3, footnote 10: P. Cardim - T. Herzog - J. J. Ruiz Ibáñez – G. Sabatini (a cura di), Polycentric Monarchies. How did Early Modern Spain and Portugal Achieve and Maintain a Global Hegemony?, Eastbourne, Sussex Academic Press, 2012
+11. A. Domínguez Ortiz, Instituciones y sociedad en la España de los Austrias, Barcelona, Ariel, 1985
+   – PDF page 12, footnote 1: A. Domínguez Ortiz, Instituciones y sociedad en la España de los Austrias, Barcelona, Ariel, 1985
 
-12. R. Villari, Per il re o per la patria. La fedeltà nel Seicento con «Il Cittadino Fedele» ed altri scritti politici, Roma-Bari, Laterza, 1994
-   – PDF page 2, footnote 9: R. Villari, Per il re o per la patria. La fedeltà nel Seicento con «Il Cittadino Fedele» ed altri scritti politici, Roma-Bari, Laterza, 1994
+12. A. Alvar Ezquerra, La economía europea en el siglo XVI, Madrid, Síntesis, 1991
+   – PDF page 12, footnote 1: A. Alvar Ezquerra, La economía europea en el siglo XVI, Madrid, Síntesis, 1991
 
-13. X. Gil Pujol, Un rey, una fe, muchas naciones. Patria y nación en la España de los siglos XVI y XVII, in La Monarquía de las Naciones. Patria, nación y naturaleza en la Monarquía de España, a cura di A. Álvarez-Ossorio Alvariño - B. J. García García, Madrid, Fundación Carlos de Amberes, 2004, pp. 39-76.
-   – PDF page 2, footnote 9: X. Gil Pujol, Un rey, una fe, muchas naciones. Patria y nación en la España de los siglos XVI y XVII, in La Monarquía de las Naciones. Patria, nación y naturaleza en la Monarquía de España, a cura di A. Álvarez-Ossorio Alvariño - B. J. García García, Madrid, Fundación Carlos de Amberes, 2004, pp. 39-76.
+13. F. Bouza, Los Austrias mayores. Imperio y Monarquía de Carlos I y Felipe II, Madrid, Historia 16, Temas de Hoy, 1996.
+   – PDF page 12, footnote 1: F. Bouza, Los Austrias mayores. Imperio y Monarquía de Carlos I y Felipe II, Madrid, Historia 16, Temas de Hoy, 1996.
 
-14. R. Grafe, Polycentric states: the Spanish reigns and the ‘failures’ of mercantilism, in Mercantilism reimagined. Political economy in early modern Britain and its empire, a cura di P. J. Stern - C. Wennerling, Oxford, Oxford University Press, 2014, pp. 241-262
-   – PDF page 3, footnote 10: R. Grafe, Polycentric states: the Spanish reigns and the ‘failures’ of mercantilism, in Mercantilism reimagined. Political economy in early modern Britain and its empire, a cura di P. J. Stern - C. Wennerling, Oxford, Oxford University Press, 2014, pp. 241-262
+14. J. Elliott, The Revolt of the Catalans: A Study in the Decline of Spain, 1598-1640, Cambridge, Cambridge University Press, 1963.
+   – PDF page 16, footnote 1: J. Elliott, The Revolt of the Catalans: A Study in the Decline of Spain, 1598-1640, Cambridge, Cambridge University Press, 1963.
 
-15. M. Herrero Sánchez, Spanish Theories of Empire: A Catholic and Polycentric Monarchy, in A Companion to Early Modern Spanish Imperial Political and Social Thought, a cura di J. A. Tellkamp, Leiden-Boston, Brill, 2020, pp. 17-52.
-   – PDF page 3, footnote 10: M. Herrero Sánchez, Spanish Theories of Empire: A Catholic and Polycentric Monarchy, in A Companion to Early Modern Spanish Imperial Political and Social Thought, a cura di J. A. Tellkamp, Leiden-Boston, Brill, 2020, pp. 17-52.
+15. H. G. Koenigsberger, Politicians and Virtuosi: Essays in Early Modern History, London, Hambledon Press, 1986
+   – PDF page 16, footnote 2: H. G. Koenigsberger, Politicians and Virtuosi: Essays in Early Modern History, London, Hambledon Press, 1986
 
-16. O. Mazín – J. J. Ruiz Ibáñez (a cura di), Las Indias Occidentales. Procesos de incorporación territorial a las Monarquías Ibéricas, México, El Colegio de México, 2013.
-   – PDF page 3, footnote 11: O. Mazín – J. J. Ruiz Ibáñez (a cura di), Las Indias Occidentales. Procesos de incorporación territorial a las Monarquías Ibéricas, México, El Colegio de México, 2013.
+16. P. Fernández Albaladejo, Epílogo: repensar el imperio, in H. G. Koenigsberger, La práctica del imperio, Madrid, Alianza, 1989, pp. 248-251
+   – PDF page 16, footnote 2: P. Fernández Albaladejo, Epílogo: repensar el imperio, in H. G. Koenigsberger, La práctica del imperio, Madrid, Alianza, 1989, pp. 248-251
 
-17. B. Clavero, Antidora. Antropología católica de la economía moderna, Milano, Giuffrè, 1991.
-   – PDF page 4, footnote 13: B. Clavero, Antidora. Antropología católica de la economía moderna, Milano, Giuffrè, 1991.
+17. C. Russell, The Causes of the English Civil War, Oxford, Clarendon Press, 1990
+   – PDF page 16, footnote 2: C. Russell, The Causes of the English Civil War, Oxford, Clarendon Press, 1990
 
-18. A. Spagnoletti, Principi italiani e Spagna nell'età barocca, Milano, Bruno Mondadori, 1996.
-   – PDF page 4, footnote 13: A. Spagnoletti, Principi italiani e Spagna nell'età barocca, Milano, Bruno Mondadori, 1996.
+18. J. Elliott, A Europe of Composite Monarchies, in «Past and Present», 137, 1992, pp. 48-71
+   – PDF page 16, footnote 2: J. Elliott, A Europe of Composite Monarchies, in «Past and Present», 137, 1992, pp. 48-71
+   – PDF page 17, footnote 3: J. Elliott (citando Juan de Solórzano Pereira), A Europe, cit., pp. 52-53.
 
-19. P. Cardim - J. J. Ruiz Ibáñez - G. Sabatini, Introduzione, in Comprendere le monarchie iberiche. Risorse materiali e rappresentazioni del potere, a cura di G. Sabatini, Roma, Viella, 2010, pp. 15-34: 17-18
-   – PDF page 4, footnote 13: P. Cardim - J. J. Ruiz Ibáñez - G. Sabatini, Introduzione, in Comprendere le monarchie iberiche. Risorse materiali e rappresentazioni del potere, a cura di G. Sabatini, Roma, Viella, 2010, pp. 15-34: 17-18
-   – PDF page 14, footnote 51: M. Merluzzi – G. Sabatini – F. Tudini, Introduzione, in «Cheiron», 1-2, 2020, pp. 5-13
+19. A. M. Hespahna, A constituição do império português. Revisão de alguns enviesamentos correntes, in J. L. Ribeiro Fragoso – M. F. Bicalho – M. de F. Gouvêa (a cura di), O Antigo Regime nos trópicos: a dinâmica imperial portuguesa, séculos XVI-XVIII, Rio de Janeiro, Civilização Brasileira, 2001, pp. 163-188.
+   – PDF page 16, footnote 2: A. M. Hespahna, A constituição do império português. Revisão de alguns enviesamentos correntes, in J. L. Ribeiro Fragoso – M. F. Bicalho – M. de F. Gouvêa (a cura di), O Antigo Regime nos trópicos: a dinâmica imperial portuguesa, séculos XVI-XVIII, Rio de Janeiro, Civilização Brasileira, 2001, pp. 163-188.
 
-20. A. Spagnoletti, Filippo II, Roma, Salerno editrice, 2018, pp. 81-82.
-   – PDF page 4, footnote 14: A. Spagnoletti, Filippo II, Roma, Salerno editrice, 2018, pp. 81-82.
-   – PDF page 16, footnote 60: A. Spagnoletti, Principi italiani, cit., p. XVI
+20. C. Tilly, Coercion, Capital and European States: AD 990 – 1992, Cambridge, Basil Blackwell, 1992.
+   – PDF page 17, footnote 4: C. Tilly, Coercion, Capital and European States: AD 990 – 1992, Cambridge, Basil Blackwell, 1992.
 
-21. F. Bouza - P. Cardim - A. Feros (a cura di), The Iberian World, 1450-1820, Routledge, New York, 2020, p. 71.
-   – PDF page 4, footnote 15: F. Bouza - P. Cardim - A. Feros (a cura di), The Iberian World, 1450-1820, Routledge, New York, 2020, p. 71.
+21. D. Maffi, Milano in guerra. La mobilitazione delle risorse in una provincia della Monarchia (1640-1659), in 'Le forze del principe': recursos, instrumentos y límites en la práctica del poder soberano en los territorios de la monarquía hispánica a cura di M. Rizzo – J.J. Ruiz Ibáñez – G. Sabatini, vol. I, Murcia, Universidad de Murcia, 2003, pp. 489-527.
+   – PDF page 17, footnote 5: M. Rizzo – G. Sabatini – J. J. Ruiz Ibáñez (a cura di), Le forze del principe: recursos, instrumentos y límites en la práctica del poder soberano en los territorios de la monarquía hispánica: actas del Seminario Internacional, Pavía, 22-24 septiembre del 2000, Murcia, Universidad de Murcia. Servicio de Publicaciones, 2003.
+   – PDF page 110, footnote 31: D. Maffi, Milano in guerra. La mobilitazione delle risorse in una provincia della Monarchia (1640-1659), in 'Le forze del principe': recursos, instrumentos y límites en la práctica del poder soberano en los territorios de la monarquía hispánica a cura di M. Rizzo – J.J. Ruiz Ibáñez – G. Sabatini, vol. I, Murcia, Universidad de Murcia, 2003, pp. 489-527.
+   – PDF page 154, footnote 78: P. Cardim - T. Herzog - J. J. Ruiz Ibáñez - G. Sabatini (a cura di), Polycentric Monarchies, cit
 
-22. M. Herrero Sánchez, Agentes, redes y conectores en espacios políticos con soberanías fragmentadas. El entramado diplomático de Francisco Manuel de Lira desde la embajada en La Haya durante la guerra de Holanda, in Los mundos ibéricos como horizonte metodológico. Homenaje a Isabel Aguirre Landa, a cura di J. F. Pardo Molero - J. J. Ruiz Ibáñez, Valencia, Tirant Lo Blanch, 2021, p. 564-606: 576
-   – PDF page 5, footnote 16: O. Mazín – J. J. Ruiz Ibáñez (a cura di), Historia mínima. Los mundos ibéricos, México, El Colegio de México, 2021, p. 17.
-   – PDF page 6, footnote 22: O. Mazín – J. J. Ruiz Ibáñez, Historia mínima, cit., p. 246
-   – PDF page 9, footnote 34: M. Herrero Sánchez, Agentes, redes y conectores en espacios políticos con soberanías fragmentadas. El entramado diplomático de Francisco Manuel de Lira desde la embajada en La Haya durante la guerra de Holanda, in Los mundos ibéricos como horizonte metodológico. Homenaje a Isabel Aguirre Landa, a cura di J. F. Pardo Molero - J. J. Ruiz Ibáñez, Valencia, Tirant Lo Blanch, 2021, p. 564-606: 576
-   – PDF page 11, footnote 42: O. Mazín – J. J. Ruiz Ibáñez, Historia mínima, cit., p. 14.
+22. A. Musi, L’Italia nel sistema imperiale spagnolo, in Nel sistema imperiale: l’Italia spagnola, a cura di A. Musi, Napoli, Edizioni Scientifiche Italiane, 1994, pp. 51-66
+   – PDF page 18, footnote 6: A. Musi, L’Italia nel sistema imperiale spagnolo, in Nel sistema imperiale: l’Italia spagnola, a cura di A. Musi, Napoli, Edizioni Scientifiche Italiane, 1994, pp. 51-66
 
-23. T. Herzog, Defining Nations. Immigrants and citizens in Early Modern Spain and Spanish America, New Haven, Yale University Press, 2003.
-   – PDF page 5, footnote 17: T. Herzog, Defining Nations. Immigrants and citizens in Early Modern Spain and Spanish America, New Haven, Yale University Press, 2003.
+23. G. Galasso, Il sistema imperiale spagnolo da Filippo II a Filippo IV, in Lombardia borromaica, Lombardia spagnola (1554-1659), a cura di P. Pissavino - G. Signorotto, vol. I, Roma, Bulzoni Editore, 1995, pp. 13-40.
+   – PDF page 18, footnote 6: G. Galasso, Il sistema imperiale spagnolo da Filippo II a Filippo IV, in Lombardia borromaica, Lombardia spagnola (1554-1659), a cura di P. Pissavino - G. Signorotto, vol. I, Roma, Bulzoni Editore, 1995, pp. 13-40.
 
-24. P. Ventura, La capitale dei privilegi. Governo spagnolo, burocrazia e cittadinanza a Napoli nel Cinquecento, Napoli, Federico II University Press, 2018.
-   – PDF page 5, footnote 17: P. Ventura, La capitale dei privilegi. Governo spagnolo, burocrazia e cittadinanza a Napoli nel Cinquecento, Napoli, Federico II University Press, 2018.
+24. A. Musi, Mezzogiorno spagnolo. La via napoletana allo stato moderno, Napoli, Guida Editori, 1991.
+   – PDF page 18, footnote 7: A. Musi, Mezzogiorno spagnolo. La via napoletana allo stato moderno, Napoli, Guida Editori, 1991.
 
-25. R. Grafe, Distant tyranny: markets, power, and backwardness in Spain, 1650–1800, Princeton, Princeton University Press, 2012, p. 9.
-   – PDF page 5, footnote 18: R. Grafe, Distant tyranny: markets, power, and backwardness in Spain, 1650–1800, Princeton, Princeton University Press, 2012, p. 9.
-   – PDF page 7, footnote 23: R. Grafe, Polycentric states, cit., pp. 241-262
+25. A. Musi, L’Italia dei viceré. Integrazione e resistenza nel sistema imperiale spagnolo, Roma, Avagliano, 2000
+   – PDF page 18, footnote 8: A. Musi, L’Italia dei viceré. Integrazione e resistenza nel sistema imperiale spagnolo, Roma, Avagliano, 2000
+   – PDF page 18, footnote 8: Id., L'impero dei viceré, Bologna, Il Mulino, 2013
+   – PDF page 18, footnote 8: Id., La catena di comando. Re e viceré nel sistema imperiale spagnolo, Roma, Società Editrice Dante Alighieri, 2017, p. 8.
 
-26. R. Koselleck, Historias de conceptos. Estudios sobre semántica y pragmática del lenguaje político y social, Madrid, Editorial Trotta, 2012, p. 291.
-   – PDF page 6, footnote 20: R. Koselleck, Historias de conceptos. Estudios sobre semántica y pragmática del lenguaje político y social, Madrid, Editorial Trotta, 2012, p. 291.
+26. M
+   – PDF page 18, footnote 8: M
 
-27. M. Fioravanti, Stato e costituzione, in Lo Stato moderno in Europa: Istituzioni e diritto, in Lo Stato moderno in Europa. Istituzioni e diritto, a cura di id., Roma, Laterza, 2002, pp. 3-36: 8.
-   – PDF page 6, footnote 21: M. Fioravanti, Stato e costituzione, in Lo Stato moderno in Europa: Istituzioni e diritto, in Lo Stato moderno in Europa. Istituzioni e diritto, a cura di id., Roma, Laterza, 2002, pp. 3-36: 8.
+27. Rivero Rodríguez, La Edad de Oro de los virreyes, Madrid, Akal, 2011.
+   – PDF page 18, footnote 8: Rivero Rodríguez, La Edad de Oro de los virreyes, Madrid, Akal, 2011.
 
-28. J. J. Ruiz Ibáñez, De lo local a lo global, in Felipe I y Almazarrón: la construcción local de un imperio global. Congreso Internacional, a cura di M. Martínez Alcalde - J. J. Ruiz Ibáñez, vol. I, 2014, pp. 13-18
-   – PDF page 6, footnote 22: J. J. Ruiz Ibáñez, De lo local a lo global, in Felipe I y Almazarrón: la construcción local de un imperio global. Congreso Internacional, a cura di M. Martínez Alcalde - J. J. Ruiz Ibáñez, vol. I, 2014, pp. 13-18
+28. F. Cantù (a cura di), Las cortes virreinales de la Monarquía española: América e Italia, Roma, Viella, 2008
+   – PDF page 18, footnote 8: F. Cantù (a cura di), Las cortes virreinales de la Monarquía española: América e Italia, Roma, Viella, 2008
 
-29. D. Centenero de Arce, De repúblicas urbanas a ciudades nobles. Un análisis de la evolución y desarrollo del Republicanismo castellano (1550-1621), Madrid, Editorial Biblioteca Nueva, 2012
-   – PDF page 6, footnote 22: D. Centenero de Arce, De repúblicas urbanas a ciudades nobles. Un análisis de la evolución y desarrollo del Republicanismo castellano (1550-1621), Madrid, Editorial Biblioteca Nueva, 2012
+29. P. Cardim - T. Herzog - J. J. Ruiz Ibáñez – G. Sabatini (a cura di), Polycentric Monarchies. How did Early Modern Spain and Portugal Achieve and Maintain a Global Hegemony?, Eastbourne, Sussex Academic Press, 2012
+   – PDF page 18, footnote 8: P. Cardim - J. L. Palos, El mundo de los virreyes en las monarquías de España y Portugal, Madrid-Francfort, Iberoamericana-Vervuert, 2012.
+   – PDF page 19, footnote 10: P. Cardim - T. Herzog - J. J. Ruiz Ibáñez – G. Sabatini (a cura di), Polycentric Monarchies. How did Early Modern Spain and Portugal Achieve and Maintain a Global Hegemony?, Eastbourne, Sussex Academic Press, 2012
 
-30. H. Nader, "The more the communes, the greater the king". Hidden Communes in Absolutist Theory, in Theorien kommunaler Ordnung in Europa, a cura di P. Blickle, Munich, Oldenbourg, 1996, pp. 215-223
-   – PDF page 6, footnote 22: H. Nader, "The more the communes, the greater the king". Hidden Communes in Absolutist Theory, in Theorien kommunaler Ordnung in Europa, a cura di P. Blickle, Munich, Oldenbourg, 1996, pp. 215-223
+30. R. Villari, Per il re o per la patria. La fedeltà nel Seicento con «Il Cittadino Fedele» ed altri scritti politici, Roma-Bari, Laterza, 1994
+   – PDF page 18, footnote 9: R. Villari, Per il re o per la patria. La fedeltà nel Seicento con «Il Cittadino Fedele» ed altri scritti politici, Roma-Bari, Laterza, 1994
 
-31. A. Lémperière, Entre Dieu et le Roi, la République. Mexico, XVe-XIXe siècles, Paris, Les Belles Lettres, 2004.
-   – PDF page 7, footnote 24: A. Lémperière, Entre Dieu et le Roi, la République. Mexico, XVe-XIXe siècles, Paris, Les Belles Lettres, 2004.
+31. X. Gil Pujol, Un rey, una fe, muchas naciones. Patria y nación en la España de los siglos XVI y XVII, in La Monarquía de las Naciones. Patria, nación y naturaleza en la Monarquía de España, a cura di A. Álvarez-Ossorio Alvariño - B. J. García García, Madrid, Fundación Carlos de Amberes, 2004, pp. 39-76.
+   – PDF page 18, footnote 9: X. Gil Pujol, Un rey, una fe, muchas naciones. Patria y nación en la España de los siglos XVI y XVII, in La Monarquía de las Naciones. Patria, nación y naturaleza en la Monarquía de España, a cura di A. Álvarez-Ossorio Alvariño - B. J. García García, Madrid, Fundación Carlos de Amberes, 2004, pp. 39-76.
+   – PDF page 128, footnote 1: A. Alvarez-Ossorio – B. J. García (a cura di), La Monarquía de las Naciones. Patria, nación y naturaleza en la Monarquía de España, Madrid, Fundación Carlos de Amberes, 2004.
 
-32. J. Díaz Ceballos, Poderes compartidos. Repúblicas urbanas, Monarquía y conversación en Castilla del Oro, 1508-1573, Madrid, Marcial Pons, 2020.
-   – PDF page 7, footnote 25: J. Díaz Ceballos, Poderes compartidos. Repúblicas urbanas, Monarquía y conversación en Castilla del Oro, 1508-1573, Madrid, Marcial Pons, 2020.
+32. R. Grafe, Polycentric states: the Spanish reigns and the ‘failures’ of mercantilism, in Mercantilism reimagined. Political economy in early modern Britain and its empire, a cura di P. J. Stern - C. Wennerling, Oxford, Oxford University Press, 2014, pp. 241-262
+   – PDF page 19, footnote 10: R. Grafe, Polycentric states: the Spanish reigns and the ‘failures’ of mercantilism, in Mercantilism reimagined. Political economy in early modern Britain and its empire, a cura di P. J. Stern - C. Wennerling, Oxford, Oxford University Press, 2014, pp. 241-262
 
-33. M. Lucena Giraldo, A los cuatro vientos. Las ciudades de la América hispánica, Madrid, Fundación Carolina. Centro de Estudios Hispanoamericanos - Marcial Pons, 2006
-   – PDF page 7, footnote 26: M. Lucena Giraldo, A los cuatro vientos. Las ciudades de la América hispánica, Madrid, Fundación Carolina. Centro de Estudios Hispanoamericanos - Marcial Pons, 2006
+33. M. Herrero Sánchez, Spanish Theories of Empire: A Catholic and Polycentric Monarchy, in A Companion to Early Modern Spanish Imperial Political and Social Thought, a cura di J. A. Tellkamp, Leiden-Boston, Brill, 2020, pp. 17-52.
+   – PDF page 19, footnote 10: M. Herrero Sánchez, Spanish Theories of Empire: A Catholic and Polycentric Monarchy, in A Companion to Early Modern Spanish Imperial Political and Social Thought, a cura di J. A. Tellkamp, Leiden-Boston, Brill, 2020, pp. 17-52.
 
-34. A. Musset, Ciudades nómadas del Nuevo Mundo, México, Fondo de Cultura Económica, 2011.
-   – PDF page 7, footnote 26: A. Musset, Ciudades nómadas del Nuevo Mundo, México, Fondo de Cultura Económica, 2011.
+34. O. Mazín – J. J. Ruiz Ibáñez (a cura di), Las Indias Occidentales. Procesos de incorporación territorial a las Monarquías Ibéricas, México, El Colegio de México, 2013.
+   – PDF page 19, footnote 11: O. Mazín – J. J. Ruiz Ibáñez (a cura di), Las Indias Occidentales. Procesos de incorporación territorial a las Monarquías Ibéricas, México, El Colegio de México, 2013.
 
-35. J. Martínez Millán - M. Rivero Rodríguez (a cura di), Centros de poder italianos en la Monarquía Hispánica (siglos XV-XVIII), 3 voll., Madrid, Editorial Polifemo, 2010.
-   – PDF page 7, footnote 27: J. Martínez Millán - M. Rivero Rodríguez (a cura di), Centros de poder italianos en la Monarquía Hispánica (siglos XV-XVIII), 3 voll., Madrid, Editorial Polifemo, 2010.
+35. B. Clavero, Antidora. Antropología católica de la economía moderna, Milano, Giuffrè, 1991.
+   – PDF page 20, footnote 13: B. Clavero, Antidora. Antropología católica de la economía moderna, Milano, Giuffrè, 1991.
+   – PDF page 102, footnote 8: B. Clavero, Antidora, cit.
 
-36. M. Rivero Rodríguez, La monarquía de los Austrias, Madrid, Alianza Editorial, 2017.
-   – PDF page 7, footnote 27: M. Rivero Rodríguez, La monarquía de los Austrias, Madrid, Alianza Editorial, 2017.
+36. A. Spagnoletti, Principi italiani e Spagna nell'età barocca, Milano, Bruno Mondadori, 1996.
+   – PDF page 20, footnote 13: A. Spagnoletti, Principi italiani e Spagna nell'età barocca, Milano, Bruno Mondadori, 1996.
 
-37. M. Herrero Sánchez, La red diplomática de las Provincias Unidas en la corte española durante la segunda mitad del siglo XVII, in «Dimensioni e problemi della ricerca storica», vol. 1, 2014, pp. 131-163
-   – PDF page 8, footnote 28: M. Herrero Sánchez, La red diplomática de las Provincias Unidas en la corte española durante la segunda mitad del siglo XVII, in «Dimensioni e problemi della ricerca storica», vol. 1, 2014, pp. 131-163
+37. P. Cardim - J. J. Ruiz Ibáñez - G. Sabatini, Introduzione, in Comprendere le monarchie iberiche. Risorse materiali e rappresentazioni del potere, a cura di G. Sabatini, Roma, Viella, 2010, pp. 15-34: 17-18
+   – PDF page 20, footnote 13: P. Cardim - J. J. Ruiz Ibáñez - G. Sabatini, Introduzione, in Comprendere le monarchie iberiche. Risorse materiali e rappresentazioni del potere, a cura di G. Sabatini, Roma, Viella, 2010, pp. 15-34: 17-18
+   – PDF page 30, footnote 51: M. Merluzzi – G. Sabatini – F. Tudini, Introduzione, in «Cheiron», 1-2, 2020, pp. 5-13
 
-38. R. González Cuerva, La Historia global de la diplomacia desde la Monarquía Hispana, in «Chronica Nova», 44, 2018, pp. 21-54
-   – PDF page 8, footnote 28: R. González Cuerva, La Historia global de la diplomacia desde la Monarquía Hispana, in «Chronica Nova», 44, 2018, pp. 21-54
+38. A. Spagnoletti, Filippo II, Roma, Salerno editrice, 2018, pp. 81-82.
+   – PDF page 20, footnote 14: A. Spagnoletti, Filippo II, Roma, Salerno editrice, 2018, pp. 81-82.
+   – PDF page 32, footnote 60: A. Spagnoletti, Principi italiani, cit., p. XVI
 
-39. M. Herrero Sánchez, La Monarquía Hispánica y las Repúblicas europeas. El modelo republicano en una Monarquía de ciudades, in Repúblicas y republicanismo en la Europa moderna (siglos XVI-XVIII), a cura di id., Madrid, Fondo de Cultura Económica, 2017, pp. 273-326
-   – PDF page 8, footnote 29: M. Herrero Sánchez, La Monarquía Hispánica y las Repúblicas europeas. El modelo republicano en una Monarquía de ciudades, in Repúblicas y republicanismo en la Europa moderna (siglos XVI-XVIII), a cura di id., Madrid, Fondo de Cultura Económica, 2017, pp. 273-326
+39. F. Bouza - P. Cardim - A. Feros (a cura di), The Iberian World, 1450-1820, Routledge, New York, 2020, p. 71.
+   – PDF page 20, footnote 15: F. Bouza - P. Cardim - A. Feros (a cura di), The Iberian World, 1450-1820, Routledge, New York, 2020, p. 71.
 
-40. J. J. Ruiz Ibáñez, Las milicias del rey de España. Sociedad, política e identidad en las Monarquías ibéricas, México - Madrid, Fondo de Cultura Económica, 2009.
-   – PDF page 8, footnote 29: J. J. Ruiz Ibáñez, Las milicias del rey de España. Sociedad, política e identidad en las Monarquías ibéricas, México - Madrid, Fondo de Cultura Económica, 2009.
+40. M. Herrero Sánchez, Agentes, redes y conectores en espacios políticos con soberanías fragmentadas. El entramado diplomático de Francisco Manuel de Lira desde la embajada en La Haya durante la guerra de Holanda, in Los mundos ibéricos como horizonte metodológico. Homenaje a Isabel Aguirre Landa, a cura di J. F. Pardo Molero - J. J. Ruiz Ibáñez, Valencia, Tirant Lo Blanch, 2021, p. 564-606: 576
+   – PDF page 21, footnote 16: O. Mazín – J. J. Ruiz Ibáñez (a cura di), Historia mínima. Los mundos ibéricos, México, El Colegio de México, 2021, p. 17.
+   – PDF page 22, footnote 22: O. Mazín – J. J. Ruiz Ibáñez, Historia mínima, cit., p. 246
+   – PDF page 25, footnote 34: M. Herrero Sánchez, Agentes, redes y conectores en espacios políticos con soberanías fragmentadas. El entramado diplomático de Francisco Manuel de Lira desde la embajada en La Haya durante la guerra de Holanda, in Los mundos ibéricos como horizonte metodológico. Homenaje a Isabel Aguirre Landa, a cura di J. F. Pardo Molero - J. J. Ruiz Ibáñez, Valencia, Tirant Lo Blanch, 2021, p. 564-606: 576
+   – PDF page 27, footnote 42: O. Mazín – J. J. Ruiz Ibáñez, Historia mínima, cit., p. 14.
+   – PDF page 101, footnote 3: Retórica, política y economía. Los discursos legitimadores de la venalidad en los siglos XVI y XVII, in Los mundos ibéricos como horizonte metodológico. Homenaje a Isabel Aguirre Landa, a cura di J. F. Pardo Molero - J. J. Ruiz Ibáñez, Valencia, Tirant Lo Blanch, 2021, pp. 241-288.
 
-41. A. Rodríguez Martínez, Negociación, poder y soberanía en los Países Bajos (1598-1621), discussa presso l’Università Pablo de Olavide nel 2022. Disponibile in https://rio.upo.es/xmlui/handle/10433/13220 [consultato: 13/12/22].
-   – PDF page 8, footnote 29: A. Rodríguez Martínez, Negociación, poder y soberanía en los Países Bajos (1598-1621), discussa presso l’Università Pablo de Olavide nel 2022. Disponibile in https://rio.upo.es/xmlui/handle/10433/13220 [consultato: 13/12/22].
+41. T. Herzog, Defining Nations. Immigrants and citizens in Early Modern Spain and Spanish America, New Haven, Yale University Press, 2003.
+   – PDF page 21, footnote 17: T. Herzog, Defining Nations. Immigrants and citizens in Early Modern Spain and Spanish America, New Haven, Yale University Press, 2003.
 
-42. M. Herrero Sánchez, Las Repúblicas mercantiles, ;Alternativa al modelo dinástico? Génova, Las Provincias Unidas y la Monarquía Hispánica en la segunda mitad del siglo XVII, in España y las 17 Provincias de los Países Bajos. Una revisión historiográfica (siglos XVI-XVIII), a cura di A. Crespo Solana - M. Herrero Sánchez, vol. I, Córdoba, Universidad de Córdoba, 2002, pp. 189-227
-   – PDF page 8, footnote 31: M. Herrero Sánchez, Las Repúblicas mercantiles, ;Alternativa al modelo dinástico? Génova, Las Provincias Unidas y la Monarquía Hispánica en la segunda mitad del siglo XVII, in España y las 17 Provincias de los Países Bajos. Una revisión historiográfica (siglos XVI-XVIII), a cura di A. Crespo Solana - M. Herrero Sánchez, vol. I, Córdoba, Universidad de Córdoba, 2002, pp. 189-227
-   – PDF page 8, footnote 31: Id.
+42. P. Ventura, La capitale dei privilegi. Governo spagnolo, burocrazia e cittadinanza a Napoli nel Cinquecento, Napoli, Federico II University Press, 2018.
+   – PDF page 21, footnote 17: P. Ventura, La capitale dei privilegi. Governo spagnolo, burocrazia e cittadinanza a Napoli nel Cinquecento, Napoli, Federico II University Press, 2018.
 
-43. Introducción: líneas de análisis y debates conceptuales en torno al estudio de las repúblicas y el republicanismo en la Europa moderna, in Repúblicas y republicanismo ...
-   – PDF page 8, footnote 31: Introducción: líneas de análisis y debates conceptuales en torno al estudio de las repúblicas y el republicanismo en la Europa moderna, in Repúblicas y republicanismo ...
+43. R. Grafe, Distant tyranny: markets, power, and backwardness in Spain, 1650–1800, Princeton, Princeton University Press, 2012, p. 9.
+   – PDF page 21, footnote 18: R. Grafe, Distant tyranny: markets, power, and backwardness in Spain, 1650–1800, Princeton, Princeton University Press, 2012, p. 9.
+   – PDF page 23, footnote 23: R. Grafe, Polycentric states, cit., pp. 241-262
 
-44. , cit., pp. 17-89.
-   – PDF page 8, footnote 31: , cit., pp. 17-89.
+44. R. Koselleck, Historias de conceptos. Estudios sobre semántica y pragmática del lenguaje político y social, Madrid, Editorial Trotta, 2012, p. 291.
+   – PDF page 22, footnote 20: R. Koselleck, Historias de conceptos. Estudios sobre semántica y pragmática del lenguaje político y social, Madrid, Editorial Trotta, 2012, p. 291.
 
-45. C. Bitossi, Il governo dei magnifici. Patriziato e politica a Genova fra Cinque e Seicento, Genova, Edizioni Culturali Internazionali Genova, 1990
-   – PDF page 9, footnote 32: C. Bitossi, Il governo dei magnifici. Patriziato e politica a Genova fra Cinque e Seicento, Genova, Edizioni Culturali Internazionali Genova, 1990
+45. M. Fioravanti, Stato e costituzione, in Lo Stato moderno in Europa: Istituzioni e diritto, in Lo Stato moderno in Europa. Istituzioni e diritto, a cura di id., Roma, Laterza, 2002, pp. 3-36: 8.
+   – PDF page 22, footnote 21: M. Fioravanti, Stato e costituzione, in Lo Stato moderno in Europa: Istituzioni e diritto, in Lo Stato moderno in Europa. Istituzioni e diritto, a cura di id., Roma, Laterza, 2002, pp. 3-36: 8.
 
-46. J
-   – PDF page 9, footnote 32: J
+46. J. J. Ruiz Ibáñez, De lo local a lo global, in Felipe I y Almazarrón: la construcción local de un imperio global. Congreso Internacional, a cura di M. Martínez Alcalde - J. J. Ruiz Ibáñez, vol. I, 2014, pp. 13-18
+   – PDF page 22, footnote 22: J. J. Ruiz Ibáñez, De lo local a lo global, in Felipe I y Almazarrón: la construcción local de un imperio global. Congreso Internacional, a cura di M. Martínez Alcalde - J. J. Ruiz Ibáñez, vol. I, 2014, pp. 13-18
 
-47. Adams, The Familial State and Merchant Capitalism in Early Modern Europe, New York, Cornell University Press, 2005.
-   – PDF page 9, footnote 32: Adams, The Familial State and Merchant Capitalism in Early Modern Europe, New York, Cornell University Press, 2005.
+47. D. Centenero de Arce, De repúblicas urbanas a ciudades nobles. Un análisis de la evolución y desarrollo del Republicanismo castellano (1550-1621), Madrid, Editorial Biblioteca Nueva, 2012
+   – PDF page 22, footnote 22: D. Centenero de Arce, De repúblicas urbanas a ciudades nobles. Un análisis de la evolución y desarrollo del Republicanismo castellano (1550-1621), Madrid, Editorial Biblioteca Nueva, 2012
 
-48. M. van Gelderen - Q. Skinner (a cura di), Republicanism. A Shared European Heritage, Cambridge, Cambridge University Press, 2002.
-   – PDF page 9, footnote 33: M. van Gelderen - Q. Skinner (a cura di), Republicanism. A Shared European Heritage, Cambridge, Cambridge University Press, 2002.
+48. H. Nader, "The more the communes, the greater the king". Hidden Communes in Absolutist Theory, in Theorien kommunaler Ordnung in Europa, a cura di P. Blickle, Munich, Oldenbourg, 1996, pp. 215-223
+   – PDF page 22, footnote 22: H. Nader, "The more the communes, the greater the king". Hidden Communes in Absolutist Theory, in Theorien kommunaler Ordnung in Europa, a cura di P. Blickle, Munich, Oldenbourg, 1996, pp. 215-223
 
-49. F. Venturi, Utopia e riforma nell’Illuminismo, Torino, Einaudi, 2001.
-   – PDF page 9, footnote 34: F. Venturi, Utopia e riforma nell’Illuminismo, Torino, Einaudi, 2001.
+49. A. Lémperière, Entre Dieu et le Roi, la République. Mexico, XVe-XIXe siècles, Paris, Les Belles Lettres, 2004.
+   – PDF page 23, footnote 24: A. Lémperière, Entre Dieu et le Roi, la République. Mexico, XVe-XIXe siècles, Paris, Les Belles Lettres, 2004.
 
-50. E. Zucchi, Republics in Comparison
-   – PDF page 9, footnote 34: E. Zucchi, Republics in Comparison
+50. J. Díaz Ceballos, Poderes compartidos. Repúblicas urbanas, Monarquía y conversación en Castilla del Oro, 1508-1573, Madrid, Marcial Pons, 2020.
+   – PDF page 23, footnote 25: J. Díaz Ceballos, Poderes compartidos. Repúblicas urbanas, Monarquía y conversación en Castilla del Oro, 1508-1573, Madrid, Marcial Pons, 2020.
 
-51. Cross-cultural perspectives on Genoa, Venice and the United Provinces in Italian literature (1650-1699), in «History of European Ideas», 48, 2022, pp. 367-381.
-   – PDF page 9, footnote 34: Cross-cultural perspectives on Genoa, Venice and the United Provinces in Italian literature (1650-1699), in «History of European Ideas», 48, 2022, pp. 367-381.
+51. M. Lucena Giraldo, A los cuatro vientos. Las ciudades de la América hispánica, Madrid, Fundación Carolina. Centro de Estudios Hispanoamericanos - Marcial Pons, 2006
+   – PDF page 23, footnote 26: M. Lucena Giraldo, A los cuatro vientos. Las ciudades de la América hispánica, Madrid, Fundación Carolina. Centro de Estudios Hispanoamericanos - Marcial Pons, 2006
 
-52. M. Herrero Sánchez, Republican diplomacy and the power balance in Europe, in War, Trade and Neutrality. Europe and the Mediterranean in the Seventeenth and Eighteenth centuries, a cura di A. Alimento, Milano, FrancoAngeli, 2011, pp. 23-40.
-   – PDF page 9, footnote 34: M. Herrero Sánchez, Republican diplomacy and the power balance in Europe, in War, Trade and Neutrality. Europe and the Mediterranean in the Seventeenth and Eighteenth centuries, a cura di A. Alimento, Milano, FrancoAngeli, 2011, pp. 23-40.
+52. A. Musset, Ciudades nómadas del Nuevo Mundo, México, Fondo de Cultura Económica, 2011.
+   – PDF page 23, footnote 26: A. Musset, Ciudades nómadas del Nuevo Mundo, México, Fondo de Cultura Económica, 2011.
 
-53. G. Marcocci, Too Much to Rule: States and Empires across the Early Modern World, in «Journal of Early Modern History», 20, 2016, pp. 511-525: 525.
-   – PDF page 10, footnote 36: G. Marcocci, Too Much to Rule: States and Empires across the Early Modern World, in «Journal of Early Modern History», 20, 2016, pp. 511-525: 525.
-   – PDF page 11, footnote 44: G. Marcocci, Too much to rule, cit., pp. 521-522.
-   – PDF page 12, footnote 46: G. Marcocci, Iberian explorations. The construction of global empires (1450-1650), in The Iberian World, cit., pp. 283-299: 283
+53. P. Volpini, Razón dinástica, razón política e intereses personales. La presencia de miembros de la dinastía Medici en la Corte de España en el siglo XVI, in Centros de Poder italianos en la Monarquía hispánica (XV-XVIII), a cura di J. Martínez Millán –M. Rivero Rodríguez, vol. I, Madrid, Polifemo, 2010, pp. 207-226
+   – PDF page 23, footnote 27: J. Martínez Millán - M. Rivero Rodríguez (a cura di), Centros de poder italianos en la Monarquía Hispánica (siglos XV-XVIII), 3 voll., Madrid, Editorial Polifemo, 2010.
+   – PDF page 134, footnote 18: P. Volpini, Razón dinástica, razón política e intereses personales. La presencia de miembros de la dinastía Medici en la Corte de España en el siglo XVI, in Centros de Poder italianos en la Monarquía hispánica (XV-XVIII), a cura di J. Martínez Millán –M. Rivero Rodríguez, vol. I, Madrid, Polifemo, 2010, pp. 207-226
 
-54. A. Zannini, Strategie politiche ed economia feudale della Repubblica di Genova (secoli XVI-XVIII). ‘Un buon negotio con qualche contrarietà’, in «Atti della Società Ligure di Storia Patria. Nuova Serie», XLV/3 (2005), pp. 17 e 18.
-   – PDF page 10, footnote 36: A. Zannini, Strategie politiche ed economia feudale della Repubblica di Genova (secoli XVI-XVIII). ‘Un buon negotio con qualche contrarietà’, in «Atti della Società Ligure di Storia Patria. Nuova Serie», XLV/3 (2005), pp. 17 e 18.
+54. M. Rivero Rodríguez, La monarquía de los Austrias, Madrid, Alianza Editorial, 2017.
+   – PDF page 23, footnote 27: M. Rivero Rodríguez, La monarquía de los Austrias, Madrid, Alianza Editorial, 2017.
 
-55. M. Fusaro, Reti commerciali e traffici globali in età moderna, Roma-Bari, Laterza, 2008
-   – PDF pages 10–11, footnote 38: M. Fusaro, Reti commerciali e traffici globali in età moderna, Roma-Bari, Laterza, 2008
+55. M. Herrero Sánchez, La red diplomática de las Provincias Unidas en la corte española durante la segunda mitad del siglo XVII, in «Dimensioni e problemi della ricerca storica», vol. 1, 2014, pp. 131-163
+   – PDF page 24, footnote 28: M. Herrero Sánchez, La red diplomática de las Provincias Unidas en la corte española durante la segunda mitad del siglo XVII, in «Dimensioni e problemi della ricerca storica», vol. 1, 2014, pp. 131-163
 
-56. M. Herrero Sánchez, Conectores sefarditas en una monarquía policéntrica. El caso Belmonte/Schonenberg en la articulación de las relaciones hispano-neerlandesas durante la segunda mitad del siglo XVII, in «Hispania», LXXVI, 253, 2016, pp. 445-472
-   – PDF pages 10–11, footnote 38: M. Herrero Sánchez, Conectores sefarditas en una monarquía policéntrica. El caso Belmonte/Schonenberg en la articulación de las relaciones hispano-neerlandesas durante la segunda mitad del siglo XVII, in «Hispania», LXXVI, 253, 2016, pp. 445-472
+56. R. González Cuerva, La Historia global de la diplomacia desde la Monarquía Hispana, in «Chronica Nova», 44, 2018, pp. 21-54
+   – PDF page 24, footnote 28: R. González Cuerva, La Historia global de la diplomacia desde la Monarquía Hispana, in «Chronica Nova», 44, 2018, pp. 21-54
 
-57. M. Herrero Sánchez – K. Klemens, Connectors, Networks and Commercial Systems. Approaches to the study of early modern maritime commercial history, in Merchants and Trade Networks in the Atlantic and the Mediterranean
-   – PDF pages 10–11, footnote 38: M. Herrero Sánchez – K. Klemens, Connectors, Networks and Commercial Systems. Approaches to the study of early modern maritime commercial history, in Merchants and Trade Networks in the Atlantic and the Mediterranean
+57. M. Herrero Sánchez, La Monarquía Hispánica y las Repúblicas europeas. El modelo republicano en una Monarquía de ciudades, in Repúblicas y republicanismo en la Europa moderna (siglos XVI-XVIII), a cura di id., Madrid, Fondo de Cultura Económica, 2017, pp. 273-326
+   – PDF page 24, footnote 29: M. Herrero Sánchez, La Monarquía Hispánica y las Repúblicas europeas. El modelo republicano en una Monarquía de ciudades, in Repúblicas y republicanismo en la Europa moderna (siglos XVI-XVIII), a cura di id., Madrid, Fondo de Cultura Económica, 2017, pp. 273-326
 
-58. Connectors of commercial maritime systems, a cura di M. Herrero Sánchez - K. Kaps, New York, Routledge, 2017, pp. 1-37
-   – PDF pages 10–11, footnote 38: Connectors of commercial maritime systems, a cura di M. Herrero Sánchez - K. Kaps, New York, Routledge, 2017, pp. 1-37
+58. J. J. Ruiz Ibáñez, Las milicias del rey de España. Sociedad, política e identidad en las Monarquías ibéricas, México - Madrid, Fondo de Cultura Económica, 2009.
+   – PDF page 24, footnote 29: J. J. Ruiz Ibáñez, Las milicias del rey de España. Sociedad, política e identidad en las Monarquías ibéricas, México - Madrid, Fondo de Cultura Económica, 2009.
 
-59. A. Crespo Solana, El comercio colonial español en la Carrera de Indias: historiografía y método en el análisis de una estrategia de redes, in «Anuario de Estudios Americanos», LXXV, 2, 2018, pp. 577-606
-   – PDF pages 10–11, footnote 38: A. Crespo Solana, El comercio colonial español en la Carrera de Indias: historiografía y método en el análisis de una estrategia de redes, in «Anuario de Estudios Americanos», LXXV, 2, 2018, pp. 577-606
+59. A. Rodríguez Martínez, Negociación, poder y soberanía en los Países Bajos (1598-1621), discussa presso l’Università Pablo de Olavide nel 2022. Disponibile in https://rio.upo.es/xmlui/handle/10433/13220 [consultato: 13/12/22].
+   – PDF page 24, footnote 29: A. Rodríguez Martínez, Negociación, poder y soberanía en los Países Bajos (1598-1621), discussa presso l’Università Pablo de Olavide nel 2022. Disponibile in https://rio.upo.es/xmlui/handle/10433/13220 [consultato: 13/12/22].
 
-60. B. Maréchaux, Los asentistas de galeras genoveses y la articulación naval de un imperio policéntrico (siglos XVI-XVII), in «Hispania», LXXX, 264, 2020, pp. 47-77
-   – PDF pages 10–11, footnote 38: B. Maréchaux, Los asentistas de galeras genoveses y la articulación naval de un imperio policéntrico (siglos XVI-XVII), in «Hispania», LXXX, 264, 2020, pp. 47-77
+60. M. Herrero Sánchez, Las Repúblicas mercantiles, ;Alternativa al modelo dinástico? Génova, Las Provincias Unidas y la Monarquía Hispánica en la segunda mitad del siglo XVII, in España y las 17 Provincias de los Países Bajos. Una revisión historiográfica (siglos XVI-XVIII), a cura di A. Crespo Solana - M. Herrero Sánchez, vol. I, Córdoba, Universidad de Córdoba, 2002, pp. 189-227
+   – PDF page 24, footnote 31: M. Herrero Sánchez, Las Repúblicas mercantiles, ;Alternativa al modelo dinástico? Génova, Las Provincias Unidas y la Monarquía Hispánica en la segunda mitad del siglo XVII, in España y las 17 Provincias de los Países Bajos. Una revisión historiográfica (siglos XVI-XVIII), a cura di A. Crespo Solana - M. Herrero Sánchez, vol. I, Córdoba, Universidad de Córdoba, 2002, pp. 189-227
+   – PDF page 24, footnote 31: Id.
 
-61. X. Gil Pujol, De diademas y circunferencias, de provincias y periferias, in La diadema del Rey. Vizcaya, Navarra, Aragón y Cerdeña en la Monarquía de España (siglos XVI-XVIII), a cura di J. Arrieta - X. Gil - J. Morales, Bilbao, Universidad del País Vasco, 2017, pp. 17-49: 25-26.
-   – PDF page 11, footnote 39: X. Gil Pujol, De diademas y circunferencias, de provincias y periferias, in La diadema del Rey. Vizcaya, Navarra, Aragón y Cerdeña en la Monarquía de España (siglos XVI-XVIII), a cura di J. Arrieta - X. Gil - J. Morales, Bilbao, Universidad del País Vasco, 2017, pp. 17-49: 25-26.
+61. Introducción: líneas de análisis y debates conceptuales en torno al estudio de las repúblicas y el republicanismo en la Europa moderna, in Repúblicas y republicanismo ...
+   – PDF page 24, footnote 31: Introducción: líneas de análisis y debates conceptuales en torno al estudio de las repúblicas y el republicanismo en la Europa moderna, in Repúblicas y republicanismo ...
 
-62. B. Yun Casalilla, Las redes del Imperio. Élites sociales en la articulación de la Monarquía Hispánica, 1492-1714, Madrid, Marcial Pons, 2009
-   – PDF page 11, footnote 40: B. Yun Casalilla, Las redes del Imperio. Élites sociales en la articulación de la Monarquía Hispánica, 1492-1714, Madrid, Marcial Pons, 2009
+62. , cit., pp. 17-89.
+   – PDF page 24, footnote 31: , cit., pp. 17-89.
 
-63. B. Aram – B. Yun Casalilla, Global Goods and the Spanish Empire, 1492-1824. Circulation, Resistance and Diversity, New York, Palgrave, 2014.
-   – PDF page 11, footnote 40: B. Aram – B. Yun Casalilla, Global Goods and the Spanish Empire, 1492-1824. Circulation, Resistance and Diversity, New York, Palgrave, 2014.
+63. C. Bitossi, Il governo dei magnifici. Patriziato e politica a Genova fra Cinque e Seicento, Genova, Edizioni Culturali Internazionali Genova, 1990
+   – PDF page 25, footnote 32: C. Bitossi, Il governo dei magnifici. Patriziato e politica a Genova fra Cinque e Seicento, Genova, Edizioni Culturali Internazionali Genova, 1990
 
-64. J. F. Pardo Molero – M. Lomas Cortés (a cura di), Oficiales reales. Los ministros de la Monarquía católica (siglos XVI-XVII), Valencia, Universitat de València, 2012
-   – PDF page 11, footnote 41: J. F. Pardo Molero – M. Lomas Cortés (a cura di), Oficiales reales. Los ministros de la Monarquía católica (siglos XVI-XVII), Valencia, Universitat de València, 2012
+64. J
+   – PDF page 25, footnote 32: J
 
-65. A. Esteban Estríngana (a cura di), Servir al rey en la Monarquía de los Austrias. Medios, fines y logros del servicio al soberano en los siglos XVI y XVII, Madrid, Sílex, 2012
-   – PDF page 11, footnote 41: A. Esteban Estríngana (a cura di), Servir al rey en la Monarquía de los Austrias. Medios, fines y logros del servicio al soberano en los siglos XVI y XVII, Madrid, Sílex, 2012
+65. Adams, The Familial State and Merchant Capitalism in Early Modern Europe, New York, Cornell University Press, 2005.
+   – PDF page 25, footnote 32: Adams, The Familial State and Merchant Capitalism in Early Modern Europe, New York, Cornell University Press, 2005.
 
-66. M. Aglietti – A. Franganillo Álvarez - J. A. López Anguita (a cura di), Élites e reti di potere
-   – PDF page 11, footnote 41: M. Aglietti – A. Franganillo Álvarez - J. A. López Anguita (a cura di), Élites e reti di potere
+66. M. van Gelderen - Q. Skinner (a cura di), Republicanism. A Shared European Heritage, Cambridge, Cambridge University Press, 2002.
+   – PDF page 25, footnote 33: M. van Gelderen - Q. Skinner (a cura di), Republicanism. A Shared European Heritage, Cambridge, Cambridge University Press, 2002.
 
-67. Strategie d'integrazione nell'Europa di età moderna, Pisa, Pisa University Press, 2016.
-   – PDF page 11, footnote 41: Strategie d'integrazione nell'Europa di età moderna, Pisa, Pisa University Press, 2016.
+67. F. Venturi, Utopia e riforma nell’Illuminismo, Torino, Einaudi, 2001.
+   – PDF page 25, footnote 34: F. Venturi, Utopia e riforma nell’Illuminismo, Torino, Einaudi, 2001.
 
-68. S. Schaffer - L. Roberts - K. Raj - J. Delbourgo (a cura di), The Brokered World: Go-Betweens and Global Intelligence, 1770-1820, Sagamore Beach, MA, Science History Publications, 2009.
-   – PDF page 11, footnote 42: S. Schaffer - L. Roberts - K. Raj - J. Delbourgo (a cura di), The Brokered World: Go-Betweens and Global Intelligence, 1770-1820, Sagamore Beach, MA, Science History Publications, 2009.
+68. E. Zucchi, Republics in Comparison
+   – PDF page 25, footnote 34: E. Zucchi, Republics in Comparison
 
-69. R. Grafe – A. Irigoin, A stakeholder empire: the political economy of Spanish imperial rule in America, in «The Economic History Review», LXV, 2, 2012, pp. 609-651
-   – PDF page 12, footnote 45: R. Grafe – A. Irigoin, A stakeholder empire: the political economy of Spanish imperial rule in America, in «The Economic History Review», LXV, 2, 2012, pp. 609-651
+69. Cross-cultural perspectives on Genoa, Venice and the United Provinces in Italian literature (1650-1699), in «History of European Ideas», 48, 2022, pp. 367-381.
+   – PDF page 25, footnote 34: Cross-cultural perspectives on Genoa, Venice and the United Provinces in Italian literature (1650-1699), in «History of European Ideas», 48, 2022, pp. 367-381.
 
-70. J. M. Escribano-Paez, Juan Rena and the Frontier of Spanish Empire, New York, Routledge, 2020.
-   – PDF page 12, footnote 45: J. M. Escribano-Paez, Juan Rena and the Frontier of Spanish Empire, New York, Routledge, 2020.
+70. M. Herrero Sánchez, Republican diplomacy and the power balance in Europe, in War, Trade and Neutrality. Europe and the Mediterranean in the Seventeenth and Eighteenth centuries, a cura di A. Alimento, Milano, FrancoAngeli, 2011, pp. 23-40.
+   – PDF page 25, footnote 34: M. Herrero Sánchez, Republican diplomacy and the power balance in Europe, in War, Trade and Neutrality. Europe and the Mediterranean in the Seventeenth and Eighteenth centuries, a cura di A. Alimento, Milano, FrancoAngeli, 2011, pp. 23-40.
 
-71. A. Barreto Xavier- F. Palomo - R. Stumpf (a cura di), Monarquias Ibéricas em Perspectiva Comparada (Sécs. XVI-XVIII). Dinâmicas Imperiais e Circulação de Modelos Administrativos, Lisboa,
-   – PDF page 12, footnote 46: A. Barreto Xavier- F. Palomo - R. Stumpf (a cura di), Monarquias Ibéricas em Perspectiva Comparada (Sécs. XVI-XVIII). Dinâmicas Imperiais e Circulação de Modelos Administrativos, Lisboa,
+71. G. Marcocci, Too Much to Rule: States and Empires across the Early Modern World, in «Journal of Early Modern History», 20, 2016, pp. 511-525: 525.
+   – PDF page 26, footnote 36: G. Marcocci, Too Much to Rule: States and Empires across the Early Modern World, in «Journal of Early Modern History», 20, 2016, pp. 511-525: 525.
+   – PDF page 27, footnote 44: G. Marcocci, Too much to rule, cit., pp. 521-522.
+   – PDF page 28, footnote 46: G. Marcocci, Iberian explorations. The construction of global empires (1450-1650), in The Iberian World, cit., pp. 283-299: 283
 
-72. ICS, 2018.
-   – PDF page 12, footnote 46: ICS, 2018.
+72. A. Zannini, Strategie politiche ed economia feudale della Repubblica di Genova (secoli XVI-XVIII). ‘Un buon negotio con qualche contrarietà’, in «Atti della Società Ligure di Storia Patria. Nuova Serie», XLV/3 (2005), pp. 17 e 18.
+   – PDF page 26, footnote 36: A. Zannini, Strategie politiche ed economia feudale della Repubblica di Genova (secoli XVI-XVIII). ‘Un buon negotio con qualche contrarietà’, in «Atti della Società Ligure di Storia Patria. Nuova Serie», XLV/3 (2005), pp. 17 e 18.
+   – PDF page 111, footnote 33: A. Zannini, Strategie politiche, cit
 
-73. M. Herrero Sánchez, Una república mercantil en la
-   – PDF page 12, footnote 46: M. Herrero Sánchez, Una república mercantil en la
+73. M. Fusaro, Reti commerciali e traffici globali in età moderna, Roma-Bari, Laterza, 2008
+   – PDF pages 26–27, footnote 38: M. Fusaro, Reti commerciali e traffici globali in età moderna, Roma-Bari, Laterza, 2008
 
-74. órbita de la monarquía católica (1528-1684). Hegemonía y decadencia del agregado hispano-genovés, in Sardegna, Spagna e Stati italiani nell'età di Carlo V, a cura di B. Anatra - F. Manconi, Roma, Carocci editore, 2001, pp. 183-199
-   – PDF page 12, footnote 46: órbita de la monarquía católica (1528-1684). Hegemonía y decadencia del agregado hispano-genovés, in Sardegna, Spagna e Stati italiani nell'età di Carlo V, a cura di B. Anatra - F. Manconi, Roma, Carocci editore, 2001, pp. 183-199
+74. M. Herrero Sánchez, Conectores sefarditas en una monarquía policéntrica. El caso Belmonte/Schonenberg en la articulación de las relaciones hispano-neerlandesas durante la segunda mitad del siglo XVII, in «Hispania», LXXVI, 253, 2016, pp. 445-472
+   – PDF pages 26–27, footnote 38: M. Herrero Sánchez, Conectores sefarditas en una monarquía policéntrica. El caso Belmonte/Schonenberg en la articulación de las relaciones hispano-neerlandesas durante la segunda mitad del siglo XVII, in «Hispania», LXXVI, 253, 2016, pp. 445-472
 
-75. A. Pacini, I presupposti del “secolo dei genovesi”. La Riforma del 1528, Genova, Società Ligure di Storia Patria, 1990.
-   – PDF page 12, footnote 46: A. Pacini, I presupposti del “secolo dei genovesi”. La Riforma del 1528, Genova, Società Ligure di Storia Patria, 1990.
+75. M. Herrero Sánchez – K. Klemens, Connectors, Networks and Commercial Systems. Approaches to the study of early modern maritime commercial history, in Merchants and Trade Networks in the Atlantic and the Mediterranean
+   – PDF pages 26–27, footnote 38: M. Herrero Sánchez – K. Klemens, Connectors, Networks and Commercial Systems. Approaches to the study of early modern maritime commercial history, in Merchants and Trade Networks in the Atlantic and the Mediterranean
 
-76. C. Álvarez Nogal - C. Chamley, La crisis financiera de Castilla en 1575-1577: fiscalidad y estrategia, in «Revista de la Historia de la Economia y de la Empresa», VII, 2013, pp. 187-211
-   – PDF page 13, footnote 48: C. Álvarez Nogal - C. Chamley, La crisis financiera de Castilla en 1575-1577: fiscalidad y estrategia, in «Revista de la Historia de la Economia y de la Empresa», VII, 2013, pp. 187-211
+76. Connectors of commercial maritime systems, a cura di M. Herrero Sánchez - K. Kaps, New York, Routledge, 2017, pp. 1-37
+   – PDF pages 26–27, footnote 38: Connectors of commercial maritime systems, a cura di M. Herrero Sánchez - K. Kaps, New York, Routledge, 2017, pp. 1-37
+   – PDF page 80, footnote 20: Connectors of commercial maritime systems, a cura di M. Herrero Sánchez - K. Kaps, Routledge, 2017, pp. 109-129
+   – PDF page 80, footnote 20: M. F. Fernández Chaves - M. Gamero Rojas, Nations? What nations? Business in the shapping of international trade networks: Seville in the eighteenth century, in Merchants and trade, cit., a cura di M. Herrero Sánchez e K. Kaps, pp. 145-168
 
-77. Debt policy under constraints: Philip II, the Cortes, and Genoese bankers, in «Economic History Review», LXVII, 1, 2014, pp. 192-213
-   – PDF page 13, footnote 48: Debt policy under constraints: Philip II, the Cortes, and Genoese bankers, in «Economic History Review», LXVII, 1, 2014, pp. 192-213
+77. A. Crespo Solana, El comercio colonial español en la Carrera de Indias: historiografía y método en el análisis de una estrategia de redes, in «Anuario de Estudios Americanos», LXXV, 2, 2018, pp. 577-606
+   – PDF pages 26–27, footnote 38: A. Crespo Solana, El comercio colonial español en la Carrera de Indias: historiografía y método en el análisis de una estrategia de redes, in «Anuario de Estudios Americanos», LXXV, 2, 2018, pp. 577-606
 
-78. M. Drelichman - H. J. Voth, Lending to the Borrower from Hell: Debt, Taxes, and Default in the Age of Philip II, Princeton, Princeton University Press, 2014.
-   – PDF page 13, footnote 48: M. Drelichman - H. J. Voth, Lending to the Borrower from Hell: Debt, Taxes, and Default in the Age of Philip II, Princeton, Princeton University Press, 2014.
+78. B. Maréchaux, Los asentistas de galeras genoveses y la articulación naval de un imperio policéntrico (siglos XVI-XVII), in «Hispania», LXXX, 264, 2020, pp. 47-77
+   – PDF pages 26–27, footnote 38: B. Maréchaux, Los asentistas de galeras genoveses y la articulación naval de un imperio policéntrico (siglos XVI-XVII), in «Hispania», LXXX, 264, 2020, pp. 47-77
+   – PDF page 45, footnote 31: B. Maréchaux, Los asentistas de galeras, cit.
+   – PDF page 45, footnote 31: id.,
 
-79. A. Domínguez Ortiz, Los extranjeros en la vida española durante el siglo XVII, in «Estudios de Historia Social de España», II, 4, 1960, pp. 293-426.
-   – PDF page 13, footnote 49: A. Domínguez Ortiz, Los extranjeros en la vida española durante el siglo XVII, in «Estudios de Historia Social de España», II, 4, 1960, pp. 293-426.
+79. X. Gil Pujol, De diademas y circunferencias, de provincias y periferias, in La diadema del Rey. Vizcaya, Navarra, Aragón y Cerdeña en la Monarquía de España (siglos XVI-XVIII), a cura di J. Arrieta - X. Gil - J. Morales, Bilbao, Universidad del País Vasco, 2017, pp. 17-49: 25-26.
+   – PDF page 27, footnote 39: X. Gil Pujol, De diademas y circunferencias, de provincias y periferias, in La diadema del Rey. Vizcaya, Navarra, Aragón y Cerdeña en la Monarquía de España (siglos XVI-XVIII), a cura di J. Arrieta - X. Gil - J. Morales, Bilbao, Universidad del País Vasco, 2017, pp. 17-49: 25-26.
 
-80. G. Gaudin - A. Castillo Gómez - M. Gómez - R. Stumpf, Vencer la distancia: Actores y prácticas del gobierno de los imperios español y portugués, in «Nuevo Mundo. Mundos Nuevos», 2017. Disponibile in https://journals.openedition.org/nuevomundo/71453 [consultato: 14/12/2022]
-   – PDF page 14, footnote 51: G. Gaudin - A. Castillo Gómez - M. Gómez - R. Stumpf, Vencer la distancia: Actores y prácticas del gobierno de los imperios español y portugués, in «Nuevo Mundo. Mundos Nuevos», 2017. Disponibile in https://journals.openedition.org/nuevomundo/71453 [consultato: 14/12/2022]
+80. B. Yun Casalilla, Las redes del Imperio. Élites sociales en la articulación de la Monarquía Hispánica, 1492-1714, Madrid, Marcial Pons, 2009
+   – PDF page 27, footnote 40: B. Yun Casalilla, Las redes del Imperio. Élites sociales en la articulación de la Monarquía Hispánica, 1492-1714, Madrid, Marcial Pons, 2009
 
-81. G. Doria, Conoscenza del mercato e sistema informativo: il know-how dei mercanti-finanzieri genovesi nei secoli XVI e XVII, in La repubblica internazionale del denaro tra XV e XVII, a cura di A. De Maddalena – H. Kellenbenz, Bologna, II Mulino, 1986, pp. 57-122
-   – PDF page 14, footnote 52: G. Doria, Conoscenza del mercato e sistema informativo: il know-how dei mercanti-finanzieri genovesi nei secoli XVI e XVII, in La repubblica internazionale del denaro tra XV e XVII, a cura di A. De Maddalena – H. Kellenbenz, Bologna, II Mulino, 1986, pp. 57-122
+81. B. Aram – B. Yun Casalilla, Global Goods and the Spanish Empire, 1492-1824. Circulation, Resistance and Diversity, New York, Palgrave, 2014.
+   – PDF page 27, footnote 40: B. Aram – B. Yun Casalilla, Global Goods and the Spanish Empire, 1492-1824. Circulation, Resistance and Diversity, New York, Palgrave, 2014.
 
-82. A. Crespo Solana, Dutch Mercantile Networks and the Trade with the Hispanic Port Cities in the Atlantic (1648-1778) in Redes y negocios globales en el mundo
-   – PDF page 14, footnote 52: A. Crespo Solana, Dutch Mercantile Networks and the Trade with the Hispanic Port Cities in the Atlantic (1648-1778) in Redes y negocios globales en el mundo
+82. J. F. Pardo Molero – M. Lomas Cortés (a cura di), Oficiales reales. Los ministros de la Monarquía católica (siglos XVI-XVII), Valencia, Universitat de València, 2012
+   – PDF page 27, footnote 41: J. F. Pardo Molero – M. Lomas Cortés (a cura di), Oficiales reales. Los ministros de la Monarquía católica (siglos XVI-XVII), Valencia, Universitat de València, 2012
 
-83. ibérico, siglos XVI-XVIII, a cura di N. Böttcher – B. Hausberger – A. Ibarra, Frankfurt am Main, Vervuert-El Colegio de México, 2011, pp. 107-142.
-   – PDF page 14, footnote 52: ibérico, siglos XVI-XVIII, a cura di N. Böttcher – B. Hausberger – A. Ibarra, Frankfurt am Main, Vervuert-El Colegio de México, 2011, pp. 107-142.
+83. A. Esteban Estríngana (a cura di), Servir al rey en la Monarquía de los Austrias. Medios, fines y logros del servicio al soberano en los siglos XVI y XVII, Madrid, Sílex, 2012
+   – PDF page 27, footnote 41: A. Esteban Estríngana (a cura di), Servir al rey en la Monarquía de los Austrias. Medios, fines y logros del servicio al soberano en los siglos XVI y XVII, Madrid, Sílex, 2012
 
-84. J. Petitjean, Gênes et le bon gouvernement de l'information (1665-1670), in «Cahiers de la Méditerranée», 85, 2012, pp. 215-232. In https://journals.openedition.org/cdlm/6807#toctoln2 [consultato: 09/12/2022]
-   – PDF page 14, footnote 52: J. Petitjean, Gênes et le bon gouvernement de l'information (1665-1670), in «Cahiers de la Méditerranée», 85, 2012, pp. 215-232. In https://journals.openedition.org/cdlm/6807#toctoln2 [consultato: 09/12/2022]
+84. M. Aglietti – A. Franganillo Álvarez - J. A. López Anguita (a cura di), Élites e reti di potere
+   – PDF page 27, footnote 41: M. Aglietti – A. Franganillo Álvarez - J. A. López Anguita (a cura di), Élites e reti di potere
 
-85. W. Reinhard, Las élites del poder y la construcción del Estado, Madrid, Fondo de Cultura Económica, 1997
-   – PDF page 15, footnote 55: W. Reinhard, Las élites del poder y la construcción del Estado, Madrid, Fondo de Cultura Económica, 1997
+85. Strategie d'integrazione nell'Europa di età moderna, Pisa, Pisa University Press, 2016.
+   – PDF page 27, footnote 41: Strategie d'integrazione nell'Europa di età moderna, Pisa, Pisa University Press, 2016.
 
-86. J. M. Imízcoz Beunza, Elites administrativas, redes cortesanas y captación de recursos en la construcción social del Estado moderno, in «Trocadero», 19, 2007, pp. 11-30.
-   – PDF page 15, footnote 55: J. M. Imízcoz Beunza, Elites administrativas, redes cortesanas y captación de recursos en la construcción social del Estado moderno, in «Trocadero», 19, 2007, pp. 11-30.
+86. S. Schaffer - L. Roberts - K. Raj - J. Delbourgo (a cura di), The Brokered World: Go-Betweens and Global Intelligence, 1770-1820, Sagamore Beach, MA, Science History Publications, 2009.
+   – PDF page 27, footnote 42: S. Schaffer - L. Roberts - K. Raj - J. Delbourgo (a cura di), The Brokered World: Go-Betweens and Global Intelligence, 1770-1820, Sagamore Beach, MA, Science History Publications, 2009.
 
-87. E. Soria Mesa, El cambio inmóvil. Transformaciones y permanencias en una élite de poder (Córdoba, siglos XVI-XIX), Córdoba, Ediciones de La Posada, 2000.
-   – PDF page 15, footnote 55: E. Soria Mesa, El cambio inmóvil. Transformaciones y permanencias en una élite de poder (Córdoba, siglos XVI-XIX), Córdoba, Ediciones de La Posada, 2000.
+87. R. Grafe – A. Irigoin, A stakeholder empire: the political economy of Spanish imperial rule in America, in «The Economic History Review», LXV, 2, 2012, pp. 609-651
+   – PDF page 28, footnote 45: R. Grafe – A. Irigoin, A stakeholder empire: the political economy of Spanish imperial rule in America, in «The Economic History Review», LXV, 2, 2012, pp. 609-651
 
-88. R. Valladares, Católico yugo. La idea de obediencia en la España de los Austrias, 1500-1700, Madrid, Agencia estatal Boletín Oficial del Estado - Centro de Estudios Políticos e Institucionales, 2021
-   – PDF page 15, footnote 57: R. Valladares, Católico yugo. La idea de obediencia en la España de los Austrias, 1500-1700, Madrid, Agencia estatal Boletín Oficial del Estado - Centro de Estudios Políticos e Institucionales, 2021
+88. J. M. Escribano-Paez, Juan Rena and the Frontier of Spanish Empire, New York, Routledge, 2020.
+   – PDF page 28, footnote 45: J. M. Escribano-Paez, Juan Rena and the Frontier of Spanish Empire, New York, Routledge, 2020.
 
-89. B. Yun Casalilla, Marte contra Minerva. El precio del Imperio español, c. 1450-1600, Barcelona, Crítica, 2004, p. 562.
-   – PDF page 15, footnote 57: B. Yun Casalilla, Marte contra Minerva. El precio del Imperio español, c. 1450-1600, Barcelona, Crítica, 2004, p. 562.
+89. A. Barreto Xavier- F. Palomo - R. Stumpf (a cura di), Monarquias Ibéricas em Perspectiva Comparada (Sécs. XVI-XVIII). Dinâmicas Imperiais e Circulação de Modelos Administrativos, Lisboa,
+   – PDF page 28, footnote 46: A. Barreto Xavier- F. Palomo - R. Stumpf (a cura di), Monarquias Ibéricas em Perspectiva Comparada (Sécs. XVI-XVIII). Dinâmicas Imperiais e Circulação de Modelos Administrativos, Lisboa,
 
-90. A. Musi, Il feudalesimo nell'Europa Moderna, Bologna, II Mulino, 2007.
-   – PDF page 15, footnote 59: A. Musi, Il feudalesimo nell'Europa Moderna, Bologna, II Mulino, 2007.
+90. ICS, 2018.
+   – PDF page 28, footnote 46: ICS, 2018.
 
-91. J. J. Ruiz Ibáñez – G. Sabatini, Monarchy as Conquest: Violence, Social Opportunity, and Political Stability in the Establishment of the Hispanic Monarchy, in «The Journal of Modern History», 81, settembre 2009, pp. 501-536.
-   – PDF page 15, footnote 64: J. J. Ruiz Ibáñez – G. Sabatini, Monarchy as Conquest: Violence, Social Opportunity, and Political Stability in the Establishment of the Hispanic Monarchy, in «The Journal of Modern History», 81, settembre 2009, pp. 501-536.
-   – PDF page 16, footnote 61: O. Mazín – J. J. Ruiz Ibáñez, Historia mínima, cit., p. 221.
+91. M. Herrero Sánchez, Una república mercantil en la
+   – PDF page 28, footnote 46: M. Herrero Sánchez, Una república mercantil en la
 
-92. M. Herrero Sánchez, Urban Republicanism and Political Representation in the Spanish Monarchy, in M. Herrero Sánchez – J. Albareda, Political Representation in the Ancien Régime, Routledge, New York - London, 2018, pp. 319-333.
-   – PDF page 16, footnote 60: M. Herrero Sánchez, Urban Republicanism and Political Representation in the Spanish Monarchy, in M. Herrero Sánchez – J. Albareda, Political Representation in the Ancien Régime, Routledge, New York - London, 2018, pp. 319-333.
-   – PDF page 16, footnote 62: M. Herrero Sánchez, Spanish Theories, cit., p. 28.
+92. órbita de la monarquía católica (1528-1684). Hegemonía y decadencia del agregado hispano-genovés, in Sardegna, Spagna e Stati italiani nell'età di Carlo V, a cura di B. Anatra - F. Manconi, Roma, Carocci editore, 2001, pp. 183-199
+   – PDF page 28, footnote 46: órbita de la monarquía católica (1528-1684). Hegemonía y decadencia del agregado hispano-genovés, in Sardegna, Spagna e Stati italiani nell'età di Carlo V, a cura di B. Anatra - F. Manconi, Roma, Carocci editore, 2001, pp. 183-199
 
-93. J. J. Ruiz Ibáñez, Hispanofilia. Los tiempos de la hegemonía española, 2 voll., Madrid, Fondo de Cultura Económica, 2022
-   – PDF page 16, footnote 61: J. J. Ruiz Ibáñez, Hispanofilia. Los tiempos de la hegemonía española, 2 voll., Madrid, Fondo de Cultura Económica, 2022
+93. A. Pacini, I presupposti del “secolo dei genovesi”. La Riforma del 1528, Genova, Società Ligure di Storia Patria, 1990.
+   – PDF page 28, footnote 46: A. Pacini, I presupposti del “secolo dei genovesi”. La Riforma del 1528, Genova, Società Ligure di Storia Patria, 1990.
+
+94. C. Álvarez Nogal - C. Chamley, La crisis financiera de Castilla en 1575-1577: fiscalidad y estrategia, in «Revista de la Historia de la Economia y de la Empresa», VII, 2013, pp. 187-211
+   – PDF page 29, footnote 48: C. Álvarez Nogal - C. Chamley, La crisis financiera de Castilla en 1575-1577: fiscalidad y estrategia, in «Revista de la Historia de la Economia y de la Empresa», VII, 2013, pp. 187-211
+
+95. Debt policy under constraints: Philip II, the Cortes, and Genoese bankers, in «Economic History Review», LXVII, 1, 2014, pp. 192-213
+   – PDF page 29, footnote 48: Debt policy under constraints: Philip II, the Cortes, and Genoese bankers, in «Economic History Review», LXVII, 1, 2014, pp. 192-213
+
+96. M. Drelichman - H. J. Voth, Lending to the Borrower from Hell: Debt, Taxes, and Default in the Age of Philip II, Princeton, Princeton University Press, 2014.
+   – PDF page 29, footnote 48: M. Drelichman - H. J. Voth, Lending to the Borrower from Hell: Debt, Taxes, and Default in the Age of Philip II, Princeton, Princeton University Press, 2014.
+
+97. A. Domínguez Ortiz, Los extranjeros en la vida española durante el siglo XVII, in «Estudios de Historia Social de España», II, 4, 1960, pp. 293-426.
+   – PDF page 29, footnote 49: A. Domínguez Ortiz, Los extranjeros en la vida española durante el siglo XVII, in «Estudios de Historia Social de España», II, 4, 1960, pp. 293-426.
+
+98. G. Gaudin - A. Castillo Gómez - M. Gómez - R. Stumpf, Vencer la distancia: Actores y prácticas del gobierno de los imperios español y portugués, in «Nuevo Mundo. Mundos Nuevos», 2017. Disponibile in https://journals.openedition.org/nuevomundo/71453 [consultato: 14/12/2022]
+   – PDF page 30, footnote 51: G. Gaudin - A. Castillo Gómez - M. Gómez - R. Stumpf, Vencer la distancia: Actores y prácticas del gobierno de los imperios español y portugués, in «Nuevo Mundo. Mundos Nuevos», 2017. Disponibile in https://journals.openedition.org/nuevomundo/71453 [consultato: 14/12/2022]
+   – PDF page 106, footnote 20: G. Gaudin - A. Castillo Gómez - M. Gómez Gómez - R. Stumpf (a cura di), Vencer la distancia, cit.
+
+99. G. Doria, Conoscenza del mercato e sistema informativo: il know-how dei mercanti-finanzieri genovesi nei secoli XVI e XVII, in La repubblica internazionale del denaro tra XV e XVII secolo, a cura di A. De Maddalena – H. Kellenbenz, Bologna, II Mulino, 1986, pp. 57-122: 78.
+   – PDF page 30, footnote 52: G. Doria, Conoscenza del mercato e sistema informativo: il know-how dei mercanti-finanzieri genovesi nei secoli XVI e XVII, in La repubblica internazionale del denaro tra XV e XVII, a cura di A. De Maddalena – H. Kellenbenz, Bologna, II Mulino, 1986, pp. 57-122
+   – PDF page 35, footnote 6: G. Doria, Conoscenza del mercato e sistema informativo: il know-how dei mercanti-finanzieri genovesi nei secoli XVI e XVII, in La repubblica internazionale del denaro tra XV e XVII secolo, a cura di A. De Maddalena – H. Kellenbenz, Bologna, II Mulino, 1986, pp. 57-122: 78.
+
+100. A. Crespo Solana, Dutch Mercantile Networks and the Trade with the Hispanic Port Cities in the Atlantic (1648-1778) in Redes y negocios globales en el mundo
+   – PDF page 30, footnote 52: A. Crespo Solana, Dutch Mercantile Networks and the Trade with the Hispanic Port Cities in the Atlantic (1648-1778) in Redes y negocios globales en el mundo
+
+101. ibérico, siglos XVI-XVIII, a cura di N. Böttcher – B. Hausberger – A. Ibarra, Frankfurt am Main, Vervuert-El Colegio de México, 2011, pp. 107-142.
+   – PDF page 30, footnote 52: ibérico, siglos XVI-XVIII, a cura di N. Böttcher – B. Hausberger – A. Ibarra, Frankfurt am Main, Vervuert-El Colegio de México, 2011, pp. 107-142.
+
+102. J. Petitjean, Gênes et le bon gouvernement de l'information (1665-1670), in «Cahiers de la Méditerranée», 85, 2012, pp. 215-232. In https://journals.openedition.org/cdlm/6807#toctoln2 [consultato: 09/12/2022]
+   – PDF page 30, footnote 52: J. Petitjean, Gênes et le bon gouvernement de l'information (1665-1670), in «Cahiers de la Méditerranée», 85, 2012, pp. 215-232. In https://journals.openedition.org/cdlm/6807#toctoln2 [consultato: 09/12/2022]
+
+103. W. Reinhard, Las élites del poder y la construcción del Estado, Madrid, Fondo de Cultura Económica, 1997
+   – PDF page 31, footnote 55: W. Reinhard, Las élites del poder y la construcción del Estado, Madrid, Fondo de Cultura Económica, 1997
+
+104. J. M. Imízcoz Beunza, Elites administrativas, redes cortesanas y captación de recursos en la construcción social del Estado moderno, in «Trocadero», 19, 2007, pp. 11-30.
+   – PDF page 31, footnote 55: J. M. Imízcoz Beunza, Elites administrativas, redes cortesanas y captación de recursos en la construcción social del Estado moderno, in «Trocadero», 19, 2007, pp. 11-30.
+
+105. E. Soria Mesa, El cambio inmóvil. Transformaciones y permanencias en una élite de poder (Córdoba, siglos XVI-XIX), Córdoba, Ediciones de La Posada, 2000.
+   – PDF page 31, footnote 55: E. Soria Mesa, El cambio inmóvil. Transformaciones y permanencias en una élite de poder (Córdoba, siglos XVI-XIX), Córdoba, Ediciones de La Posada, 2000.
+
+106. R. Valladares, Católico yugo. La idea de obediencia en la España de los Austrias, 1500-1700, Madrid, Agencia estatal Boletín Oficial del Estado - Centro de Estudios Políticos e Institucionales, 2021
+   – PDF page 31, footnote 57: R. Valladares, Católico yugo. La idea de obediencia en la España de los Austrias, 1500-1700, Madrid, Agencia estatal Boletín Oficial del Estado - Centro de Estudios Políticos e Institucionales, 2021
+
+107. B. Yun Casalilla, Marte contra Minerva. El precio del Imperio español, c. 1450-1600, Barcelona, Crítica, 2004, p. 562.
+   – PDF page 31, footnote 57: B. Yun Casalilla, Marte contra Minerva. El precio del Imperio español, c. 1450-1600, Barcelona, Crítica, 2004, p. 562.
+
+108. A. Musi, Il feudalesimo nell'Europa Moderna, Bologna, II Mulino, 2007.
+   – PDF page 31, footnote 59: A. Musi, Il feudalesimo nell'Europa Moderna, Bologna, II Mulino, 2007.
+
+109. J. J. Ruiz Ibáñez – G. Sabatini, Monarchy as Conquest: Violence, Social Opportunity, and Political Stability in the Establishment of the Hispanic Monarchy, in «The Journal of Modern History», 81, settembre 2009, pp. 501-536.
+   – PDF page 31, footnote 64: J. J. Ruiz Ibáñez – G. Sabatini, Monarchy as Conquest: Violence, Social Opportunity, and Political Stability in the Establishment of the Hispanic Monarchy, in «The Journal of Modern History», 81, settembre 2009, pp. 501-536.
+   – PDF page 32, footnote 61: O. Mazín – J. J. Ruiz Ibáñez, Historia mínima, cit., p. 221.
+
+110. M. Herrero Sánchez, Urban Republicanism and Political Representation in the Spanish Monarchy, in M. Herrero Sánchez – J. Albareda, Political Representation in the Ancien Régime, Routledge, New York - London, 2018, pp. 319-333.
+   – PDF page 32, footnote 60: M. Herrero Sánchez, Urban Republicanism and Political Representation in the Spanish Monarchy, in M. Herrero Sánchez – J. Albareda, Political Representation in the Ancien Régime, Routledge, New York - London, 2018, pp. 319-333.
+   – PDF page 32, footnote 62: M. Herrero Sánchez, Spanish Theories, cit., p. 28.
+
+111. J. J. Ruiz Ibáñez, Hispanofilia. Los tiempos de la hegemonía española, 2 voll., Madrid, Fondo de Cultura Económica, 2022
+   – PDF page 32, footnote 61: J. J. Ruiz Ibáñez, Hispanofilia. Los tiempos de la hegemonía española, 2 voll., Madrid, Fondo de Cultura Económica, 2022
+
+112. P. Volpini, Pratiche diplomatiche e reti di relazione. Ambasciatori “minori” alla corte di Spagna (secoli XVI-XVII), in «Dimensioni e problemi della ricerca storica», 1, 2014, pp. 7-22: 7.
+   – PDF page 33, footnote 63: P. Volpini, Pratiche diplomatiche e reti di relazione. Ambasciatori “minori” alla corte di Spagna (secoli XVI-XVII), in «Dimensioni e problemi della ricerca storica», 1, 2014, pp. 7-22: 7.
+
+113. ciatori “
+   – PDF page 33, footnote 63: ciatori “
+
+114. ori
+   – PDF page 33, footnote 63: ori
+
+115. nella Spagna di età moderna. Uno sguardo europeo
+   – PDF page 33, footnote 63: nella Spagna di età moderna. Uno sguardo europeo
+
+116. cura
+   – PDF page 33, footnote 63: cura
+
+117. P. Vol
+   – PDF page 33, footnote 63: P. Vol
+
+118. R. Sabbatini – P. Volpini (a cura dì), Sulla diplomazia in età moderna
+   – PDF page 33, footnote 63: R. Sabbatini – P. Volpini (a cura dì), Sulla diplomazia in età moderna
+
+119. Politica, economia, religione, Milano, FrancoAngeli, 2011.
+   – PDF page 33, footnote 63: Politica, economia, religione, Milano, FrancoAngeli, 2011.
+
+120. P. Volpini, Ambasciatori nella prima età moderna tra corti italiane ed europee, Roma, Sapienza University Press, 2022
+   – PDF page 33, footnote 64: P. Volpini, Ambasciatori nella prima età moderna tra corti italiane ed europee, Roma, Sapienza University Press, 2022
+
+121. F. Trivellato, A Republic of Merchants?, in A. Molho e D. Ramada Curto (a cura di), Finding Europe: Discourses on Margins, Communities, Images, 13th to 18th Centuries. Oxford/New York, Berghahn Books, 2007, pp.133-158: 145-148.
+   – PDF page 34, footnote 1: F. Trivellato, A Republic of Merchants?, in A. Molho e D. Ramada Curto (a cura di), Finding Europe: Discourses on Margins, Communities, Images, 13th to 18th Centuries. Oxford/New York, Berghahn Books, 2007, pp.133-158: 145-148.
+
+122. H. Lapeyre, Une famille de marchands: les Ruiz. Contribution à l' histoire du commerce entre la France et l'Espagne au temps de Philippe II, Paris, EHESS, 1955
+   – PDF pages 34–35, footnote 2: H. Lapeyre, Une famille de marchands: les Ruiz. Contribution à l' histoire du commerce entre la France et l'Espagne au temps de Philippe II, Paris, EHESS, 1955
+
+123. V. Vázquez de Prada, Lettres marchandes d’Anvers, 4 voll. Paris, EHESS, 1960
+   – PDF pages 34–35, footnote 2: V. Vázquez de Prada, Lettres marchandes d’Anvers, 4 voll. Paris, EHESS, 1960
+
+124. F. Ruiz Martín, Lettres marchandes échangées entre Florence et Medina del Campo, Paris, SEVPEN, 1965
+   – PDF pages 34–35, footnote 2: F. Ruiz Martín, Lettres marchandes échangées entre Florence et Medina del Campo, Paris, SEVPEN, 1965
+
+125. J. Gentil da Silva, Stratégie des affaires à Lisbonne entre 1595 et 1607. Lettres marchandes des Rodrigues d’Evora et Viega, Paris, EHESS, 1956
+   – PDF pages 34–35, footnote 2: J. Gentil da Silva, Stratégie des affaires à Lisbonne entre 1595 et 1607. Lettres marchandes des Rodrigues d’Evora et Viega, Paris, EHESS, 1956
+   – PDF page 88, footnote 50: J. Gentil Da Silva, Stratégie, cit., p. 186.
+   – PDF page 88, footnote 50: Id., pp. 82 e 83.
+
+126. O. Lucas Villanueva, Las relaciones financieras entre España y Portugal, 1563-1580, in «Studia Historica», 23, 2001, pp. 173-198
+   – PDF pages 34–35, footnote 2: O. Lucas Villanueva, Las relaciones financieras entre España y Portugal, 1563-1580, in «Studia Historica», 23, 2001, pp. 173-198
+
+127. J. P. Priotti, Bilbao y sus mercaderes en el siglo XVI: genesis de un crecimiento, Bilbao, Diputación Foral de Bizkaia, 2005.
+   – PDF pages 34–35, footnote 2: J. P. Priotti, Bilbao y sus mercaderes en el siglo XVI: genesis de un crecimiento, Bilbao, Diputación Foral de Bizkaia, 2005.
+
+128. M. Basas Fernández, El consulado de Burgos en el siglo XVI, Madrid, Diputación Provincial de Bur- gos, 1963
+   – PDF pages 34–35, footnote 2: M. Basas Fernández, El consulado de Burgos en el siglo XVI, Madrid, Diputación Provincial de Bur- gos, 1963
+
+129. B. Bennassar, Facteurs sévillans au XVI siècle d’après des lettres marchandes, in «Annales. Economies, Sociétés, Civilisations», XII/1, 1957, pp. 60-70
+   – PDF pages 34–35, footnote 2: B. Bennassar, Facteurs sévillans au XVI siècle d’après des lettres marchandes, in «Annales. Economies, Sociétés, Civilisations», XII/1, 1957, pp. 60-70
+
+130. E. Lorenzo Sanz, Los Ruiz Embito en el comercio con Sevilla y América, in Historia de Medina del Campo: Auge de las ferias y decadencia de Medina, a cura di E. Lorenzo Sanz, vol
+   – PDF pages 34–35, footnote 2: E. Lorenzo Sanz, Los Ruiz Embito en el comercio con Sevilla y América, in Historia de Medina del Campo: Auge de las ferias y decadencia de Medina, a cura di E. Lorenzo Sanz, vol
+
+131. II, Valladolid, Ayuntamiento de Medina del Campo, 1986, pp. 393-435
+   – PDF pages 34–35, footnote 2: II, Valladolid, Ayuntamiento de Medina del Campo, 1986, pp. 393-435
+
+132. O. Lucas Villanueva, El comercio internacional castellano a través del puerto de Laredo en la época de Felipe II según la correspondencia de Simón Ruiz, Santander, Universidad de Cantabria, 2009.
+   – PDF pages 34–35, footnote 2: O. Lucas Villanueva, El comercio internacional castellano a través del puerto de Laredo en la época de Felipe II según la correspondencia de Simón Ruiz, Santander, Universidad de Cantabria, 2009.
+
+133. F. Ruiz Martín, Pequeño capitalismo, gran capitalismo. Simón Ruiz y sus negocios en Florencia, Barcelona, Crítica, 1990. pp. 206-208.
+   – PDF page 35, footnote 3: F. Ruiz Martín, Pequeño capitalismo, gran capitalismo. Simón Ruiz y sus negocios en Florencia, Barcelona, Crítica, 1990. pp. 206-208.
+   – PDF page 40, footnote 14: F. Ruiz Martín, Pequeño, cit., p. 98.
+
+134. L. Pezzolo - G. Tattara, Una fiera senza luogo': Was Bisenzone an International Capital Market in Sixteenth-Century Italy?, in «The Journal of Economic History», 64/4, 2008, pp. 1098-1122
+   – PDF page 36, footnote 8: L. Pezzolo - G. Tattara, Una fiera senza luogo': Was Bisenzone an International Capital Market in Sixteenth-Century Italy?, in «The Journal of Economic History», 64/4, 2008, pp. 1098-1122
+   – PDF pages 44–45, footnote 29: L. Pezzolo - G. Tattara, ‘Una fiera senza luogo’, cit.
+
+135. R. Carande, Cartas de mercaderes (en torno a 1575), in «Moneda y Crédito», 9, 1944, pp. 1-37.
+   – PDF page 36, footnote 8: R. Carande, Cartas de mercaderes (en torno a 1575), in «Moneda y Crédito», 9, 1944, pp. 1-37.
+
+136. I. Iannuzzi, Las cartas desde Roma: la importancia de las redes familiares, in Más que negocios. Simón Ruiz, un banquero español del siglo XVI entre las penínsulas ibérica e italiana, a cura di J. I. Pulido Serrano, Madrid, Iberoamericana, 2017, pp. 83-122.
+   – PDF page 36, footnote 9: I. Iannuzzi, Las cartas desde Roma: la importancia de las redes familiares, in Más que negocios. Simón Ruiz, un banquero español del siglo XVI entre las penínsulas ibérica e italiana, a cura di J. I. Pulido Serrano, Madrid, Iberoamericana, 2017, pp. 83-122.
+   – PDF page 39, footnote 12: J. I. Pulido Serrano, Honores y negocios. Los caballeros de la Orden de San Juan en el entorno de Simón Ruiz, in Más que negocios, cit., pp. 123-166
+
+137. C. Antunes – A. Pólonia (a cura di), Beyond Empires: Global, Self-Organizing, Cross-Imperial Networks, 1500-1800, Leiden - Boston, Brill, 2016
+   – PDF page 37, footnote 11: C. Antunes – A. Pólonia (a cura di), Beyond Empires: Global, Self-Organizing, Cross-Imperial Networks, 1500-1800, Leiden - Boston, Brill, 2016
+
+138. A. Crespo Solana – D. Alonso García, Self-organizing Networks and
+   – PDF page 37, footnote 11: A. Crespo Solana – D. Alonso García, Self-organizing Networks and
+
+139. GIS Tools. Cases of Use for the Study of Trading cooperation, (1400-1800), dossier in «Journal of Knowledge Management, Economics and Information Technology», 2012.
+   – PDF page 37, footnote 11: GIS Tools. Cases of Use for the Study of Trading cooperation, (1400-1800), dossier in «Journal of Knowledge Management, Economics and Information Technology», 2012.
+
+140. H. Lapeyre, Simón Ruiz et les asientos de Philippe II, Paris, EHESS, 1953, p. 21.
+   – PDF page 40, footnote 13: H. Lapeyre, Simón Ruiz et les asientos de Philippe II, Paris, EHESS, 1953, p. 21.
+   – PDF page 42, footnote 20: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 46.
+
+141. V. Vázquez de Prada, Gli uomini d’affari e i loro rapporti con la Corona spagnola nelle Fiandre (1567-1597), in La repubblica internazionale del denaro tra xv e xvii secolo, a cura di A. De Maddalena - H. Kellenbenz, Bologna, II Mulino, 1986, pp. 243-273: 247
+   – PDF page 40, footnote 14: V. Vázquez de Prada, Gli uomini d’affari e i loro rapporti con la Corona spagnola nelle Fiandre (1567-1597), in La repubblica internazionale del denaro tra xv e xvii secolo, a cura di A. De Maddalena - H. Kellenbenz, Bologna, II Mulino, 1986, pp. 243-273: 247
+   – PDF page 43, footnote 26: V. Vázquez de Prada, Lettres marchandes, cit., pp. 199-200
+   – PDF page 48, footnote 42: V. Vázquez de Prada, Lettres marchandes, cit., pp. 211-212.
+   – PDF page 49, footnote 48: V. Vázquez de Prada, Lettres marchandes, cit., pp. 219-222 e 339
+   – PDF page 50, footnote 50: V. Vázquez de Prada, Lettres marchandes, cit., p. 146.
+   – PDF page 50, footnote 51: V. Vázquez de Prada, Gli uomini d'affari, cit., p. 258
+   – PDF pages 53–54, footnote 60: V. Vázquez de Prada, Lettres marchandes, cit., pp. 340 e 341
+   – PDF pages 53–54, footnote 60: V. Vázquez de Prada, Lettres marchandes, cit., p. 345.
+   – PDF pages 53–54, footnote 60: V. Vázquez de Prada, Lettres marchandes, cit., p. 191
+   – PDF page 54, footnote 61: V. Vázquez de Prada, Lettres marchandes, cit., pp. 199-200
+   – PDF page 55, footnote 64: V. Vázquez de Prada, Lettres marchandes, cit., pp. 146 e 147
+   – PDF page 58, footnote 78: V. Vázquez de Prada, Lettres marchandes, cit., pp. 344 e 345
+   – PDF page 59, footnote 80: V. Vázquez de Prada, Lettres marchandes, cit., p. 345.
+   – PDF page 65, footnote 98: V. Vázquez de Prada, Lettres marchandes, cit., pp. 192 e 193.
+   – PDF page 77, footnote 10: V. Vázquez de Prada, Lettres marchandes, cit., pp. 193-194.
+
+142. C. J. De Carlos Morales, El precio dinástico: endeudamiento y crisis financieras en la España de los Austrias, 1557-1647, vol. I, Madrid, Banco de España, 2016, p. 59. Disponibile in <http://www.bde.es/f/webbde/
+   – PDF page 40, footnote 15: C. J. De Carlos Morales, El precio dinástico: endeudamiento y crisis financieras en la España de los Austrias, 1557-1647, vol. I, Madrid, Banco de España, 2016, p. 59. Disponibile in <http://www.bde.es/f/webbde/
+
+143. SES/Secciones/Publicaciones/PublicacionesSeriadas/EstudiosHistoriaEconomica/Fic/roja70. pdf> [consultato: 09/11/2022
+   – PDF page 40, footnote 15: SES/Secciones/Publicaciones/PublicacionesSeriadas/EstudiosHistoriaEconomica/Fic/roja70. pdf> [consultato: 09/11/2022
+
+144. J. Elliott, La España Imperial, 1469-1716, Barcelona, Vicens Vives, 1984, p. 296.
+   – PDF page 41, footnote 16: J. Elliott, La España Imperial, 1469-1716, Barcelona, Vicens Vives, 1984, p. 296.
+
+145. R. Valladares, La conquista de Lisboa: violencia militar y comunidad politica en Portugal, 1578-1583, Madrid, Marcial Pons, 2008
+   – PDF page 41, footnote 16: R. Valladares, La conquista de Lisboa: violencia militar y comunidad politica en Portugal, 1578-1583, Madrid, Marcial Pons, 2008
+
+146. F. Bouza, Felipe II y el Portugal “dos povos”. Imágenes de esperanza y revuelta, Valladolid, Universidad de Valladolid, Secretariado de Publicaciones e Intercambio Editorial, 2010.
+   – PDF page 41, footnote 16: F. Bouza, Felipe II y el Portugal “dos povos”. Imágenes de esperanza y revuelta, Valladolid, Universidad de Valladolid, Secretariado de Publicaciones e Intercambio Editorial, 2010.
+
+147. J. J. Ruiz Ibáńez, Alimentar una hidra. La ayuda financiera española a la Liga Católica en el norte de Francia, in Banca, crédito y capital. La Monarquía Hispánica y los antiguos Países Bajos (1500-1700), a cura di C. Sanz Ayán - B. J. García García, Madrid, Fundación Carlos de Amberes, 2016, pp. 181-204.
+   – PDF page 41, footnote 17: J. J. Ruiz Ibáńez, Alimentar una hidra. La ayuda financiera española a la Liga Católica en el norte de Francia, in Banca, crédito y capital. La Monarquía Hispánica y los antiguos Países Bajos (1500-1700), a cura di C. Sanz Ayán - B. J. García García, Madrid, Fundación Carlos de Amberes, 2016, pp. 181-204.
+
+148. M. Herrero Sánchez, Las Provincias Unidas y la Monarquía Hispánica (1588-1702), Madrid, Arco Libros, 1999.
+   – PDF page 41, footnote 19: M. Herrero Sánchez, Las Provincias Unidas y la Monarquía Hispánica (1588-1702), Madrid, Arco Libros, 1999.
+
+149. A. Marcos Martín, España y Flandes (1618-1648): la financiación de la guerra, in Calderón de la Barca y la España del Barroco, a cura di J. Alcalá-Zamora – E. Belenguer Cebriá, vol. II, Madrid, Centro de Estudios Políticos y Constitucionales, 2001, pp. 15-39.
+   – PDF page 41, footnote 19: A. Marcos Martín, España y Flandes (1618-1648): la financiación de la guerra, in Calderón de la Barca y la España del Barroco, a cura di J. Alcalá-Zamora – E. Belenguer Cebriá, vol. II, Madrid, Centro de Estudios Políticos y Constitucionales, 2001, pp. 15-39.
+
+150. G. Doria, Un quadriennio critico:1575-1578. Contrasti e nuovi orientamenti nella società genovese nel quadro della crisi finanziaria spagnola, in Fatti e idee di storia economica nei secoli XII-XX. Studi dedicati a Franco Borlandi, Bologna, II Mulino, 1977, pp. 377-394
+   – PDF page 42, footnote 21: G. Doria, Un quadriennio critico:1575-1578. Contrasti e nuovi orientamenti nella società genovese nel quadro della crisi finanziaria spagnola, in Fatti e idee di storia economica nei secoli XII-XX. Studi dedicati a Franco Borlandi, Bologna, II Mulino, 1977, pp. 377-394
+
+151. A. Pacini, Grandes estrategias y pequeñas intrigas: Génova y la monarquía católica de Carlos V y Felipe II, in «Hispania», LXV/1, 219, 2005, pp. 21-44
+   – PDF page 42, footnote 21: A. Pacini, Grandes estrategias y pequeñas intrigas: Génova y la monarquía católica de Carlos V y Felipe II, in «Hispania», LXV/1, 219, 2005, pp. 21-44
+
+152. E. Grendi, I Balbi. Una famiglia genovese fra Spagna e Impero. Torino, Einaudi, 1997, pp. 27 e 28.
+   – PDF page 42, footnote 23: E. Grendi, I Balbi. Una famiglia genovese fra Spagna e Impero. Torino, Einaudi, 1997, pp. 27 e 28.
+   – PDF page 58, footnote 78: E. Grendi, I Balbi, cit., pp. 24 e 47
+   – PDF page 65, footnote 99: E. Grendi, I Balbi, cit., p. 34.
+   – PDF page 146, footnote 57: E. Grendi, I Balbi, cit., p. 176
+
+153. H. Lapeyre, Una familia de mercaderes: los Ruiz, Valladolid, Junta de Castilla y León, 2008, pp. 425-429.
+   – PDF page 43, footnote 25: H. Lapeyre, Una familia de mercaderes: los Ruiz, Valladolid, Junta de Castilla y León, 2008, pp. 425-429.
+   – PDF pages 43–44, footnote 27: H. Lapeyre, Simón Ruiz et les asientos, cit., pp. 47-48.
+   – PDF page 48, footnote 42: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 52
+   – PDF page 49, footnote 47: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 65
+   – PDF page 49, footnote 48: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 43
+   – PDF page 50, footnote 51: H. Lapeyre, Simón Ruiz et les asientos, cit., pp. 18-19
+   – PDF page 50, footnote 52: H. Lapeyre, Simón Ruiz et les asientos, cit., pp. 52-54.
+   – PDF page 50, footnote 52: Id, pp. 12-19
+   – PDF page 51, footnote 53: H. Lapeyre, Simón Ruiz et les asientos, cit., pp. 58 e 60.
+   – PDF page 53, footnote 58: H. Lapeyre, Simón Ruiz et les asientos, cit., pp. 59-63.
+   – PDF pages 53–54, footnote 60: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 55.
+   – PDF page 55, footnote 64: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 63
+   – PDF page 57, footnote 73: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 20.
+   – PDF page 57, footnote 76: H. Lapeyre, Simón Ruiz et les asientos, cit., pp. 71 e 72
+
+154. S. M. Pinto Costa, A Companhia de Simón Ruiz. Análise espacial de uma rede de negócios no século XVI, Tesi di
+   – PDF page 43, footnote 25: S. M. Pinto Costa, A Companhia de Simón Ruiz. Análise espacial de uma rede de negócios no século XVI, Tesi di
+   – PDF pages 53–54, footnote 60: S. Pinto Costa, A Companhia, cit., p. 38.
+
+155. dottorato, Universidad de Porto, 2012, p. 101.
+   – PDF page 43, footnote 25: dottorato, Universidad de Porto, 2012, p. 101.
+
+156. F. Bayard, Les Bonvisi, marchands banquiers à Lyon, 1575-1629, in «Annales. Économies, Sociétés, Civilizations», 26/6, 1971, pp. 1234-1269
+   – PDF page 43, footnote 26: F. Bayard, Les Bonvisi, marchands banquiers à Lyon, 1575-1629, in «Annales. Économies, Sociétés, Civilizations», 26/6, 1971, pp. 1234-1269
+
+157. S. Yago Soriano, Los Tendones de la Monarquía Hispánica. Asientos, Adelantos, Deuda y Pensamiento en torno a la Financiación, Pago y Aprovisionamiento del Ejército de Flandes (1575-1598), tesi di
+   – PDF page 43, footnote 26: S. Yago Soriano, Los Tendones de la Monarquía Hispánica. Asientos, Adelantos, Deuda y Pensamiento en torno a la Financiación, Pago y Aprovisionamiento del Ejército de Flandes (1575-1598), tesi di
+
+158. dottorato discussa presso l'Università di Murcia nel 2021. Disponibile in https://digitum.um.es/digitum/bitstream/10201/109461/1/Tesis%20Doctoral%20Sergio%20 Yago%20Soriano%20quitar%20pag%20numerada.pdf [
+   – PDF page 43, footnote 26: dottorato discussa presso l'Università di Murcia nel 2021. Disponibile in https://digitum.um.es/digitum/bitstream/10201/109461/1/Tesis%20Doctoral%20Sergio%20 Yago%20Soriano%20quitar%20pag%20numerada.pdf [
+
+159. ato: 07/01/2023]
+   – PDF page 43, footnote 26: ato: 07/01/2023]
+
+160. A. S. Vieira Ribeiro, Mechanism and Criteria of Cooperation in Trading Networks of the First Global Age. The case study of Simon Ruiz network (1557-1597), Tesi di
+   – PDF pages 43–44, footnote 27: A. S. Vieira Ribeiro, Mechanism and Criteria of Cooperation in Trading Networks of the First Global Age. The case study of Simon Ruiz network (1557-1597), Tesi di
+   – PDF page 49, footnote 48: A. S. Vieira Ribeiro, Mechanism and Criteria, cit., pp. 110-124.
+   – PDF page 61, footnote 86: A. S. Vieira Ribeiro, Mechanism and Criteria, cit., p. 182
+   – PDF pages 61–62, footnote 88: A. S. Vieira Ribeiro, Mechanism and Criteria, cit., pp. 176-190.
+   – PDF page 64, footnote 95: A. S. Vieira Ribeiro, Mechanism and Criteria, cit., pp. 194 e 195.
+
+161. dottorato, Universidad de Porto, 2011, pp. 112-113
+   – PDF pages 43–44, footnote 27: dottorato, Universidad de Porto, 2011, pp. 112-113
+
+162. R. Gascón, Grand commerce et vie urbaine au XVIe siècle. Lyon et ses marchands, Paris, SEVPEN, 1971
+   – PDF pages 43–44, footnote 27: R. Gascón, Grand commerce et vie urbaine au XVIe siècle. Lyon et ses marchands, Paris, SEVPEN, 1971
+
+163. C. Álvarez Nogal, El transporte de moneda en la España del siglo XVII: mecanismos y costes, in «Revista de Historia Económica/Journal of Iberian and Latin American Economic History (Second Series)», 23/S1, 2005, pp. 379-408.
+   – PDF page 44, footnote 28: C. Álvarez Nogal, El transporte de moneda en la España del siglo XVII: mecanismos y costes, in «Revista de Historia Económica/Journal of Iberian and Latin American Economic History (Second Series)», 23/S1, 2005, pp. 379-408.
+
+164. F. Spooner, Venice and the Levant: an aspect of monetary history (1610-14), in Studi in
+   – PDF pages 44–45, footnote 29: F. Spooner, Venice and the Levant: an aspect of monetary history (1610-14), in Studi in
+
+165. onore di Amintore Fanfani, a cura di G. Barbieri, vol. V, Milano, Giuffrè, 1962, pp. 645-667.
+   – PDF pages 44–45, footnote 29: onore di Amintore Fanfani, a cura di G. Barbieri, vol. V, Milano, Giuffrè, 1962, pp. 645-667.
+
+166. C. Álvarez Nogal, La transferencia de dinero a Flandes en el siglo XVII, in Banca, crédito y capital. La Monarquía Hispánica y los antiguos Países Bajos (1500-1700), a cura di C. Sanz Ayán - B. J. García García, Madrid, Fundación Carlos de Amberes, 2006, pp. 205-232: 212
+   – PDF page 45, footnote 30: C. Álvarez Nogal, La transferencia de dinero a Flandes en el siglo XVII, in Banca, crédito y capital. La Monarquía Hispánica y los antiguos Países Bajos (1500-1700), a cura di C. Sanz Ayán - B. J. García García, Madrid, Fundación Carlos de Amberes, 2006, pp. 205-232: 212
+
+167. C. Marsilio, La lunga avventura delle fiere di cambio: da Lione a Novi, in Libri italiani del Seicento nel fondo antico della Biblioteca Civica di Novi Ligure, a cura di A. Sisti - M. Balbi, Novi Ligure, Città del Silenzio, 2011, pp. 87-94: 88 e 89
+   – PDF page 45, footnote 30: C. Marsilio, La lunga avventura delle fiere di cambio: da Lione a Novi, in Libri italiani del Seicento nel fondo antico della Biblioteca Civica di Novi Ligure, a cura di A. Sisti - M. Balbi, Novi Ligure, Città del Silenzio, 2011, pp. 87-94: 88 e 89
+
+168. C. Álvarez Nogal - C. Marsilio - L. Lo Basso, La rete finanziaria della famiglia Spinola: Spagna, Genova e le fiere di cambio (1610-1656), in «Quaderni Storici», 124/1, 2004, pp. 97-110
+   – PDF page 45, footnote 31: C. Álvarez Nogal - C. Marsilio - L. Lo Basso, La rete finanziaria della famiglia Spinola: Spagna, Genova e le fiere di cambio (1610-1656), in «Quaderni Storici», 124/1, 2004, pp. 97-110
+
+169. Business organisation in the Mediterranean Sea: Genoese galley entrepreneurs in the service of the Spanish Empire (late sixteenth and early seventeenth centuries), in «Business History», LXV, 1, 2020, pp. 56-87, DOI: 10.1080/00076791.2020.1798933.
+   – PDF page 45, footnote 31: Business organisation in the Mediterranean Sea: Genoese galley entrepreneurs in the service of the Spanish Empire (late sixteenth and early seventeenth centuries), in «Business History», LXV, 1, 2020, pp. 56-87, DOI: 10.1080/00076791.2020.1798933.
+
+170. I. Pulido Serrano, Honores y negocios., cit
+   – PDF page 47, footnote 38: I. Pulido Serrano, Honores y negocios., cit
+
+171. G. Doria, Nobiltà e investimenti a Genova in età moderna, Génova,
+   – PDF page 48, footnote 41: G. Doria, Nobiltà e investimenti a Genova in età moderna, Génova,
+   – PDF page 70, footnote 117: G. Doria, Conoscenza del mercato, cit
+   – PDF page 107, footnote 21: G. Doria, Conoscenza del mercato, cit.
+
+172. Istituto di Storia Economica, 1995.
+   – PDF page 48, footnote 41: Istituto di Storia Economica, 1995.
+
+173. C. Bitossi, L’antico regime genovese, 1576-1797, in Storia di Genova. Mediterraneo, Europa, Atlantico, a cura di D. Puncuh, Genova, Società Ligure di Storia Patria, 2003, pp. 391-508:422.
+   – PDF page 49, footnote 46: C. Bitossi, L’antico regime genovese, 1576-1797, in Storia di Genova. Mediterraneo, Europa, Atlantico, a cura di D. Puncuh, Genova, Società Ligure di Storia Patria, 2003, pp. 391-508:422.
+   – PDF page 111, footnote 35: C. Bitossi, Il governo, cit, pp. 247-250
+   – PDF page 113, footnote 38: C. Bitossi, Il governo, cit., p. 92.
+   – PDF page 117, footnote 53: C. Bitossi, Il governo, cit., p. 234
+
+174. I
+   – PDF page 50, footnote 51: I
+
+175. C. Álvarez Nogal, Sevilla y la Monarquía Hispánica en el siglo XVII, Sevilla, Ayuntamiento de Sevilla, 2000
+   – PDF page 51, footnote 54: C. Álvarez Nogal, Sevilla y la Monarquía Hispánica en el siglo XVII, Sevilla, Ayuntamiento de Sevilla, 2000
+
+176. C. Álvarez Nogal, Las compañías bancarias genovesas en Madrid a comienzos del siglo XVII, in «Hispania»,
+   – PDF page 51, footnote 54: C. Álvarez Nogal, Las compañías bancarias genovesas en Madrid a comienzos del siglo XVII, in «Hispania»,
+   – PDF pages 65–66, footnote 100: C. Álvarez Nogal, El transporte, cit., p. 391.
+   – PDF page 78, footnote 15: C. Álvarez Nogal, Las compañías bancarias, cit., p. 73
+
+177. LXV/1, 219, 2005, pp. 67-90
+   – PDF page 51, footnote 54: LXV/1, 219, 2005, pp. 67-90
+
+178. F. Ruiz Martín, Gastos ocasionados por el sostenimiento de la guerra: repercusiones económicas que se experimentaron en España, in Domanda e consumi. Livelli e strutture (nei secoli XIII-XVIII), a cura di V. Barbagli Bagnoli, Firenze, Olschki, 1978, pp. 445-457.
+   – PDF page 51, footnote 55: F. Ruiz Martín, Gastos ocasionados por el sostenimiento de la guerra: repercusiones económicas que se experimentaron en España, in Domanda e consumi. Livelli e strutture (nei secoli XIII-XVIII), a cura di V. Barbagli Bagnoli, Firenze, Olschki, 1978, pp. 445-457.
+
+179. C. Sanz Ayán, Los banqueros y la crisis de la Monarquía Hispánica en 1640, Barcelona, Marcial Pons, 2003, p. 28.
+   – PDF page 52, footnote 56: C. Sanz Ayán, Los banqueros y la crisis de la Monarquía Hispánica en 1640, Barcelona, Marcial Pons, 2003, p. 28.
+
+180. J. Calvo Poyato, Venta de baldíos y tensión social en Andalucía a mediados del siglo XVII, in «Agricultura y Sociedad», 55, aprile-giugno 1990, pp. 95-124
+   – PDF page 55, footnote 64: J. Calvo Poyato, Venta de baldíos y tensión social en Andalucía a mediados del siglo XVII, in «Agricultura y Sociedad», 55, aprile-giugno 1990, pp. 95-124
+
+181. J. De Santiago Hernández, Relaciones monetarias entre Castilla y Génova durante el reinado de Carlos II, in «Rivista Italiana di Numismatica», 109, 2008, pp. 303-332: 320-323
+   – PDF page 55, footnote 67: J. De Santiago Hernández, Relaciones monetarias entre Castilla y Génova durante el reinado de Carlos II, in «Rivista Italiana di Numismatica», 109, 2008, pp. 303-332: 320-323
+
+182. E. García Guerra, Itinerarios mundiales de una moneda supranacional: el real de a ocho o peso durante la Edad Moderna, in «Studia Historica. Historia Moderna», 28, 2006, pp. 241-257.
+   – PDF page 56, footnote 68: E. García Guerra, Itinerarios mundiales de una moneda supranacional: el real de a ocho o peso durante la Edad Moderna, in «Studia Historica. Historia Moderna», 28, 2006, pp. 241-257.
+
+183. P. Calcagno, ‘La puerta a la mar’: il Marchesato del Finale nel sistema imperiale spagnolo (1571-1713), Roma, Viella, 2011.
+   – PDF page 57, footnote 72: P. Calcagno, ‘La puerta a la mar’: il Marchesato del Finale nel sistema imperiale spagnolo (1571-1713), Roma, Viella, 2011.
+
+184. A. Marcos Martín, Tráfico de indulgencias, guerra contra infieles y
+   – PDF page 58, footnote 77: A. Marcos Martín, Tráfico de indulgencias, guerra contra infieles y
+
+185. finanzas regias. La bula de cruzada durante la primera mitad del siglo XVII, in Historia y Perspectivas de Investigación: estudios en memoria del profesor Angel Rodríguez Sánchez, Badajoz, Editora Regional de Extremadura, 2002, pp. 227-236.
+   – PDF page 58, footnote 77: finanzas regias. La bula de cruzada durante la primera mitad del siglo XVII, in Historia y Perspectivas de Investigación: estudios en memoria del profesor Angel Rodríguez Sánchez, Badajoz, Editora Regional de Extremadura, 2002, pp. 227-236.
+
+186. R. Girón Pascual, Los lavaderos de Huéscar (Granada) y el comercio genovés en la Edad Moderna, in Génova y la Monarquía Hispánica, cit., vol. I, pp. 191-202.
+   – PDF page 58, footnote 78: R. Girón Pascual, Los lavaderos de Huéscar (Granada) y el comercio genovés en la Edad Moderna, in Génova y la Monarquía Hispánica, cit., vol. I, pp. 191-202.
+
+187. H. Lapeyre, La participation des génois aux ‘asientos’ de Charles Quint et de Philippe II, in Rapporti Genova-Mediterraneo-Atlantico. Atti del Congresso Internazionale di studi storici, a cura di R. Belvederi, Genova, Istituto di Scienze Storiche, Università di Genova, 1983, pp. 147-159:158.
+   – PDF page 60, footnote 83: H. Lapeyre, La participation des génois aux ‘asientos’ de Charles Quint et de Philippe II, in Rapporti Genova-Mediterraneo-Atlantico. Atti del Congresso Internazionale di studi storici, a cura di R. Belvederi, Genova, Istituto di Scienze Storiche, Università di Genova, 1983, pp. 147-159:158.
+   – PDF page 60, footnote 84: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 70.
+   – PDF pages 61–62, footnote 88: H. Lapeyre, Una familia de mercaderes, cit., p. 54.
+   – PDF page 62, footnote 90: H. Lapeyre, Simón Ruiz et les asientos, cit., p. 64
+   – PDF page 62, footnote 90: H. Lapeyre, Una familia de mercaderes, cit., p. 110.
+   – PDF page 63, footnote 92: H. Lapeyre, Simón Ruiz et les asientos, cit., pp. 66 e 67
+   – PDF page 63, footnote 92: Id., Una familia de mercaderes, cit., p. 110.
+   – PDF pages 65–66, footnote 100: H. Lapeyre, Una familia de mercaderes, cit., pp. 193-198
+   – PDF page 66, footnote 103: H. Lapeyre, Una familia de mercaderes, cit., pp. 198-206.
+   – PDF page 69, footnote 113: H. Lapeyre, Una familia de mercaderes, cit., pp. 270-271
+
+188. R. Court, 'Januensis ergo mercator'. Trust and Enforcement in the Business Correspondance of the Brignole Family, in «Sixteenth Century Journal», XXXV/4, 2004, pp. 987-1003
+   – PDF page 61, footnote 85: R. Court, 'Januensis ergo mercator'. Trust and Enforcement in the Business Correspondance of the Brignole Family, in «Sixteenth Century Journal», XXXV/4, 2004, pp. 987-1003
+   – PDF page 61, footnote 85: Id., The Language of Trust: Reputation and the Spread and Maintenance of Social Norms in Sixteenth Century Genoese Trade, in «RiMe. Rivista dell'Istituto di Storia dell'Europa Mediterranea», 1, 2008, pp. 77-95
+   – PDF page 63, footnote 93: R. Court, 7he Language of Trust, cit., p. 77
+
+189. F. Trivellato, The familiarity of Strangers
+   – PDF page 61, footnote 85: F. Trivellato, The familiarity of Strangers
+
+190. The Sephardic Diaspora, Livorno, and Cross-Cultural Trade in the Early Modern Period, New Haven/Conn, Yale University Press, 2009.
+   – PDF page 61, footnote 85: The Sephardic Diaspora, Livorno, and Cross-Cultural Trade in the Early Modern Period, New Haven/Conn, Yale University Press, 2009.
+
+191. A. Caracausi, B. Di Gennaro Splendore e F. Trivellato, Il commercio interculturale. La diaspora sefardita, Livorno e i traffici globali in età moderna, Roma, Viella, 2016
+   – PDF page 61, footnote 85: A. Caracausi, B. Di Gennaro Splendore e F. Trivellato, Il commercio interculturale. La diaspora sefardita, Livorno e i traffici globali in età moderna, Roma, Viella, 2016
+
+192. F. Trivellato, Merchant Letters Across Geographical and Social Boundaries in Cultural Exchange in Early Modern Europe, a cura di F. Bethencourt – F. Egmond vol
+   – PDF page 61, footnote 85: F. Trivellato, Merchant Letters Across Geographical and Social Boundaries in Cultural Exchange in Early Modern Europe, a cura di F. Bethencourt – F. Egmond vol
+   – PDF page 61, footnote 86: F. Trivellato, The familiarity, cit.
+
+193. III, Cambridge, Cambridge University Press, 2007, pp. 80-103
+   – PDF page 61, footnote 85: III, Cambridge, Cambridge University Press, 2007, pp. 80-103
+
+194. X. Lamikiz, Social capital, networks and trust in Early Modern long-distance trade. A critical appraisal, in Merchants and Trade Networks in the Atlantic and the Mediterranean, a cura di M. Herrero Sánchez e K. Kaps, New York, Routledge, 2017, pp. 39-61.
+   – PDF page 61, footnote 85: X. Lamikiz, Social capital, networks and trust in Early Modern long-distance trade. A critical appraisal, in Merchants and Trade Networks in the Atlantic and the Mediterranean, a cura di M. Herrero Sánchez e K. Kaps, New York, Routledge, 2017, pp. 39-61.
+
+195. L. Arroyo Ruiz - J. M. Imízcoz Beunza, Redes sociales y correspondencia epistolar. Del análisis cualitativo de las relaciones personales a la reconstrucción de redes egocentradas, in «Redes. Revista hispana para el análisis de las redes sociales», 21, 2011, pp. 98-138.
+   – PDF pages 61–62, footnote 88: L. Arroyo Ruiz - J. M. Imízcoz Beunza, Redes sociales y correspondencia epistolar. Del análisis cualitativo de las relaciones personales a la reconstrucción de redes egocentradas, in «Redes. Revista hispana para el análisis de las redes sociales», 21, 2011, pp. 98-138.
+   – PDF page 99, footnote 87: J. M. Imízcoz Beunza, Elites administrativas, cit.
+
+196. R. Pike, The image of the Genoese in Golden Age of literature, in «Hispania», 4/46, 1963, pp. 705-714.
+   – PDF page 62, footnote 90: R. Pike, The image of the Genoese in Golden Age of literature, in «Hispania», 4/46, 1963, pp. 705-714.
+
+197. G. Todeschini, I mercanti e il tempio. La società cristiana e il circolo virtuoso della
+   – PDF page 62, footnote 90: G. Todeschini, I mercanti e il tempio. La società cristiana e il circolo virtuoso della
+
+198. ricchezza tra medioevo ed età moderna, Bologna, Il Mulino, 2002.
+   – PDF page 62, footnote 90: ricchezza tra medioevo ed età moderna, Bologna, Il Mulino, 2002.
+
+199. I. A. A. Thompson, Las galeras en la política militar española en el Mediterráneo durante el siglo XVI, in «Manuscrits», 24, 2006, pp. 95-124
+   – PDF page 66, footnote 101: I. A. A. Thompson, Las galeras en la política militar española en el Mediterráneo durante el siglo XVI, in «Manuscrits», 24, 2006, pp. 95-124
+
+200. O. Gelderblom, The Resolution of Commercial Conflicts in Bruges, Antwerp, and Amsterdam (1250-1650) in Law and Long-Term Economic Change: a Eurasian Perspective, a cura di D. Ma - J. Luiten van Zanden, Stanford, Stanford University Press, 2011, pp. 244-276
+   – PDF page 69, footnote 113: O. Gelderblom, The Resolution of Commercial Conflicts in Bruges, Antwerp, and Amsterdam (1250-1650) in Law and Long-Term Economic Change: a Eurasian Perspective, a cura di D. Ma - J. Luiten van Zanden, Stanford, Stanford University Press, 2011, pp. 244-276
+
+201. J. R. McNeill – W. H. McNeill, Tendiendo la red mundial: 1450-1800, in Las redes humanas. Una historia global del mundo, a cura di J. R. McNeill – W. H. McNeill, Barcelona, Grupo Planeta, 2004, pp. 173-238.
+   – PDF page 74, footnote 1: J. R. McNeill – W. H. McNeill, Tendiendo la red mundial: 1450-1800, in Las redes humanas. Una historia global del mundo, a cura di J. R. McNeill – W. H. McNeill, Barcelona, Grupo Planeta, 2004, pp. 173-238.
+
+202. S. Molina Puche – A. Irigoyen López, Territorios distantes, comportamientos similares: familias, redes y reproducción social en la Monarquía Hispánica (siglos XIV-XIX), Murcia, Universidad de Murcia, 2009.
+   – PDF page 74, footnote 2: S. Molina Puche – A. Irigoyen López, Territorios distantes, comportamientos similares: familias, redes y reproducción social en la Monarquía Hispánica (siglos XIV-XIX), Murcia, Universidad de Murcia, 2009.
+
+203. B. Yun Casalilla, Estados, naciones y regiones en perspectiva europea. Propuestas para una historia comparada y transnacional, in «Alcores. Revista de Historia Contemporánea», 2, 2006, pp. 13-35
+   – PDF page 74, footnote 3: B. Yun Casalilla, Estados, naciones y regiones en perspectiva europea. Propuestas para una historia comparada y transnacional, in «Alcores. Revista de Historia Contemporánea», 2, 2006, pp. 13-35
+
+204. H. G. Haupt - J. Kocka, Comparative and Transnational History: Central European Approaches and New Perspectives, Oxford, Berghahn, 2009
+   – PDF page 74, footnote 3: H. G. Haupt - J. Kocka, Comparative and Transnational History: Central European Approaches and New Perspectives, Oxford, Berghahn, 2009
+
+205. J. P
+   – PDF page 74, footnote 3: J. P
+
+206. Zúñiga, Pratiques du transnational. Terrains, preuves, linites, Paris, Bibliothèque du Centre de Recherches Historiques, 2011
+   – PDF page 74, footnote 3: Zúñiga, Pratiques du transnational. Terrains, preuves, linites, Paris, Bibliothèque du Centre de Recherches Historiques, 2011
+
+207. A. Iriye, Global and Transnational History: The Past, Present, and Future, Basingstoke e New York, Palgrave McMillan, 2012.
+   – PDF page 74, footnote 3: A. Iriye, Global and Transnational History: The Past, Present, and Future, Basingstoke e New York, Palgrave McMillan, 2012.
+
+208. J. A. Barnes, Class and Committees in a Norwegian Island Parish, in «Human Relations», VII, 1, 1954, pp. 39-58.
+   – PDF page 75, footnote 4: J. A. Barnes, Class and Committees in a Norwegian Island Parish, in «Human Relations», VII, 1, 1954, pp. 39-58.
+
+209. F. X. Guerra, El análisis de los grupos sociales: balance historiográfico y debate crítico, in «Anuario de IEHS. Facultad de Ciencias Humanas. Universidad Nacional del Centro de la Provincia de Buenos Aires», 15, 2000, pp. 117-122: 118.
+   – PDF page 75, footnote 5: F. X. Guerra, El análisis de los grupos sociales: balance historiográfico y debate crítico, in «Anuario de IEHS. Facultad de Ciencias Humanas. Universidad Nacional del Centro de la Provincia de Buenos Aires», 15, 2000, pp. 117-122: 118.
+
+210. Y. R. Ben Yessef Garfia, Los Serra entre la República de Génova y la Monarquía Hispánica. Servicio, redes y espacios de identidad (1576 ca.-1650 ca.), Madrid, Consejo Superior de Investigaciones Científicas, 2022
+   – PDF page 76, footnote 6: Y. R. Ben Yessef Garfia, Los Serra entre la República de Génova y la Monarquía Hispánica. Servicio, redes y espacios de identidad (1576 ca.-1650 ca.), Madrid, Consejo Superior de Investigaciones Científicas, 2022
+   – PDF page 79, footnote 19: Y. R. Ben Yessef Garfia, I Serra, cit., pp. 712-746.
+
+211. F. Ruiz Martín, Las
+   – PDF page 77, footnote 11: F. Ruiz Martín, Las
+
+212. finanzas durante el reinado de Felipe II, in «Hispania», 2, 1968, pp. 114-173: 68.
+   – PDF page 77, footnote 11: finanzas durante el reinado de Felipe II, in «Hispania», 2, 1968, pp. 114-173: 68.
+
+213. C. Sanz Ayán, La estrategia de la monarquía en la suspensión de pagos de 1596 y su medio general, in La monarquía, recursos, organización y estrategias: Actas del Congreso Interna-
+   – PDF pages 77–78, footnote 12: C. Sanz Ayán, La estrategia de la monarquía en la suspensión de pagos de 1596 y su medio general, in La monarquía, recursos, organización y estrategias: Actas del Congreso Interna-
+   – PDF page 78, footnote 15: C. Sanz Ayán, Octavio Centurión, I marqués de Monesterio. Un «híbrido» necesario en la monarquía hispánica de Felipe III y Felipe IV, in Génova y la Monarquía Hispánica (1528-1713), cit., vol. II, pp. 847-872.
+   – PDF pages 85–86, footnote 41: C. Sanz Ayán, La estrategia, cit., pp. 81-97.
+   – PDF pages 85–86, footnote 41: Id., p. 95
+   – PDF page 93, footnote 68: . Sanz Ayán, La estrategia, cit., p. 95
+
+214. cional «Las Sociedades Ibéricas y el mar a finales del siglo XVI», a cura di L. A. Ribot García – E. Belenguer Cebriá, vol. II, Madrid, Sociedad Estatal para la Conmemoración de los Centenarios de Felipe II y Carlos V, 1998, pp. 81-97: 95.
+   – PDF pages 77–78, footnote 12: cional «Las Sociedades Ibéricas y el mar a finales del siglo XVI», a cura di L. A. Ribot García – E. Belenguer Cebriá, vol. II, Madrid, Sociedad Estatal para la Conmemoración de los Centenarios de Felipe II y Carlos V, 1998, pp. 81-97: 95.
+
+215. R. Canosa, Banchieri genovesi e sovrani spagnoli tra Cinquecento e Seicento, Roma, Sapere, 2000, p. 209.
+   – PDF page 78, footnote 13: R. Canosa, Banchieri genovesi e sovrani spagnoli tra Cinquecento e Seicento, Roma, Sapere, 2000, p. 209.
+
+216. E. Podestà, Uomini monferrini, signori genovesi. Storia di Mornese e dell'Oltregiogo tra il 1400 ed il 1715, Genova, Tip. Pesce Ovada, 1986, p. 250
+   – PDF page 78, footnote 14: E. Podestà, Uomini monferrini, signori genovesi. Storia di Mornese e dell'Oltregiogo tra il 1400 ed il 1715, Genova, Tip. Pesce Ovada, 1986, p. 250
+   – PDF page 78, footnote 15: E. Podestà, Uomini, cit., p. 250.
+
+217. A. M. Buonaroti, Alberi genealogici di diverse famiglie nobili, compilati et accresciuti con loro prove dal molto reverendo fra' Antonio Maria Buonaroti, sacerdote professo del Sagr Ordine Gerosolimitano in Genova, distribuita in tre tomi, vol. III, p. 22 in Biblioteca Civica Berio (BCB), manoscritti rari (m. r.), VIII. 2. 31.
+   – PDF page 78, footnote 14: A. M. Buonaroti, Alberi genealogici di diverse famiglie nobili, compilati et accresciuti con loro prove dal molto reverendo fra' Antonio Maria Buonaroti, sacerdote professo del Sagr Ordine Gerosolimitano in Genova, distribuita in tre tomi, vol. III, p. 22 in Biblioteca Civica Berio (BCB), manoscritti rari (m. r.), VIII. 2. 31.
+
+218. E. Mesa Gallego, La pacificación de Flandes: Spínola y las campañas de Frisia (1604-1609), Madrid, Ministerio de Defensa, 2009.
+   – PDF page 79, footnote 16: E. Mesa Gallego, La pacificación de Flandes: Spínola y las campañas de Frisia (1604-1609), Madrid, Ministerio de Defensa, 2009.
+
+219. I. Pulido Bueno, El gran mercader y la Corte Real del Renacimiento. La familia genovesa Centurión (mercaderes, diplomáticos y hombres de armas), al servicio de España. 1380-1680, Huelva, Ildefonso Pulido Bueno, 2004, p. 243.
+   – PDF page 79, footnote 17: I. Pulido Bueno, El gran mercader y la Corte Real del Renacimiento. La familia genovesa Centurión (mercaderes, diplomáticos y hombres de armas), al servicio de España. 1380-1680, Huelva, Ildefonso Pulido Bueno, 2004, p. 243.
+
+220. A. Pacini, «Macchine, porte, chiavi, scale»: logistica militare e affari finanziari a Genova tra fine Cinque e inizio Seicento, in Libertà e dominio. Il sistema politico genovese: le relazioni esterne e il controllo del territorio, a cura di M. Schnettger – C. Taviani, Roma, Viella, 2011, pp. 89-127: 117 e 119.
+   – PDF page 79, footnote 17: A. Pacini, «Macchine, porte, chiavi, scale»: logistica militare e affari finanziari a Genova tra fine Cinque e inizio Seicento, in Libertà e dominio. Il sistema politico genovese: le relazioni esterne e il controllo del territorio, a cura di M. Schnettger – C. Taviani, Roma, Viella, 2011, pp. 89-127: 117 e 119.
+   – PDF page 107, footnote 23: A. Pacini, «Macchine, porte, chiavi, scale», cit.
+
+221. E. Podestà - S. Musella - F. Augurio, I Serra, Torino, Testo and Immagine, 1999, p. 60.
+   – PDF page 79, footnote 18: E. Podestà - S. Musella - F. Augurio, I Serra, Torino, Testo and Immagine, 1999, p. 60.
+   – PDF page 124, footnote 72: E. Podestà - S. Musella - F. Augurio, I Serra, cit., pp. 225-226.
+   – PDF page 159, footnote 93: E. Podestà -S. Musella -F. Augurio, I Serra, cit., p. 100.
+
+222. R. Pike, Enterprise and Adventure: The Genoese in Sevilla and the opening of the New World, Sevilla, Cornell University Press, 1966
+   – PDF page 80, footnote 20: R. Pike, Enterprise and Adventure: The Genoese in Sevilla and the opening of the New World, Sevilla, Cornell University Press, 1966
+   – PDF page 80, footnote 20: R. Carande, Caballeros y mercaderes, in Id., Sevilla, fortaleza y mercado, Barcelona, Crítica, 1990, pp. 50-59
+
+223. E. Vila Vilar, Los Corzo y los Mañara. Tipos y arquetipos del mercader con Indias, Sevilla, CSIC, 1991
+   – PDF page 80, footnote 20: E. Vila Vilar, Los Corzo y los Mañara. Tipos y arquetipos del mercader con Indias, Sevilla, CSIC, 1991
+   – PDF page 80, footnote 20: Id., Colonias extranjeras en Sevilla: tipologías de los mercaderes, in C. A. González Sánchez, Sevilla, Felipe II y la Monarquía Hispánica, Sevilla, Área de Cultura, Ayuntamiento de Sevilla, 1999, pp. 33-48
+
+224. R. M. Pérez García - M. F. Fernández Chaves, Las redes de la trata negrera: mercaderes portugueses y tráfico de esclavos en Sevilla (c. 1560-1580), in La esclavitud negroafricana en la Historia de España, siglos XVI y XVII, a cura di A. Martín Casares – M. García Barranco, Granada, Editorial Comares, 2010, pp. 5-34
+   – PDF page 80, footnote 20: R. M. Pérez García - M. F. Fernández Chaves, Las redes de la trata negrera: mercaderes portugueses y tráfico de esclavos en Sevilla (c. 1560-1580), in La esclavitud negroafricana en la Historia de España, siglos XVI y XVII, a cura di A. Martín Casares – M. García Barranco, Granada, Editorial Comares, 2010, pp. 5-34
+
+225. E. Crailsheim, Adaptive strategies: French and Flemish merchant communities in Seville as connectors of European and American markets (1570-1650) in Merchants and trade works in the Atlantic and the Mediterranean, 1550-1800.
+   – PDF page 80, footnote 20: E. Crailsheim, Adaptive strategies: French and Flemish merchant communities in Seville as connectors of European and American markets (1570-1650) in Merchants and trade works in the Atlantic and the Mediterranean, 1550-1800.
+
+226. M. F. Fernández Chaves, Comunidad, individuo y estrategias de representación: los mercaderes portugueses y la negociación de su identidad política y económica en Sevilla (1556-1600), in «Magallanica: revista de Historia Moderna», VII, 13, 2020, pp. 85-126
+   – PDF page 80, footnote 20: M. F. Fernández Chaves, Comunidad, individuo y estrategias de representación: los mercaderes portugueses y la negociación de su identidad política y económica en Sevilla (1556-1600), in «Magallanica: revista de Historia Moderna», VII, 13, 2020, pp. 85-126
+
+227. G. Jiménez-Montes, A Dissimulated Trade. Northern European Timber Merchants in Seville (1574-1598), Leiden-Boston, Brill, 2022.
+   – PDF page 80, footnote 20: G. Jiménez-Montes, A Dissimulated Trade. Northern European Timber Merchants in Seville (1574-1598), Leiden-Boston, Brill, 2022.
+
+228. F. Ruiz Martín, Un expediente financiero entre 1560 y 1575: la Hacienda de Felipe II y la Casa de la Contratación de Sevilla, in «Moneda y Crédito» 92, 1965, pp. 3-58: 15-17.
+   – PDF page 80, footnote 21: F. Ruiz Martín, Un expediente financiero entre 1560 y 1575: la Hacienda de Felipe II y la Casa de la Contratación de Sevilla, in «Moneda y Crédito» 92, 1965, pp. 3-58: 15-17.
+
+229. C. Álvarez Nogal, Las remesas americanas en las finanzas de la Real Hacienda. La cuantificación del dinero de la Corona (1621-1675), in «Revista de Historia Económica», XVI, 2, estate 1998, pp. 453-488.
+   – PDF page 81, footnote 22: C. Álvarez Nogal, Las remesas americanas en las finanzas de la Real Hacienda. La cuantificación del dinero de la Corona (1621-1675), in «Revista de Historia Económica», XVI, 2, estate 1998, pp. 453-488.
+
+230. C. Álvarez Nogal, Baptista Serra, in Diccionario Biográfico, Real Academia de la Historia, 2018, https://dbe.rah.es/biografias/75469/baptista-serra [consultato: 15/11/2022].
+   – PDF page 81, footnote 23: C. Álvarez Nogal, Baptista Serra, in Diccionario Biográfico, Real Academia de la Historia, 2018, https://dbe.rah.es/biografias/75469/baptista-serra [consultato: 15/11/2022].
+
+231. C. Alvarez Nogal, Los banqueros de Felipe IV y los metales preciosos americanos (1621-1665), Madrid, Banco de España, 1997, p. 129.
+   – PDF page 81, footnote 24: C. Alvarez Nogal, Los banqueros de Felipe IV y los metales preciosos americanos (1621-1665), Madrid, Banco de España, 1997, p. 129.
+   – PDF page 81, footnote 25: C. Álvarez Nogal, Sevilla y la Monarquía Hispánica, cit., p. 133.
+   – PDF page 86, footnote 42: C. Álvarez Nogal, Las compañías bancarias genovesas, cit., pp. 77 e 78.
+   – PDF page 87, footnote 46: C. Alvarez Nogal, Sevilla y la Monarquía Hispánica, cit., p. 149
+
+232. R. Magdaleno, Catálogo XIX del Archivo General de Simancas. Papeles de Estado de Sicilia. Virreinato español, Valladolid, Editorial-Imprenta y Librería «Casa Martín», 1951, p. 166
+   – PDF page 81, footnote 26: R. Magdaleno, Catálogo XIX del Archivo General de Simancas. Papeles de Estado de Sicilia. Virreinato español, Valladolid, Editorial-Imprenta y Librería «Casa Martín», 1951, p. 166
+
+233. S. Tinoco Rubiales, Banca privada y poder municipal en la ciudad de Sevilla (siglo XVI), in Banchi pubblici, banchi privati e monti di pietà nell'Europa preindustriale. Atti de Convegno, Ge- nova, 1-6 ottobre 1990, vol. II, Genova 1991, pubblicato in «Atti della Società Ligure di Storia Patria. Nuova Serie», XXXI (CV), 2, pp. 1053-1131
+   – PDF pages 81–82, footnote 27: S. Tinoco Rubiales, Banca privada y poder municipal en la ciudad de Sevilla (siglo XVI), in Banchi pubblici, banchi privati e monti di pietà nell'Europa preindustriale. Atti de Convegno, Ge- nova, 1-6 ottobre 1990, vol. II, Genova 1991, pubblicato in «Atti della Società Ligure di Storia Patria. Nuova Serie», XXXI (CV), 2, pp. 1053-1131
+   – PDF pages 81–82, footnote 27: F. Ruiz Martín, La banca de España hasta 1782, in Id., El banco de España: una historia económica, Madrid, 1980, pp. 1-196: 48-52.
+   – PDF page 83, footnote 30: S. Tinoco Rubiales, Banca privada y poder municipal en la ciudad de Sevilla (siglo XVI), in Banchi pubblici, banchi privati e monti di pietà nell'Europa preindustriale. Atti di Convegno, Genova,
+   – PDF page 84, footnote 34: S. Tinoco Rubiales, Banca privada, cit., p. 1058
+   – PDF page 84, footnote 37: S. Tinoco Rubiales, Banca privata, cit., p. 1117.
+   – PDF page 84, footnote 38: S. Tinoco Rubiales, Banca privata, cit., pp. 1116 e 1117.
+   – PDF page 85, footnote 40: S. Tinoco Rubiales, Banca privata, cit., p. 1118
+   – PDF page 86, footnote 42: S. Tinoco Rubiales, Banca privata, cit., p. 1118.
+
+234. A. Dubet, Hacienda, arbitrismo y negociación política. El proyecto de los erarios públicos y montes de piedad en los siglos XVI y XVII, Valladolid, Universidad de Valladolid, 2003.
+   – PDF page 82, footnote 28: A. Dubet, Hacienda, arbitrismo y negociación política. El proyecto de los erarios públicos y montes de piedad en los siglos XVI y XVII, Valladolid, Universidad de Valladolid, 2003.
+
+235. A. Dubet, Felipe III, las Cortes y las ciudades. Discurso reformador y negociación política en Castilla (1599-1618), in «Mélanges de la Casa de Velázquez», 34-2, 2004. In https://journals. openedition.org/mcv/1287#tocto2n6 [consultato: 13/11/2022]
+   – PDF page 82, footnote 29: A. Dubet, Felipe III, las Cortes y las ciudades. Discurso reformador y negociación política en Castilla (1599-1618), in «Mélanges de la Casa de Velázquez», 34-2, 2004. In https://journals. openedition.org/mcv/1287#tocto2n6 [consultato: 13/11/2022]
+
+236. D. Centenero de Arce, Entre la teoría y la práctica de las razones de Estado católica: las últimas cortes de Felipe II, in «Res Publica», XIX, 2008, pp. 262-273
+   – PDF page 82, footnote 29: D. Centenero de Arce, Entre la teoría y la práctica de las razones de Estado católica: las últimas cortes de Felipe II, in «Res Publica», XIX, 2008, pp. 262-273
+
+237. 1-6 ottobre 1990, Genova, Atti della Società Ligure di Storia Patria, 1991, pp. 1053-1131: 1119.
+   – PDF page 83, footnote 30: 1-6 ottobre 1990, Genova, Atti della Società Ligure di Storia Patria, 1991, pp. 1053-1131: 1119.
+
+238. B. J. García García, Los asentistas genoveses de la Corona de Madrid, in Actas del Congreso Nacional Madrid en el contexto de lo Hispánico desde la época de los descubrimientos, vol. II, Madrid, Facultad de Geografía e Historia, Departamento de Historia del Arte II (Moderno), 1994, pp. 997-1010:998.
+   – PDF page 83, footnote 31: B. J. García García, Los asentistas genoveses de la Corona de Madrid, in Actas del Congreso Nacional Madrid en el contexto de lo Hispánico desde la época de los descubrimientos, vol. II, Madrid, Facultad de Geografía e Historia, Departamento de Historia del Arte II (Moderno), 1994, pp. 997-1010:998.
+
+239. C. De Carlos Morales, Felipe II: el Imperio en bancarrota. La Hacienda Real de Castilla y los negocios financieros del Rey Prudente, Madrid, Editorial Dilema, 2008, p. 300.
+   – PDF page 83, footnote 32: C. De Carlos Morales, Felipe II: el Imperio en bancarrota. La Hacienda Real de Castilla y los negocios financieros del Rey Prudente, Madrid, Editorial Dilema, 2008, p. 300.
+
+240. M. E. Martín Acosta, La Casa de la Contratación garante de un banquero en quiebra: Juan Castellanos de Espinosa, in Europa e Iberoamérica, cinco siglos de intercambios: actas, a cura di M. J. Sarabia Viejo, vol. II, Sevilla, Asociación de Historiadores Americanistas Europeos, 1992, pp. 535-550: 535 e 537
+   – PDF page 84, footnote 34: M. E. Martín Acosta, La Casa de la Contratación garante de un banquero en quiebra: Juan Castellanos de Espinosa, in Europa e Iberoamérica, cinco siglos de intercambios: actas, a cura di M. J. Sarabia Viejo, vol. II, Sevilla, Asociación de Historiadores Americanistas Europeos, 1992, pp. 535-550: 535 e 537
+
+241. E. Schäfer, Una quiebra ruidosa del siglo XVII, in «Investigación y Progreso», VIII (1934), pp. 309-312: 311
+   – PDF page 84, footnote 34: E. Schäfer, Una quiebra ruidosa del siglo XVII, in «Investigación y Progreso», VIII (1934), pp. 309-312: 311
+
+242. G. Lohmann Villena, Les Espinosa.
+   – PDF page 84, footnote 34: G. Lohmann Villena, Les Espinosa.
+
+243. famille d'hommes d'affaires en Espagne et aux Indes à l'époque de la colonisation, Paris, S.E.V.P.E.N., 1968.
+   – PDF page 84, footnote 34: famille d'hommes d'affaires en Espagne et aux Indes à l'époque de la colonisation, Paris, S.E.V.P.E.N., 1968.
+
+244. J. I. Martínez Ruiz, Finanzas municipales y crédito público en la España moderna. La hacienda de la ciudad de Sevilla, 1528-1768, Sevilla, Ayuntamiento de Sevilla, 1992, p. 219.
+   – PDF page 84, footnote 37: J. I. Martínez Ruiz, Finanzas municipales y crédito público en la España moderna. La hacienda de la ciudad de Sevilla, 1528-1768, Sevilla, Ayuntamiento de Sevilla, 1992, p. 219.
+
+245. C. De Carlos Morales, Finanzas y relaciones clientelares de Felipe II: Juan Fernández de Espinosa, banquero y ministro del rey, in Política, religión e inquisición en la España moderna: homenaje a Joaquín Pérez Villanuva a cura di P. Fernández Albaladejo – V. Pinto Crespo – J. Martínez Millán, Madrid, Ediciones de la Universidad Autónoma de Madrid, 1996, pp. 221-238
+   – PDF page 84, footnote 37: C. De Carlos Morales, Finanzas y relaciones clientelares de Felipe II: Juan Fernández de Espinosa, banquero y ministro del rey, in Política, religión e inquisición en la España moderna: homenaje a Joaquín Pérez Villanuva a cura di P. Fernández Albaladejo – V. Pinto Crespo – J. Martínez Millán, Madrid, Ediciones de la Universidad Autónoma de Madrid, 1996, pp. 221-238
+   – PDF page 86, footnote 43: J. I. Martínez Ruiz, Finanzas municipales, cit., p. 229.
+
+246. Y. R. Ben Yessef Garfia, Redes genovesas en la monarquía imperial hispánica: los Serra en la banca sevillana a inicios del Seiscientos, in «Annali dell’Istituto Italiano per gli Studi Storici», XXVII, 2012-2013, pp. 457-491: 471
+   – PDF page 86, footnote 42: Y. R. Ben Yessef Garfia, Redes genovesas en la monarquía imperial hispánica: los Serra en la banca sevillana a inicios del Seiscientos, in «Annali dell’Istituto Italiano per gli Studi Storici», XXVII, 2012-2013, pp. 457-491: 471
+
+247. Y. R. Ben Yessef Garfia, Geronimo Burone q. Battista, in Enciclopedia Digital de Andalucía, Almería, Universidad de Almería, 2016. Enciclopedia di libero accesso in http://www2.ual.es/ideimand/ [consultato: 15/11/2022|
+   – PDF page 86, footnote 43: Y. R. Ben Yessef Garfia, Geronimo Burone q. Battista, in Enciclopedia Digital de Andalucía, Almería, Universidad de Almería, 2016. Enciclopedia di libero accesso in http://www2.ual.es/ideimand/ [consultato: 15/11/2022|
+   – PDF page 95, footnote 75: Y. R. Ben Yessef Garfia, Redes genovesas, cit., p. 485.
+
+248. A. Domínguez Ortiz, Orto y ocaso de Sevilla, Sevilla, Diputación de Sevilla, Cultura y Deportes, Servicio de Archivo y Publicaciones, 2003.
+   – PDF page 87, footnote 45: A. Domínguez Ortiz, Orto y ocaso de Sevilla, Sevilla, Diputación de Sevilla, Cultura y Deportes, Servicio de Archivo y Publicaciones, 2003.
+
+249. R. Pieper, Entre el mediterráneo y el Atlántico. Sevilla y la Baja Andalucía en una encrucijada de redes supraregionales (1550-1650), in El fruto de la fe. El legado artistico de Flandes en la Isla de la Palma, a cura di F. Checa, Madrid, Fundación Carlos de Amberes, 2004, pp. 39-45
+   – PDF page 87, footnote 46: R. Pieper, Entre el mediterráneo y el Atlántico. Sevilla y la Baja Andalucía en una encrucijada de redes supraregionales (1550-1650), in El fruto de la fe. El legado artistico de Flandes en la Isla de la Palma, a cura di F. Checa, Madrid, Fundación Carlos de Amberes, 2004, pp. 39-45
+
+250. R. Pieper - P. Lesiak, Redes mercantiles entre el Atlántico y el Mediterráneo en los inicios de la guerra de los Treinta Años, in Redes sociales e instituciones comerciales en el imperio español, siglos XVII a XIX, a cura di A. Ibarra - G. del Valle Pavón, México, Instituto Mora, 2007, pp. 19-39
+   – PDF page 87, footnote 46: R. Pieper - P. Lesiak, Redes mercantiles entre el Atlántico y el Mediterráneo en los inicios de la guerra de los Treinta Años, in Redes sociales e instituciones comerciales en el imperio español, siglos XVII a XIX, a cura di A. Ibarra - G. del Valle Pavón, México, Instituto Mora, 2007, pp. 19-39
+
+251. I. Pulido Bueno, Almojarifazgos y comercio exterior en Andalucía durante la época mercantilista, 1526-1740: contribución al estudio de la economía en la España Moderna, Huelva, Ildefonso Pulido Bueno, 1993, p. 23.
+   – PDF page 87, footnote 46: I. Pulido Bueno, Almojarifazgos y comercio exterior en Andalucía durante la época mercantilista, 1526-1740: contribución al estudio de la economía en la España Moderna, Huelva, Ildefonso Pulido Bueno, 1993, p. 23.
+
+252. S. Sardone, Los préstamos forzosos de Carlos V. El tesoro privado americano al servicio del Imperio (1523-1555), Sevilla, Fundación González Abreu-Instituto Hispano Cubano de Historia de América, 2019.
+   – PDF page 87, footnote 46: S. Sardone, Los préstamos forzosos de Carlos V. El tesoro privado americano al servicio del Imperio (1523-1555), Sevilla, Fundación González Abreu-Instituto Hispano Cubano de Historia de América, 2019.
+
+253. E. Shäfer, Una quiebra, cit., p. 312
+   – PDF page 88, footnote 49: E. Shäfer, Una quiebra, cit., p. 312
+
+254. L. Cabrera de Córdoba, Relaciones de las cosas sucedidas en la corte de España desde 1599 hasta 1614, Salamanca, Junta de Castilla y León, 1997, p. 230.
+   – PDF page 88, footnote 51: L. Cabrera de Córdoba, Relaciones de las cosas sucedidas en la corte de España desde 1599 hasta 1614, Salamanca, Junta de Castilla y León, 1997, p. 230.
+   – PDF page 96, footnote 77: L. Cabrera de Córdoba, Relaciones, cit., pp. 99 e 100
+
+255. Ivi, p. 298.
+   – PDF page 89, footnote 52: Ivi, p. 298.
+
+256. Ivi, f. 59v.
+   – PDF page 90, footnote 57: Ivi, f. 59v.
+
+257. E. Martín Acosta, La Casa de la Contratación, cit., pp. 541-48.
+   – PDF page 90, footnote 58: E. Martín Acosta, La Casa de la Contratación, cit., pp. 541-48.
+   – PDF page 99, footnote 85: E. Martín Acosta, La Casa de la Contratación, cit., p. 539
+
+258. J. I. Andrés Ucendo – R. García Lanza, Estructura y evolución de los ingresos de la Real Hacienda de Castilla en el siglo XVII, in «Studia Historica. Historia Moderna», 30, 2008, pp. 147-190: 153 e 154.
+   – PDF page 91, footnote 60: J. I. Andrés Ucendo – R. García Lanza, Estructura y evolución de los ingresos de la Real Hacienda de Castilla en el siglo XVII, in «Studia Historica. Historia Moderna», 30, 2008, pp. 147-190: 153 e 154.
+
+259. Ivi, f. 63r.
+   – PDF page 91, footnote 62: Ivi, f. 63r.
+
+260. Ivi, f. 64r.
+   – PDF page 91, footnote 63: Ivi, f. 64r.
+
+261. C. Álvarez Nogal, Oferta y demanda de deuda pública en Castilla. Juros de alcabalas (1540-1740), Madrid, Banco de España, 2010
+   – PDF page 92, footnote 64: C. Álvarez Nogal, Oferta y demanda de deuda pública en Castilla. Juros de alcabalas (1540-1740), Madrid, Banco de España, 2010
+   – PDF page 98, footnote 84: C. Álvarez Nogal – C. Chamley, La crisis financiera de Castilla, cit .
+   – PDF page 98, footnote 84: Id., Debt policy under constraints, cit.
+
+262. A. Marcos Martín, Más sobre las ventas de alcabalas con jurisdicción en la Castilla del siglo XVII, in Construyendo Historia. Estudios en torno a Juan Luis Castellano, a cura di A. Jiménez Estrella - J. J. Lozano Navarro - F. Sánchez-Montes González - M. Mª. Birriel Salcedo, Granada, Editorial Universidad de Granada, 2013, pp. 493-506.
+   – PDF page 92, footnote 64: A. Marcos Martín, Más sobre las ventas de alcabalas con jurisdicción en la Castilla del siglo XVII, in Construyendo Historia. Estudios en torno a Juan Luis Castellano, a cura di A. Jiménez Estrella - J. J. Lozano Navarro - F. Sánchez-Montes González - M. Mª. Birriel Salcedo, Granada, Editorial Universidad de Granada, 2013, pp. 493-506.
+
+263. GS, Expedientes de Hacienda, 821
+   – PDF page 92, footnote 65: GS, Expedientes de Hacienda, 821
+
+264. Ivi.
+   – PDF page 94, footnote 70: Ivi.
+
+265. E. García Guerra, Las acunaciones de moneda de vellón durante el reinado de Felipe III, Madrid, Banco de España, 1999, pp. 42 (nota al pié), 48, 62 e 117
+   – PDF page 96, footnote 76: E. García Guerra, Las acunaciones de moneda de vellón durante el reinado de Felipe III, Madrid, Banco de España, 1999, pp. 42 (nota al pié), 48, 62 e 117
+
+266. M. Garzón Pareja, La Real Casa de la Moneda de Granada, Granada, Real Casa de la Moneda de Granada, 1970.
+   – PDF page 96, footnote 76: M. Garzón Pareja, La Real Casa de la Moneda de Granada, Granada, Real Casa de la Moneda de Granada, 1970.
+
+267. Ivi.
+   – PDF page 97, footnote 81: Ivi.
+
+268. Ivi.
+   – PDF page 97, footnote 82: Ivi.
+
+269. C. Wright Mills, The power elite, New York, Oxford University Press, 1956
+   – PDF page 99, footnote 86: C. Wright Mills, The power elite, New York, Oxford University Press, 1956
+
+270. R. A. Dahl, A critique of the Ruling Elite Model, in «The American Political Science Review», 52, 2, giugno 1958, pp. 463-469
+   – PDF page 99, footnote 86: R. A. Dahl, A critique of the Ruling Elite Model, in «The American Political Science Review», 52, 2, giugno 1958, pp. 463-469
+
+271. B. Caizzi, Dalla posta dei re alla posta di tutti. Territorio e comunicazioni in Italia dal XVI secolo all’Unità, Milano, FrancoAngeli, 1993, p. 85.
+   – PDF page 100, footnote 1: B. Caizzi, Dalla posta dei re alla posta di tutti. Territorio e comunicazioni in Italia dal XVI secolo all’Unità, Milano, FrancoAngeli, 1993, p. 85.
+   – PDF page 104, footnote 13: B. Caizzi, Dalla posta dei re, cit.
+
+272. R. Mousnier, La venalité des offices sous Henri IV et Louis XIII, Rouen, Editions Maugard, 1946
+   – PDF page 100, footnote 2: R. Mousnier, La venalité des offices sous Henri IV et Louis XIII, Rouen, Editions Maugard, 1946
+
+273. K. W. Swart, Sale of offices in the XVII century, The Hague, Springer Dordrecht, 1949
+   – PDF page 100, footnote 2: K. W. Swart, Sale of offices in the XVII century, The Hague, Springer Dordrecht, 1949
+
+274. W. Doyle, Venality. The Sale of Offices in Eighteenth -Century France, Oxford, Oxford University Press, 1996.
+   – PDF page 100, footnote 2: W. Doyle, Venality. The Sale of Offices in Eighteenth -Century France, Oxford, Oxford University Press, 1996.
+
+275. R. Moreno Cabanillas, Comunicación e Imperio. Proyectos y reformas del correo en Cartagena de Indias (1707-1777), Madrid, Sílex, 2022.
+   – PDF page 100, footnote 2: R. Moreno Cabanillas, Comunicación e Imperio. Proyectos y reformas del correo en Cartagena de Indias (1707-1777), Madrid, Sílex, 2022.
+
+276. A. Marcos Martín, Enajenaciones por precio del patrimonio regio en los siglos XVI y XVII. Balance historiográfico y perspectivas de análisis, in Balance de la historiografía modernista, 1973-2001, Santiago de Compostela, Xunta de Galicia, Dirección Xeral de Patrimonio Cultural, 2003, pp. 419-444
+   – PDF page 101, footnote 3: A. Marcos Martín, Enajenaciones por precio del patrimonio regio en los siglos XVI y XVII. Balance historiográfico y perspectivas de análisis, in Balance de la historiografía modernista, 1973-2001, Santiago de Compostela, Xunta de Galicia, Dirección Xeral de Patrimonio Cultural, 2003, pp. 419-444
+
+277. P. Ponce Leiva - F. Andújar Castillo (a cura dì), Mérito, venalidad y corrupción en España y América. Siglos XVII y XVIII, Valencia, Albatros Ediciones, 2016
+   – PDF page 101, footnote 3: P. Ponce Leiva - F. Andújar Castillo (a cura dì), Mérito, venalidad y corrupción en España y América. Siglos XVII y XVIII, Valencia, Albatros Ediciones, 2016
+
+278. A. Marcos Martín, De Monarquía Compuesta y reinos descompuestos: la idea de conservación y las enajenaciones del patrimonio regio en la Castilla de los siglos XVI y XVII, in Actas de la XI Reunión Científica de la Fundación Española de Historia Moderna. Ponencias y conferencias invitadas, Granada, Universidad de Granada, 2012, pp. 45-75
+   – PDF page 101, footnote 3: A. Marcos Martín, De Monarquía Compuesta y reinos descompuestos: la idea de conservación y las enajenaciones del patrimonio regio en la Castilla de los siglos XVI y XVII, in Actas de la XI Reunión Científica de la Fundación Española de Historia Moderna. Ponencias y conferencias invitadas, Granada, Universidad de Granada, 2012, pp. 45-75
+   – PDF page 101, footnote 5: A. Marcos Martín, Enajenaciones por precio, cit., 2003, p. 439.
+
+279. A. Domínguez Ortiz, Política y Hacienda de Felipe IV, Madrid, Editorial de Derecho Financiero, 1960
+   – PDF page 101, footnote 4: A. Domínguez Ortiz, Política y Hacienda de Felipe IV, Madrid, Editorial de Derecho Financiero, 1960
+
+280. M. Ulloa, La Hacienda Real de Castilla en el reinado de Felipe II, Madrid, Fundación Universitaria Española, 1977 (2ª edizione), pp. 646-685
+   – PDF page 101, footnote 4: M. Ulloa, La Hacienda Real de Castilla en el reinado de Felipe II, Madrid, Fundación Universitaria Española, 1977 (2ª edizione), pp. 646-685
+
+281. J. E. Gelabert, La bolsa del rey. Rey, reino y fisco en Castilla (1598-1648), Barcelona, Crítica, 1997, pp. 150-216
+   – PDF page 101, footnote 4: J. E. Gelabert, La bolsa del rey. Rey, reino y fisco en Castilla (1598-1648), Barcelona, Crítica, 1997, pp. 150-216
+
+282. E. Soria Mesa, La venta de señoríos en el reino de Granada bajo los Austrias, Granada, Universidad de Granada, 1995
+   – PDF page 101, footnote 6: E. Soria Mesa, La venta de señoríos en el reino de Granada bajo los Austrias, Granada, Universidad de Granada, 1995
+   – PDF page 101, footnote 6: Id., Los estudios sobre las oligarquías municipales en la Castilla moderna. Un balance en claroscuro, «Manuscrits», 18, 2000, pp. 185-197.
+
+283. P. Collado Villalta, La Nación Genovesa en la Sevilla de la Carrera de Indias: Declive mercantil y pérdida de la autonomía consular, in Presencia italiana en Andalucía
+   – PDF page 102, footnote 7: P. Collado Villalta, La Nación Genovesa en la Sevilla de la Carrera de Indias: Declive mercantil y pérdida de la autonomía consular, in Presencia italiana en Andalucía
+
+284. Siglos XIV-XVII. Actas I Coloquio Hispano-Italiano, Sevilla, CSIC, Escuela de Estudios Hispanoamericanos, 1985, p. 101.
+   – PDF page 102, footnote 7: Siglos XIV-XVII. Actas I Coloquio Hispano-Italiano, Sevilla, CSIC, Escuela de Estudios Hispanoamericanos, 1985, p. 101.
+
+285. A. Domínguez Ortiz, Política fiscal y cambio social en la España del siglo XVI, Madrid, Instituto de Estudios Fiscales, 1984, p. 187.
+   – PDF page 102, footnote 9: A. Domínguez Ortiz, Política fiscal y cambio social en la España del siglo XVI, Madrid, Instituto de Estudios Fiscales, 1984, p. 187.
+   – PDF page 112, footnote 37: A. Domínguez Ortiz, Política fiscal, cit., pp. 180 e 181
+
+286. G. Muto, Le finanze pubbliche napoletane tra riforme e restaurazione (1520-1634), Napoli, Edizioni Scientifiche Italiane, 1980, p. 62.
+   – PDF page 103, footnote 10: G. Muto, Le finanze pubbliche napoletane tra riforme e restaurazione (1520-1634), Napoli, Edizioni Scientifiche Italiane, 1980, p. 62.
+
+287. Ivi, p. 175.
+   – PDF page 103, footnote 11: Ivi, p. 175.
+
+288. A. Marcos Martín, «España en almoneda»: enajenaciones por precio de alcabalas y tercias en el siglo XVI, in Congreso internacional Las sociedades ibéricas y el mar a finales del siglo XVI, vol. IV, Sociedad Estatal Lisboa '98, 1998, pp. 25-65
+   – PDF page 103, footnote 12: A. Marcos Martín, «España en almoneda»: enajenaciones por precio de alcabalas y tercias en el siglo XVI, in Congreso internacional Las sociedades ibéricas y el mar a finales del siglo XVI, vol. IV, Sociedad Estatal Lisboa '98, 1998, pp. 25-65
+
+289. E. Poggio, Las composiciones de extranjeros en la Nueva España, 1595-1700, in «Cuadernos de Historia Moderna», X, 2011, pp. 177-193
+   – PDF page 103, footnote 12: E. Poggio, Las composiciones de extranjeros en la Nueva España, 1595-1700, in «Cuadernos de Historia Moderna», X, 2011, pp. 177-193
+
+290. Comunidad, pertenencia, extranjería. El impacto de la migración laboral y mercantil de la región del Mar del Norte en Nueva España, 1550-1640, Lovaina, Avisos de Flandes, 2022.
+   – PDF page 103, footnote 12: Comunidad, pertenencia, extranjería. El impacto de la migración laboral y mercantil de la región del Mar del Norte en Nueva España, 1550-1640, Lovaina, Avisos de Flandes, 2022.
+
+291. F. Braudel, El Mediterráneo y el mundo mediterráneo en la época de Felipe II, Madrid, Fondo de Cultura Económica, 1976
+   – PDF page 104, footnote 13: F. Braudel, El Mediterráneo y el mundo mediterráneo en la época de Felipe II, Madrid, Fondo de Cultura Económica, 1976
+
+292. S. Pugliese, Condizioni economiche e finanziarie della Lombardia nella prima metà del secolo XVIII, Torino, Fratelli Bocca Editore, 1924, pp. 336, 337, 390 e ss
+   – PDF page 104, footnote 13: S. Pugliese, Condizioni economiche e finanziarie della Lombardia nella prima metà del secolo XVIII, Torino, Fratelli Bocca Editore, 1924, pp. 336, 337, 390 e ss
+
+293. O. Pastine, L’organizzazione postale della Repubblica di Genova, in «Atti della Società Ligure di Storia Patria», LIII, 1926
+   – PDF page 104, footnote 13: O. Pastine, L’organizzazione postale della Repubblica di Genova, in «Atti della Società Ligure di Storia Patria», LIII, 1926
+   – PDF page 104, footnote 13: Id., Un aspetto dell'ingerenza spagnola in Genova
+
+294. La posta di Spagna, in «Rivista Storica Italiana», IV, 1958
+   – PDF page 104, footnote 13: La posta di Spagna, in «Rivista Storica Italiana», IV, 1958
+
+295. O. H. Green, Villamediana as Correo mayor in the Kingdom of Naples, in «Hispanic Review», XV, 2, 1947, pp. 302-306
+   – PDF page 104, footnote 13: O. H. Green, Villamediana as Correo mayor in the Kingdom of Naples, in «Hispanic Review», XV, 2, 1947, pp. 302-306
+   – PDF page 105, footnote 16: O. H. Green, Villamediana, cit.
+
+296. A. Salvo, Il servizio postale a Genova attraverso i suoi bolli precursori, Genova, La Rivista Filatelica d'Italia, 1956
+   – PDF page 104, footnote 13: A. Salvo, Il servizio postale a Genova attraverso i suoi bolli precursori, Genova, La Rivista Filatelica d'Italia, 1956
+
+297. A. Di Vittorio, Il sistema postale del Mezzogiorno in età viceregale (1500-1734), Prato, Istituto Studi Storici Postali, 1967
+   – PDF page 104, footnote 13: A. Di Vittorio, Il sistema postale del Mezzogiorno in età viceregale (1500-1734), Prato, Istituto Studi Storici Postali, 1967
+
+298. A. Giannetti, La strada dalla città al territorio. La riorganizzazione spaziale del Regno di Napoli nel Cinquecento, in Storia d'Italia.
+   – PDF page 104, footnote 13: A. Giannetti, La strada dalla città al territorio. La riorganizzazione spaziale del Regno di Napoli nel Cinquecento, in Storia d'Italia.
+
+299. Annali, a cura di C. De Seta, Torino, Einaudi, 1985, pp. 243-285
+   – PDF page 104, footnote 13: Annali, a cura di C. De Seta, Torino, Einaudi, 1985, pp. 243-285
+
+300. J. Petitjean, L’intelligence des choses: une histoire de l’information entre Italie et Méditerranée (XVIe-XVIIe siècles), Roma, École françaises de Rome, 2013
+   – PDF page 104, footnote 14: J. Petitjean, L’intelligence des choses: une histoire de l’information entre Italie et Méditerranée (XVIe-XVIIe siècles), Roma, École françaises de Rome, 2013
+
+301. A. Savio, Tra spezie e spie. Filippo Pigafetta nel Mediterraneo del Cinquecento, Roma, Viella, 2020
+   – PDF page 104, footnote 14: A. Savio, Tra spezie e spie. Filippo Pigafetta nel Mediterraneo del Cinquecento, Roma, Viella, 2020
+
+302. E. Sola Castaño – G. Varriale (a cura di), Detrás de las apariencias. Información y espionaje (siglos XVI-XVII), Alcalá de Henares, Universidad de Alcalá, 2015.
+   – PDF page 104, footnote 14: E. Sola Castaño – G. Varriale (a cura di), Detrás de las apariencias. Información y espionaje (siglos XVI-XVII), Alcalá de Henares, Universidad de Alcalá, 2015.
+
+303. R. Ciasca, Istruzioni e relazioni degli ambasciatori genovesi, vol. I (1494-1617), Roma, Istituto Storico Italiano per l’Età Moderna e Contemporanea, 1951, pp. 400-401.
+   – PDF page 105, footnote 15: R. Ciasca, Istruzioni e relazioni degli ambasciatori genovesi, vol. I (1494-1617), Roma, Istituto Storico Italiano per l’Età Moderna e Contemporanea, 1951, pp. 400-401.
+   – PDF page 132, footnote 12: R. Ciasca, Istruzioni, cit., p. 385
+   – PDF page 132, footnote 12: Id., Istruzioni, cit., p. 390.
+   – PDF page 134, footnote 19: R. Ciasca, Istruzioni, cit., p. 378.
+   – PDF page 147, footnote 58: R. Ciasca, Istruzioni, cit., p. 389.
+
+304. G. Migliavacca, Simone Tasso gran maestro di osti, postieri e corrieri dello stato di Milano, in Prima mostra mondiale di letteratura filatelica. Catalogo, Milano, Museo dei Tasso e della Storia Postale di Camerata Cornelio, 1982
+   – PDF page 105, footnote 16: G. Migliavacca, Simone Tasso gran maestro di osti, postieri e corrieri dello stato di Milano, in Prima mostra mondiale di letteratura filatelica. Catalogo, Milano, Museo dei Tasso e della Storia Postale di Camerata Cornelio, 1982
+
+305. M. Lorandi, Le poste, le armi, gli onori: i Tasso e la committenza artistica. Internazionalità del potere, internazionalità dell'arte, in Le poste dei Taso, un'impresa in Europa, Bergamo, Comune di Bergamo, 1984
+   – PDF page 105, footnote 16: M. Lorandi, Le poste, le armi, gli onori: i Tasso e la committenza artistica. Internazionalità del potere, internazionalità dell'arte, in Le poste dei Taso, un'impresa in Europa, Bergamo, Comune di Bergamo, 1984
+
+306. B. Caizzi, Il Corriere Maggiore dello Stato di Milano.
+   – PDF page 105, footnote 16: B. Caizzi, Il Corriere Maggiore dello Stato di Milano.
+   – PDF pages 111–112, footnote 36: B. Caizzi, Dalla posta dei re, cit.
+   – PDF page 114, footnote 42: B. Caizzi, Dalla posta dei re, cit., p. 79.
+   – PDF page 124, footnote 69: B. Caizzi, Dalla posta del re, cit., p. 82
+
+307. Da Simone Tasso all’avvocazione della regalia, in «Archivio Storico Lombardo», CXI, 1985, pp. 139-168
+   – PDF page 105, footnote 16: Da Simone Tasso all’avvocazione della regalia, in «Archivio Storico Lombardo», CXI, 1985, pp. 139-168
+
+308. G. Migliavacca – T. Bottani (a cura di), Simone Tasso e le poste di Milano nel Rinascimento, Bergamo, Corponove, 2008.
+   – PDF page 105, footnote 16: G. Migliavacca – T. Bottani (a cura di), Simone Tasso e le poste di Milano nel Rinascimento, Bergamo, Corponove, 2008.
+   – PDF page 109, footnote 26: G. Migliavacca – T. Bottani (a cura di), Simone Tasso e le poste, cit., pp. 95-97.
+
+309. J. M. Ruiz Povedano, El doctor Lorenzo Galíndez de Carvajal, hombre de negocios en el Reino de Granada, in «Baetica. Estudios de arte, geografía e historia», 3, 1980, pp. 167-184: 169.
+   – PDF page 105, footnote 17: J. M. Ruiz Povedano, El doctor Lorenzo Galíndez de Carvajal, hombre de negocios en el Reino de Granada, in «Baetica. Estudios de arte, geografía e historia», 3, 1980, pp. 167-184: 169.
+
+310. R. Moreno Cabanillas, Documentos, redes y estrategias del entramado postal hispanoamericano durante la época colonial, in Encuentros y desencuentros. América entre dos fuegos, 1521-1821, a cura di C. Moreno Amador – J. L. Caño Ortigosa, Santiago de Chile, Ariadna Editores, 2022, pp. 241-259: 245
+   – PDF page 106, footnote 18: R. Moreno Cabanillas, Documentos, redes y estrategias del entramado postal hispanoamericano durante la época colonial, in Encuentros y desencuentros. América entre dos fuegos, 1521-1821, a cura di C. Moreno Amador – J. L. Caño Ortigosa, Santiago de Chile, Ariadna Editores, 2022, pp. 241-259: 245
+   – PDF page 106, footnote 18: Id., Comunicación e Imperio, cit.
+
+311. A. Brendecke, Imperio e información. Funciones del saber en el dominio colonial espańol. Frankfurt-Madrid, Iberoamericana -Vervuert, 2012.
+   – PDF page 107, footnote 22: A. Brendecke, Imperio e información. Funciones del saber en el dominio colonial espańol. Frankfurt-Madrid, Iberoamericana -Vervuert, 2012.
+
+312. O. Codogno, Nuovo
+   – PDF page 108, footnote 24: O. Codogno, Nuovo
+
+313. itinerario delle poste di tutto il mondo, Venezia, appresso Lucio Spineda, 1620, p. 10
+   – PDF page 108, footnote 24: itinerario delle poste di tutto il mondo, Venezia, appresso Lucio Spineda, 1620, p. 10
+
+314. G. Miselli, Il burattino veridico, Roma, Per Michel Ercole, 1682, pp. 154-155
+   – PDF page 108, footnote 24: G. Miselli, Il burattino veridico, Roma, Per Michel Ercole, 1682, pp. 154-155
+
+315. J. I. Pulido Serrano (a cura di), Más que negocios. cit
+   – PDF page 108, footnote 25: J. I. Pulido Serrano (a cura di), Más que negocios. cit
+
+316. G. De Luca, Debito pubblico, mercato finanziario ed economia reale nel Ducato di Milano e nella Repubblica di Venezia tra XVI e XVII secolo, in Debito pubblico e mercati finanziari in Italia. Secoli XIII-XX, a cura di G. De Luca –A. Moioli, Milano, FrancoAngeli, 2007, pp. 119-146.
+   – PDF page 109, footnote 27: G. De Luca, Debito pubblico, mercato finanziario ed economia reale nel Ducato di Milano e nella Repubblica di Venezia tra XVI e XVII secolo, in Debito pubblico e mercati finanziari in Italia. Secoli XIII-XX, a cura di G. De Luca –A. Moioli, Milano, FrancoAngeli, 2007, pp. 119-146.
+   – PDF page 117, footnote 53: G. De Luca, Debito pubblico, mercato finanziario, cit., pp. 126 e 137.
+
+317. A. Terreni, Le relazioni politiche ed economiche degli ‘hombres de negocios’ genovesi con le ‘elites’ milanesi nella seconda metà del Cinquecento, in Génova y la monarquía hispánica, cit., vol. I, pp. 99-140:137.
+   – PDF page 109, footnote 28: A. Terreni, Le relazioni politiche ed economiche degli ‘hombres de negocios’ genovesi con le ‘elites’ milanesi nella seconda metà del Cinquecento, in Génova y la monarquía hispánica, cit., vol. I, pp. 99-140:137.
+
+318. Y. R. Ben Yessef Garfia, Una familia genovesa entre la República y la Monarquía Hispánica: Battista Serra como modelo de red en un sistema policéntrico (finales del siglo XVI-década de 1620), in Repúblicas y republicanismo en la Edad Moderna (siglos XVI-XVIII), a cura di M. Herrero Sánchez, Madrid, Fondo de Cultura Económica, 2017, pp. 229-247.
+   – PDF page 110, footnote 29: Y. R. Ben Yessef Garfia, Una familia genovesa entre la República y la Monarquía Hispánica: Battista Serra como modelo de red transnacional en un sistema policéntrico (finales del S. XVI-mediados del S. XVII), tesi di
+   – PDF page 116, footnote 50: Y. R. Ben Yessef Garfia, Una familia genovesa entre la República y la Monarquía Hispánica: Battista Serra como modelo de red en un sistema policéntrico (finales del siglo XVI-década de 1620), in Repúblicas y republicanismo en la Edad Moderna (siglos XVI-XVIII), a cura di M. Herrero Sánchez, Madrid, Fondo de Cultura Económica, 2017, pp. 229-247.
+   – PDF pages 116–117, footnote 52: Y. R. Ben Yessef Garfia, Una familia genovesa, tesi di
+   – PDF page 126, footnote 75: M. Herrero Sánchez, Spanish Theories, cit.
+   – PDF page 129, footnote 3: Y. R. Ben Yessef Garfia, Los Serra entre la República de Génova, cit., pp. 119-140.
+   – PDF page 133, footnote 15: Y. R. Ben Yessef Garfia, Los Serra entre la República de Genova, cit., pp. 141-202.
+
+319. dottorato, Siviglia, 2015, pp. 376-377. Disponibile in https://investiga.upo.es/documentos/5eb124af29995246d441a938 [consultato: 22/11/2022
+   – PDF page 110, footnote 29: dottorato, Siviglia, 2015, pp. 376-377. Disponibile in https://investiga.upo.es/documentos/5eb124af29995246d441a938 [consultato: 22/11/2022
+
+320. M. Herrero Sánchez, La red genovesa Spinola y el entramado transnacional de los marqueses de los Balbases al servicio de la Monarquía Hispánica, in Las redes del Imperio. Elites sociales en la articulación de la monarquía hispánica, 1492-1714, a cura di B. Yun Casalilla, Madrid, Marcial Pons, 2008, pp. 97-133.
+   – PDF page 110, footnote 29: M. Herrero Sánchez, La red genovesa Spinola y el entramado transnacional de los marqueses de los Balbases al servicio de la Monarquía Hispánica, in Las redes del Imperio. Elites sociales en la articulación de la monarquía hispánica, 1492-1714, a cura di B. Yun Casalilla, Madrid, Marcial Pons, 2008, pp. 97-133.
+
+321. A. Buono, Guerra, élites locali e monarchia nella Lombardia del Seicento. Per un’interpretazione in chiave di compromesso d’interessi, in «Società e Storia», 123, 2009, pp. 3-30
+   – PDF page 110, footnote 32: A. Buono, Guerra, élites locali e monarchia nella Lombardia del Seicento. Per un’interpretazione in chiave di compromesso d’interessi, in «Società e Storia», 123, 2009, pp. 3-30
+
+322. G. Signorotto, Milán español: guerra, instituciones y gobernantes durante el reinado de Felipe IV, Madrid, La Esfera de los Libros, 2006
+   – PDF page 110, footnote 32: G. Signorotto, Milán español: guerra, instituciones y gobernantes durante el reinado de Felipe IV, Madrid, La Esfera de los Libros, 2006
+
+323. A. Álvarez-Ossorio Alvariño, La república de las parentelas: el Estado de Milán en la monarquía de Carlos II, Mantova, Gianluigi Arcari Editore, 2002.
+   – PDF page 110, footnote 32: A. Álvarez-Ossorio Alvariño, La república de las parentelas: el Estado de Milán en la monarquía de Carlos II, Mantova, Gianluigi Arcari Editore, 2002.
+
+324. C. Cremonini – R. Musso (a cura di), I feudi imperiali in Italia tra XV e XVIII secolo: Atti del Convegno di studi Albenga-Finale Ligure-Loano, 27-29 maggio 2004, Roma,
+   – PDF page 111, footnote 33: C. Cremonini – R. Musso (a cura di), I feudi imperiali in Italia tra XV e XVIII secolo: Atti del Convegno di studi Albenga-Finale Ligure-Loano, 27-29 maggio 2004, Roma,
+
+325. Istituto Internazionale di Studi Liguri, 2010
+   – PDF page 111, footnote 33: Istituto Internazionale di Studi Liguri, 2010
+
+326. M. Sacchi, «Alla ferrata solita della loggia dei mercanti». Il mercato dei feudi in Lombardia, in «Società e Storia», XXVII, 1, 2004, pp. 51-95
+   – PDF page 111, footnote 33: M. Sacchi, «Alla ferrata solita della loggia dei mercanti». Il mercato dei feudi in Lombardia, in «Società e Storia», XXVII, 1, 2004, pp. 51-95
+
+327. M. Montañez Matilla, El correo en la España de los Austrias, Madrid, CSIC, Escuela de Historia Moderna, 1953, p. 74
+   – PDF page 114, footnote 41: M. Montañez Matilla, El correo en la España de los Austrias, Madrid, CSIC, Escuela de Historia Moderna, 1953, p. 74
+
+328. Ivi, doc. 123.
+   – PDF page 115, footnote 46: Ivi, doc. 123.
+
+329. Simone Tasso, cit., pp. 145-147
+   – PDF page 115, footnote 48: Simone Tasso, cit., pp. 145-147
+
+330. dottorato, cit., p. 284
+   – PDF pages 116–117, footnote 52: dottorato, cit., p. 284
+
+331. Ivi.
+   – PDF page 120, footnote 58: Ivi.
+
+332. Ivi.
+   – PDF page 121, footnote 61: Ivi.
+
+333. Ivi.
+   – PDF page 121, footnote 63: Ivi.
+
+334. C. Sanz Ayán, Los banqueros de Carlos II, Valladolid, Valladolid Universidad, Secretariado de publicaciones, 1988.
+   – PDF page 125, footnote 73: C. Sanz Ayán, Los banqueros de Carlos II, Valladolid, Valladolid Universidad, Secretariado de publicaciones, 1988.
+
+335. G. Galasso, Napoli spagnola dopo Masaniello. Politica, Cultura, Società, Firenze, Sansoni Editore, 1982, pp. 368-370.
+   – PDF page 125, footnote 74: G. Galasso, Napoli spagnola dopo Masaniello. Politica, Cultura, Società, Firenze, Sansoni Editore, 1982, pp. 368-370.
+
+336. M. Herrero Sánchez, La Monarquía Hispánica y las comunidades extranjeras. El espacio de comercio y del intercambio en Madrid y Cádiz en el siglo XVII, in «Torre de los Lujanes», 46, 2002, pp. 97-116
+   – PDF page 128, footnote 1: M. Herrero Sánchez, La Monarquía Hispánica y las comunidades extranjeras. El espacio de comercio y del intercambio en Madrid y Cádiz en el siglo XVII, in «Torre de los Lujanes», 46, 2002, pp. 97-116
+
+337. P. Volpini, Diplomazia, occasioni pubbliche e solidarietà degli ambasciatori nella prima età moderna, in «Mediterranea. Ricerche Storiche», anno XVI, 47, dicembre 2019, pp. 433-460.
+   – PDF page 128, footnote 2: P. Volpini, Diplomazia, occasioni pubbliche e solidarietà degli ambasciatori nella prima età moderna, in «Mediterranea. Ricerche Storiche», anno XVI, 47, dicembre 2019, pp. 433-460.
+
+338. A. Roccatagliata, Annali della Repubblica di Genova dall’anno 1581 all’anno 1607, Genova, Canepa, 1873, pp. 203 e 204.
+   – PDF page 129, footnote 4: A. Roccatagliata, Annali della Repubblica di Genova dall’anno 1581 all’anno 1607, Genova, Canepa, 1873, pp. 203 e 204.
+   – PDF page 135, footnote 20: A. Roccatagliata, Annali, cit., p. 65
+
+339. C. Costantini, Politica e storiografia: l’epoca dei grandi repubblichisti, in La letteratura ligure
+   – PDF pages 129–130, footnote 5: C. Costantini, Politica e storiografia: l’epoca dei grandi repubblichisti, in La letteratura ligure
+
+340. La Repubblica aristocratica (1528-1797), vol. II, Genova, Edizioni Costa & Nolan, 1992, pp. 93-135: 107-108
+   – PDF pages 129–130, footnote 5: La Repubblica aristocratica (1528-1797), vol. II, Genova, Edizioni Costa & Nolan, 1992, pp. 93-135: 107-108
+
+341. La Repubblica di Genova in Età Moderna, Torino, Utet, 1978, p. 215.
+   – PDF pages 129–130, footnote 5: La Repubblica di Genova in Età Moderna, Torino, Utet, 1978, p. 215.
+
+342. A. Pacini, Genova y España, in La Monarquía de Felipe III. Los reinos, a cura di J. Martínez Millán - M. A. Visceglia, vol. IV, Madrid, Fundación Mapfre - Instituto de Cultura, 2008, pp. 1100-1133: 1132.
+   – PDF page 130, footnote 6: A. Pacini, Genova y España, in La Monarquía de Felipe III. Los reinos, a cura di J. Martínez Millán - M. A. Visceglia, vol. IV, Madrid, Fundación Mapfre - Instituto de Cultura, 2008, pp. 1100-1133: 1132.
+
+343. A. Hugon, Política pacifista y Saboya. De camino español a puerta de los Alpes (1598-1617), in El arte de la prudencia. La Tregua de los Doce Años en la Europa de los Pacificadores, a cura di B. J. García García – M. Herrero Sánchez – A. Hugon, Madrid, Doce Calles, 2012, pp. 75-90.
+   – PDF page 131, footnote 7: A. Hugon, Política pacifista y Saboya. De camino español a puerta de los Alpes (1598-1617), in El arte de la prudencia. La Tregua de los Doce Años en la Europa de los Pacificadores, a cura di B. J. García García – M. Herrero Sánchez – A. Hugon, Madrid, Doce Calles, 2012, pp. 75-90.
+   – PDF page 132, footnote 8: M. Herrero Sánchez, Una república mercantil en la órbita, cit.
+   – PDF page 132, footnote 9: M. Herrero Sánchez, La Monarquía Hispánica y las Repúblicas europeas, cit.
+   – PDF page 136, footnote 22: M. Herrero Sánchez, Republican diplomacy, cit.
+
+344. C. Sanz Ayán, La triple red diplomática de la República de Génova en España y el entorno del duque de Lerma (1605-1608), in Identità nobiliare tra Monarchia Ispanica e Italia. Lignaggi, potere e istituzioni (secoli XVI-XVIII), a cura di C. Sanz Ayán - S. Martínez Hernández - M. Aglietti - D. Edigati, Roma, Edizioni di Storia e Letteratura, 2019, pp. 31-46
+   – PDF page 132, footnote 11: C. Sanz Ayán, La triple red diplomática de la República de Génova en España y el entorno del duque de Lerma (1605-1608), in Identità nobiliare tra Monarchia Ispanica e Italia. Lignaggi, potere e istituzioni (secoli XVI-XVIII), a cura di C. Sanz Ayán - S. Martínez Hernández - M. Aglietti - D. Edigati, Roma, Edizioni di Storia e Letteratura, 2019, pp. 31-46
+   – PDF page 155, footnote 79: C. Sanz Ayán, Octavio Centurión, cit.
+
+345. Ivi, p. 388
+   – PDF page 133, footnote 13: Ivi, p. 388
+
+346. V. Vitale, Diplomatici e consoli della Repubblica di Genova, in «Atti della Società Ligure di Storia Patria», LXIII, 1934
+   – PDF page 133, footnote 14: V. Vitale, Diplomatici e consoli della Repubblica di Genova, in «Atti della Società Ligure di Storia Patria», LXIII, 1934
+
+347. F. Federici, Scrutinio della nobiltà ligustica, in ASGe, Ms, 798, f. 104
+   – PDF page 133, footnote 14: F. Federici, Scrutinio della nobiltà ligustica, in ASGe, Ms, 798, f. 104
+
+348. Ge, Ms., 521
+   – PDF page 133, footnote 14: Ge, Ms., 521
+   – PDF page 133, footnote 14: Id., f. 1687r
+
+349. N. Elias, La società di corte, Bologna, Il Mulino, 2010.
+   – PDF pages 133–134, footnote 16: N. Elias, La società di corte, Bologna, Il Mulino, 2010.
+
+350. D. Carrió Invernizzi, Diplomacia informal y cultura de las apariencias en la Italia española, in En tierra de confluencias: Italia y la Monarquía de España: siglos XVI-XVIII, a cura di C. Bravo Lozano - R. Quirós Rosado, Valencia, Albatros, 2013, pp. 99-109
+   – PDF pages 133–134, footnote 16: D. Carrió Invernizzi, Diplomacia informal y cultura de las apariencias en la Italia española, in En tierra de confluencias: Italia y la Monarquía de España: siglos XVI-XVIII, a cura di C. Bravo Lozano - R. Quirós Rosado, Valencia, Albatros, 2013, pp. 99-109
+
+351. A. Giustiniani, Memorie del serenissimo Alessandro Giustiniani del 1611 à 6 Aprile sino al 1623, in BCB, M.r., VI, 5, 20, f. 50r
+   – PDF page 134, footnote 17: A. Giustiniani, Memorie del serenissimo Alessandro Giustiniani del 1611 à 6 Aprile sino al 1623, in BCB, M.r., VI, 5, 20, f. 50r
+   – PDF page 137, footnote 24: A. Giustiniani, Memorie, cit., f. 43r, nota del 01/091614.
+   – PDF page 139, footnote 31: A. Giustiniani, Memorie, cit., nota del 03/05/1616, f. 55r
+   – PDF page 142, footnote 43: A. Giustiniani, Memorie, cit., ff. 34r e 35r, nota del 23/04 e del 15/04/1613, rispettivamente.
+   – PDF page 144, footnote 48: A. Giustiniani, Memorie, cit., nota del 10/01/1615, f. 49v.
+   – PDF page 150, footnote 68: A. Giustiniani, Memorie, cit., f.40r.
+
+352. Y. R. Ben Yessef Garfia, Bautista Serra, un agente genovés en la corte de Felipe III: lo particular y lo público en la negociación política, in «Hispania», vol. LXXIII, 245, settembre-dicembre 2013, pp. 647-672
+   – PDF page 134, footnote 18: Y. R. Ben Yessef Garfia, Bautista Serra, un agente genovés en la corte de Felipe III: lo particular y lo público en la negociación política, in «Hispania», vol. LXXIII, 245, settembre-dicembre 2013, pp. 647-672
+
+353. L. Oliván, “Cenas, penas y soles matan a los hombres”: Medicina preventiva de un embajador que sobrevivió a su embajada (1663-1674), in «Chronica Nova: Revista de historia moderna de la Universidad de Granada», 44, 2018, pp. 147-175
+   – PDF page 135, footnote 21: L. Oliván, “Cenas, penas y soles matan a los hombres”: Medicina preventiva de un embajador que sobrevivió a su embajada (1663-1674), in «Chronica Nova: Revista de historia moderna de la Universidad de Granada», 44, 2018, pp. 147-175
+
+354. A. García Montón, Trayectorias individuales durante la quiebra del sistema hispano-genovés: Domingo Grillo (1617-1687), in Génova y la Monarquía Hispánica, cit., vol. I, pp. 367-384
+   – PDF page 136, footnote 23: A. García Montón, Trayectorias individuales durante la quiebra del sistema hispano-genovés: Domingo Grillo (1617-1687), in Génova y la Monarquía Hispánica, cit., vol. I, pp. 367-384
+
+355. Genoese Entrepreneurship and the Asiento Slave Trade, 1650-1700, London-New York, Routledge, 2021
+   – PDF page 136, footnote 23: Genoese Entrepreneurship and the Asiento Slave Trade, 1650-1700, London-New York, Routledge, 2021
+
+356. H. Cools –M. Keblusek –B. V. Noldus (a cura di), Your humble servant. Agents in Early Modern Europe, Hilversum, Uitgeverij Verloren, 2006
+   – PDF page 136, footnote 23: H. Cools –M. Keblusek –B. V. Noldus (a cura di), Your humble servant. Agents in Early Modern Europe, Hilversum, Uitgeverij Verloren, 2006
+
+357. M. Keblusek –B. V. Noldus (a cura di), Double agents. Cultural and Political Brokerage in Early Modern Europe, Leiden-Boston, Brill, 2011.
+   – PDF page 136, footnote 23: M. Keblusek –B. V. Noldus (a cura di), Double agents. Cultural and Political Brokerage in Early Modern Europe, Leiden-Boston, Brill, 2011.
+
+358. A. Peano Cavasola (a cura di), Finale porto di Fiandra, briglia di Genova, Finale Ligure, Centro Storico del Finale, 2007
+   – PDF page 137, footnote 25: A. Peano Cavasola (a cura di), Finale porto di Fiandra, briglia di Genova, Finale Ligure, Centro Storico del Finale, 2007
+
+359. P. Calcagno, Una schermaglia di antico regime: la ‘partita’ del Finale tra Genova, Milano e Madrid, in Génova y la Monarquía Hispánica (1528-1713), a cura di M. Herrero Sánchez – Y. R. Ben Yessef Garfia – C. Bitossi – D. Puncuh, vol. II, Genova, Società Ligure di Storia Patria, 2011, pp. 459-494
+   – PDF page 137, footnote 25: P. Calcagno, Una schermaglia di antico regime: la ‘partita’ del Finale tra Genova, Milano e Madrid, in Génova y la Monarquía Hispánica (1528-1713), a cura di M. Herrero Sánchez – Y. R. Ben Yessef Garfia – C. Bitossi – D. Puncuh, vol. II, Genova, Società Ligure di Storia Patria, 2011, pp. 459-494
+   – PDF page 137, footnote 25: Id., La questione del porto di Finale: un banco di prova dell’alleanze Genova-Madrid, in Finale fra le potenze di antico regime.
+   – PDF page 143, footnote 46: M. Herrero Sánchez, Republican diplomacy, cit., p 24.
+   – PDF pages 145–146, footnote 53: Y. R. Ben Yessef Garfia, Bautista Serra, un agente, cit. 64
+   – PDF page 153, footnote 75: C. Bitossi, L'antico regime, cit., p. 423
+
+360. Il ruolo del marchesato sulla scena internazionale (secoli XVI-XVIII). Atti del Convegno Finale Ligure, 25 ottobre 2008, a cura di P. Calcagno, Savona, Società Savonese di Storia Patria, 2009, pp. 99-137
+   – PDF page 137, footnote 25: Il ruolo del marchesato sulla scena internazionale (secoli XVI-XVIII). Atti del Convegno Finale Ligure, 25 ottobre 2008, a cura di P. Calcagno, Savona, Società Savonese di Storia Patria, 2009, pp. 99-137
+   – PDF page 137, footnote 25: Id., ‘La puerta a la mar’, cit.
+   – PDF page 138, footnote 26: P. Calcagno, Una schermaglia, cit., p. 461.
+   – PDF page 141, footnote 37: P. Calcagno, “La puerta a la mar”, cit. 88
+
+361. I. Enciso Alonso-Muñumer, Nobleza, poder y mecenazgo en tiempos de Felipe III: Nápoles y el conde de Lemos, San Sebastián de los Reyes, Actas, 2007.
+   – PDF page 139, footnote 31: I. Enciso Alonso-Muñumer, Nobleza, poder y mecenazgo en tiempos de Felipe III: Nápoles y el conde de Lemos, San Sebastián de los Reyes, Actas, 2007.
+
+362. P. Volpini, Lo spazio politico del “letrado”. Juan Bautista Larrea magistrato e giurista nella monarchia di Filippo IV, Bologna, Il Mulino, 2004.
+   – PDF page 140, footnote 34: P. Volpini, Lo spazio politico del “letrado”. Juan Bautista Larrea magistrato e giurista nella monarchia di Filippo IV, Bologna, Il Mulino, 2004.
+
+363. ASGe, AS, Litterarum, 1982
+   – PDF page 140, footnote 34: ASGe, AS, Litterarum, 1982
+
+364. M. Sirago, La flotta napoletana nel viceregno spagnolo (1507-1598), in «Frontiera d'Europa», 1, 1999, pp. 111-172: 166.
+   – PDF page 141, footnote 41: M. Sirago, La flotta napoletana nel viceregno spagnolo (1507-1598), in «Frontiera d'Europa», 1, 1999, pp. 111-172: 166.
+
+365. G. Felloni, Stato genovese, finanza pubblica e
+   – PDF page 143, footnote 46: G. Felloni, Stato genovese, finanza pubblica e
+
+366. ricchezza privata: un profilo storico, in Scritti di Storia Economica, a cura di G. Felloni, in «Atti della Società Ligure di Storia Patria», 1, 1999, pp. 275-295: 295
+   – PDF page 143, footnote 46: ricchezza privata: un profilo storico, in Scritti di Storia Economica, a cura di G. Felloni, in «Atti della Società Ligure di Storia Patria», 1, 1999, pp. 275-295: 295
+
+367. T. Maissen, L’invention de la tradition de neutralité helvétique: une adaptation au droit des gens naissant du XVIIe siècle, in Les ressources des faibles. Neutralités, sauvegardes, accommodements en temps de guerre (XVIe-XVIIe siècle), a cura di J.F. Chanet - C. Windler, Rennes, Presses Universitaires de Rennes, 2009, pp. 17-45.
+   – PDF page 143, footnote 46: T. Maissen, L’invention de la tradition de neutralité helvétique: une adaptation au droit des gens naissant du XVIIe siècle, in Les ressources des faibles. Neutralités, sauvegardes, accommodements en temps de guerre (XVIe-XVIIe siècle), a cura di J.F. Chanet - C. Windler, Rennes, Presses Universitaires de Rennes, 2009, pp. 17-45.
+
+368. L. Garibbo, La neutralità della Repubblica di Genova. Saggio sulla condizione dei piccoli stati nell'Europa del Settecento, vol. I, Genova, Giuffrè, 1972
+   – PDF page 143, footnote 46: L. Garibbo, La neutralità della Repubblica di Genova. Saggio sulla condizione dei piccoli stati nell'Europa del Settecento, vol. I, Genova, Giuffrè, 1972
+
+369. G. Assereto, La guerra di Successione spagnola dal punto di vista genovese, in Génova y la Monarquía Hispánica, cit., vol. II, pp. 539-584
+   – PDF page 143, footnote 46: G. Assereto, La guerra di Successione spagnola dal punto di vista genovese, in Génova y la Monarquía Hispánica, cit., vol. II, pp. 539-584
+
+370. Ivi, lettera di Serra alla Repubblica, 01/04/1615
+   – PDF page 145, footnote 52: Ivi, lettera di Serra alla Repubblica, 01/04/1615
+   – PDF page 158, footnote 88: Ivi, lettera di Serra alla Repubblica, 03/12/1614
+
+371. M. Herrero Sánchez, La quiebra del sistema hispano-genovés (1627-1700), in «Hispania», LXV/1, 219, 2005, pp. 115-152: 141
+   – PDF page 146, footnote 57: M. Herrero Sánchez, La quiebra del sistema hispano-genovés (1627-1700), in «Hispania», LXV/1, 219, 2005, pp. 115-152: 141
+   – PDF page 150, footnote 68: M. Herrero Sánchez, La quiebra, cit., p. 133.
+   – PDF page 154, footnote 78: M. Herrero Sánchez, A Spanish Theories, cit
+   – PDF page 156, footnote 82: M. Herrero Sánchez, Republican diplomacy, cit., p. 36.
+
+372. T. Kirk, La crisi del 1654 come indicatore del nuovo equilibrio mediterraneo, in Génova y la Monarquía Hispánica, cit., vol. II, pp. 527-538
+   – PDF page 146, footnote 57: T. Kirk, La crisi del 1654 come indicatore del nuovo equilibrio mediterraneo, in Génova y la Monarquía Hispánica, cit., vol. II, pp. 527-538
+
+373. R. Villari, Elogio della dissimulazione. La lotta politica nel Seicento, Roma-Bari, Laterza, 1994.
+   – PDF page 147, footnote 61: R. Villari, Elogio della dissimulazione. La lotta politica nel Seicento, Roma-Bari, Laterza, 1994.
+
+374. , Litterarum, 1883
+   – PDF page 148, footnote 64: , Litterarum, 1883
+
+375. L. Bély, Espions et
+   – PDF page 153, footnote 76: L. Bély, Espions et
+
+376. ambassadeurs au temps de Louis XIV, Paris, Fayard, 1990
+   – PDF page 153, footnote 76: ambassadeurs au temps de Louis XIV, Paris, Fayard, 1990
+
+377. D. Navarro Bonilla, Información, espionaje e inteligencia en la Monarquía Hispánica (siglos XVI-XVII, in «Revista de Historia Militar», numero monografico Los servicios de información modernos y contemporáneos, XXLIX, nº straordinario, 2005, pp. 13-33
+   – PDF page 153, footnote 76: D. Navarro Bonilla, Información, espionaje e inteligencia en la Monarquía Hispánica (siglos XVI-XVII, in «Revista de Historia Militar», numero monografico Los servicios de información modernos y contemporáneos, XXLIX, nº straordinario, 2005, pp. 13-33
+
+378. M. A. Echevarria Bacigalupe, La diplomacia secreta en Flandes, 1598-1643, Vizcaya, Universidad del País Vasco, 1984.
+   – PDF page 153, footnote 76: M. A. Echevarria Bacigalupe, La diplomacia secreta en Flandes, 1598-1643, Vizcaya, Universidad del País Vasco, 1984.
+
+379. G. Chittolini, Il privato, il pubblico, lo stato, in Origini dello Stato. Processi di formazione statale in Italia fra Medioevo ed Età Moderna, a cura di G. Chittolini - A. Molho - P. Schiera, Bologna, II Mulino, 1994, pp. 553-589
+   – PDF page 154, footnote 77: G. Chittolini, Il privato, il pubblico, lo stato, in Origini dello Stato. Processi di formazione statale in Italia fra Medioevo ed Età Moderna, a cura di G. Chittolini - A. Molho - P. Schiera, Bologna, II Mulino, 1994, pp. 553-589
+
+380. D. Goodman, Public Sphere and Private Life: Towards a Synthesis of Current Historiographical Approaches to the Old Regime, in «History and Theory», XXXI, 1, 1992, pp. 1-20
+   – PDF page 154, footnote 77: D. Goodman, Public Sphere and Private Life: Towards a Synthesis of Current Historiographical Approaches to the Old Regime, in «History and Theory», XXXI, 1, 1992, pp. 1-20
+
+381. U. Tucci, A proposito di poteri istituzionali e poteri di fatto negli stati italiani del XVII secolo, in Italia 1650. Comparazioni e Bilanci, a cura di G. Galasso – A. Musi, Napoli, Istituto Universitario di Magistero Suor Orsola Benincasa, 2002, pp. 101-120.
+   – PDF page 154, footnote 77: U. Tucci, A proposito di poteri istituzionali e poteri di fatto negli stati italiani del XVII secolo, in Italia 1650. Comparazioni e Bilanci, a cura di G. Galasso – A. Musi, Napoli, Istituto Universitario di Magistero Suor Orsola Benincasa, 2002, pp. 101-120.
+
+382. D. Frigo, Corte, Onore e ragion di stato: il ruolo dell’ambasciatore nell’età moderna, in «Cheiron», 30, 1999, pp. 13-55: 25-26.
+   – PDF page 156, footnote 84: D. Frigo, Corte, Onore e ragion di stato: il ruolo dell’ambasciatore nell’età moderna, in «Cheiron», 30, 1999, pp. 13-55: 25-26.
+
+383. E. Neri, Uomini d’affari e di governo tra Genova e Madrid (secoli XVI e XVII), Milano, Vita e Pensiero, 1989, pp
+   – PDF page 157, footnote 85: E. Neri, Uomini d’affari e di governo tra Genova e Madrid (secoli XVI e XVII), Milano, Vita e Pensiero, 1989, pp
+
+384. 12 e 13.
+   – PDF page 157, footnote 85: 12 e 13.
+
+385. M. Granovetter, The Strengh of Weak Ties, in «The American Journal of Sociology», LXXVIII, 6, maggio 1973, pp. 1360-1380.
+   – PDF page 157, footnote 86: M. Granovetter, The Strengh of Weak Ties, in «The American Journal of Sociology», LXXVIII, 6, maggio 1973, pp. 1360-1380.
+
+386. I
+   – PDF page 158, footnote 90: I
+
+387. , lettera di Serra alla Repubblica, 20/02/
+   – PDF page 158, footnote 90: , lettera di Serra alla Repubblica, 20/02/
+
+388. F. Requena Santos, Amigos y redes sociales: elementos para una sociología de la amistad, Madrid, Centro de Investigaciones Sociológicas, 1994.
+   – PDF page 159, footnote 91: F. Requena Santos, Amigos y redes sociales: elementos para una sociología de la amistad, Madrid, Centro de Investigaciones Sociológicas, 1994.
+
+389. G. Sabatini, Un precursore della lotta alla povertà: Carlo Tapia e il suo Trattato dell’abbondanza (1638), in «Rivista della Scuola Superiore dell'economia e delle
+   – PDF page 159, footnote 93: G. Sabatini, Un precursore della lotta alla povertà: Carlo Tapia e il suo Trattato dell’abbondanza (1638), in «Rivista della Scuola Superiore dell'economia e delle
+
+390. finanze», III, 6, 2006, pp. 1-10.
+   – PDF page 159, footnote 93: finanze», III, 6, 2006, pp. 1-10.
+
+391. G. Sabatini (a cura di), Il trattato dell’abbondanza di Carlo Tapia (ca. 1565- ca. 1644), Lanciano, Carabba, 1998.
+   – PDF page 159, footnote 93: G. Sabatini (a cura di), Il trattato dell’abbondanza di Carlo Tapia (ca. 1565- ca. 1644), Lanciano, Carabba, 1998.
+
+392. E. Stumpo, Caimi (Caimus, Cajmo), Gerolamo, in Dizionario Biografico degli Inaliani, vol. XVI, 1973, in https://www.treccani.it/enciclopedia/gerolamo-caimi_%28Dizionario-Biografico%29/ [consultato: 03/12/22].
+   – PDF page 159, footnote 95: E. Stumpo, Caimi (Caimus, Cajmo), Gerolamo, in Dizionario Biografico degli Inaliani, vol. XVI, 1973, in https://www.treccani.it/enciclopedia/gerolamo-caimi_%28Dizionario-Biografico%29/ [consultato: 03/12/22].

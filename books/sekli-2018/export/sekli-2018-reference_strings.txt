@@ -1,148 +1,1551 @@
-40 work(s) from 67 reference string(s), each work once, as extracted (unresolved, unformatted)
+430 work(s) from 690 reference string(s), each work once, as extracted (unresolved, unformatted)
 
-1. Rigler 1963b: 46-47.
-   – PDF page 1, footnote 404: Rigler 1963b: 46-47.
-   – PDF page 5, footnote 415: Rigler 1963b: 36.
-   – PDF page 6, footnote 416: Rigler 1963b: 46.
-   – PDF page 9, footnote 424: Rigler 1963b: 45-46.
-   – PDF page 11, footnote 430: Rigler 1963b: 35.
-   – PDF page 12, footnote 431: Rigler 1963b: 43-44.
-   – PDF page 16, footnote 439: Rigler 1963b: 44.
+1. Brozović 1996.
+   – PDF page 19, footnote 1: Brozović 1996.
 
-2. Logar 1967a
-   – PDF page 2, footnote 405: Logar 1967a
-   – PDF page 14, footnote 434: Logar 1967b
+2. Furlan 2005: 406
+   – PDF page 20, footnote 2: Furlan 2005: 406, 2008: 3–4
 
-3. Rigler 1977
-   – PDF page 2, footnote 405: Rigler 1977
+3. Furlan 2008: 4)
+   – PDF page 20, footnote 2: Furlan 2005: 406, 2008: 3–4
+   – PDF pages 34–35, footnote 24: Furlan 2008: 4)
+   – PDF pages 34–35, footnote 24: Furlan 2008: 4)
+   – PDF page 37, footnote 26: Furlan 2008: 3–8
 
-4. Rigler 1981a
-   – PDF page 2, footnote 405: Rigler 1981a
-   – PDF page 10, footnote 428: Rigler 1981b
-   – PDF page 16, footnote 440: Rigler 1981č.
+4. Snoj 2016: 11.
+   – PDF page 20, footnote 2: Snoj 2016: 11.
+   – PDF page 34, footnote 21: Snoj 2016: passim
+   – PDF page 111, footnote 144: Snoj 2016: 296)
+   – PDF page 112, footnote 148: Snoj 2016: 816)
 
-5. Logar 1968
-   – PDF page 2, footnote 406: Logar 1968, 1981b
+5. Мечковская 2011: 23–113)
+   – PDF page 20, footnote 3: Мечковская 2011: 23–113)
 
-6. Logar 1981i.
-   – PDF page 2, footnote 406: Logar 1968, 1981b
-   – PDF page 3, footnote 409: Logar 1981h.
-   – PDF page 7, footnote 421: Logar 1981i.
-   – PDF page 8, footnote 423: Logar 1981č
-   – PDF page 13, footnote 432: Logar 1981e
-   – PDF page 14, footnote 435: Logar 1959a; 1981f; 1993: 42–43, 117–118.
+6. Мечковская 2011: 115–244)
+   – PDF pages 20–21, footnote 4: Мечковская 2011: 115–244)
 
-7. Pronk 2009
-   – PDF page 2, footnote 406: Pronk 2009
+7. Hock 1991
+   – PDF page 22, footnote 6: Hock 1991
 
-8. Neweklowsky 2015
-   – PDF page 2, footnote 406: Neweklowsky 2015
+8. Labov 1994
+   – PDF page 22, footnote 6: Labov 1994, 2000, 2010.
 
-9. Škofic, Klinar 2015.
-   – PDF page 2, footnote 406: Škofic, Klinar 2015.
+9. 2000, 2010.
+   – PDF page 22, footnote 6: Labov 1994, 2000, 2010.
 
-10. Logar 1954: [54]
-   – PDF page 2, footnote 407: Logar 1954.
-   – PDF page 7, footnote 422: Logar 1954: [54]
+10. Brozović 1970a: 10-14.
+   – PDF page 26, footnote 9: Brozović 1970a: 10-14.
+   – PDF page 39, footnote 27: Brozović 1970a: 10–14.
+   – PDF page 97, footnote 122: Brozović 1970b
+   – PDF page 393, footnote 541: Brozović 1970a: 10
+   – PDF page 423, footnote 542: Brozović 1970a: 10
 
-11. Karničar 1990: 35-40.
-   – PDF page 3, footnote 408: Karničar 1990: 35-40.
+11. Berruto, Cerruti 2011: 278
+   – PDF page 26, footnote 10: Berruto, Cerruti 2011: 278
 
-12. Logar 1993: 65–66, 63–64
-   – PDF page 3, footnote 410: Logar 1993: 79-81.
-   – PDF page 8, footnote 423: Logar 1993: 65–66, 63–64
-   – PDF page 10, footnote 426: Logar 1993: 50
-   – PDF page 10, footnote 427: Logar 1993: 50–52)
-   – PDF page 10, footnote 428: Logar 1993: 46-47
-   – PDF page 11, footnote 429: Logar 1993: 44, 118-119
-   – PDF page 13, footnote 433: Logar 1993: 29–30, 110–111
-   – PDF page 14, footnote 434: Logar 1993: 27–28, 110
-   – PDF page 14, footnote 435: Logar 1959a; 1981f; 1993: 42–43, 117–118.
-   – PDF page 14, footnote 436: Logar 1993: 38-39, 114-115.
-   – PDF page 15, footnote 438: Logar 1993: 53, 122–123.
+12. Schleicher 21866: 4-5.
+   – PDF page 27, footnote 11: Schleicher 21866: 4-5.
 
-13. Zorko 1995a.
-   – PDF page 4, footnote 411: Zorko 1995a.
+13. Schmidt 1872: 27.
+   – PDF page 28, footnote 12: Schmidt 1872: 27.
 
-14. Steenwijk 1992.
-   – PDF page 4, footnote 413: Steenwijk 1992.
+14. Toporišič 2000: 797
+   – PDF page 29, footnote 13: Toporišič 2000: 797
+   – PDF page 41, footnote 31: Toporišič 2000: 21–27.
+   – PDF page 60, footnote 55: Toporišič 2000: 587-588
+   – PDF page 71, footnote 16: Toporišič 2000: 660
+   – PDF page 74, footnote 88: Toporišič 2000: 27-32.
+   – PDF page 87, footnote 107: Toporišič 2000: 79-80
 
-15. Steenwijk 1997: 12–17.
-   – PDF page 4, footnote 414: Steenwijk 1997: 12–17.
+15. Brozović 1978: 17.
+   – PDF page 29, footnote 14: Brozović 1978: 17.
+   – PDF page 371, footnote 498: Brozović 1978: 11-12.
 
-16. Logar 1996a
-   – PDF page 6, footnote 417: Logar 1996a
+16. Ramovš 1936: 186-188
+   – PDF page 30, footnote 16: Ramovš 1936: 186-188
+   – PDF page 31, footnote 17: Ramovš 1936: 187-188)
+   – PDF page 97, footnote 121: Ramovš 1936: 23
+   – PDF page 121, footnote 163: Ramovš 1936: 166–167
+   – PDF page 124, footnote 167: Ramovš 1936: 168–169
+   – PDF page 234, footnote 312: Ramovš 1936: 23
+   – PDF page 300, footnote 368: Ramovš 1936: 172–175.
 
-17. Šekli 2007a
-   – PDF page 6, footnote 417: Šekli 2007a
+17. Tomšič 1956: 10.
+   – PDF page 30, footnote 16: Tomšič 1956: 10.
 
-18. Šekli 2006c
-   – PDF page 7, footnote 418: Šekli 2006c
+18. Rigler 1965
+   – PDF page 31, footnote 18: Rigler 1965, 1968: 14-16)
 
-19. Spinozzi Monai 2009.
-   – PDF page 7, footnote 418: Spinozzi Monai 2009.
+19. 1968: 14-16)
+   – PDF page 31, footnote 18: Rigler 1965, 1968: 14-16)
 
-20. Ježovnik 2018a
-   – PDF page 7, footnote 418: Ježovnik 2018a
+20. Grdina
+   – PDF page 31, footnote 18: Grdina
 
-21. Logar 1956: [72-74]
-   – PDF page 7, footnote 419: Logar 1956: [72-74], 1977
-   – PDF page 7, footnote 420: Logar 1956, 1977, 1981d
+21. Orožen 1996c: 205.
+   – PDF page 32, footnote 19: Orožen 1996c: 205.
 
-22. 1977
-   – PDF page 7, footnote 419: Logar 1956: [72-74], 1977
-   – PDF page 7, footnote 420: Logar 1956, 1977, 1981d
+22. Prijatelj 1937: 71.
+   – PDF page 33, footnote 20: Prijatelj 1937: 71.
 
-23. Zuljan Kumar 2007: 167-201
-   – PDF page 7, footnote 420: Zuljan Kumar 2007: 167-201
+23. Breznik 1909
+   – PDF page 34, footnote 21: Breznik 1909; 1933; 1934, 1935, 1936
 
-24. Šumenjak 2013
-   – PDF page 8, footnote 423: Šumenjak 2013
+24. 1933
+   – PDF page 34, footnote 21: Breznik 1909; 1933; 1934, 1935, 1936
 
-25. Cossutta 2001
-   – PDF page 8, footnote 423: Cossutta 2001
+25. 1934
+   – PDF page 34, footnote 21: Breznik 1909; 1933; 1934, 1935, 1936
 
-26. Orožen 1981a
-   – PDF page 8, footnote 423: Orožen 1981a
+26. 1935
+   – PDF page 34, footnote 21: Breznik 1909; 1933; 1934, 1935, 1936
 
-27. Ivančič Kutin 2007
-   – PDF page 9, footnote 425: Ivančič Kutin 2007
+27. 1936
+   – PDF page 34, footnote 21: Breznik 1909; 1933; 1934, 1935, 1936
 
-28. Drnovšek 2009.
-   – PDF page 9, footnote 425: Drnovšek 2009.
+28. Pleteršnik 1894: 550, 553
+   – PDF page 34, footnote 22: Pleteršnik 1894: 550, 553
 
-29. Božič 2001
-   – PDF page 10, footnote 426: Božič 2001
+29. Striedter-Temps 1963: 177
+   – PDF page 34, footnote 22: Striedter-Temps 1963: 177
 
-30. Čujec Stres 2010.
-   – PDF page 10, footnote 426: Čujec Stres 2010.
+30. Šekli 2015č: 41.
+   – PDF page 34, footnote 23: Šekli 2015č: 41.
 
-31. Logar in Rigler 1983
-   – PDF page 10, footnote 427: Logar in Rigler 1983
+31. Brozović 1960: 74, 76
+   – PDF pages 34–35, footnote 24: Brozović 1960: 70
+   – PDF pages 34–35, footnote 24: Brozović 1960: 70
+   – PDF page 44, footnote 34: Brozović 1960: 74, 76
+   – PDF page 49, footnote 37: Brozović 1960: 78
+   – PDF page 262, footnote 342: Brozović 1960: 69
+   – PDF page 362, footnote 487: Brozović 1960: 82.
+   – PDF page 370, footnote 497: Brozović 1960: 77.
+   – PDF page 376, footnote 506: Brozović 1960: 82.
 
-32. Kenda-Jež 1999.
-   – PDF page 10, footnote 428: Kenda-Jež 1999.
+32. Meier-Brügger 2010: 187–194
+   – PDF page 37, footnote 26: Meier-Brügger 2010: 187–194
 
-33. Tominc 1964
-   – PDF page 11, footnote 429: Tominc 1964
+33. Golden 1996: 1-5)
+   – PDF page 40, footnote 28: Golden 1996: 1-5)
+   – PDF page 41, footnote 30: Golden 1996: 1-5)
 
-34. Škofic 1997
-   – PDF page 13, footnote 432: Škofic 1997, 1999, 2000, 2013.
+34. Melis 1996.
+   – PDF page 40, footnote 28: Melis 1996.
 
-35. 1999
-   – PDF page 13, footnote 432: Škofic 1997, 1999, 2000, 2013.
+35. Leskien 1876: passim
+   – PDF page 42, footnote 33: Leskien 1876: passim
 
-36. 2000, 2013.
-   – PDF page 13, footnote 432: Škofic 1997, 1999, 2000, 2013.
+36. predvsem
+   – PDF page 42, footnote 33: predvsem
 
-37. Benedik 1995.
-   – PDF page 13, footnote 433: Benedik 1995.
+37. Pedersen 1931: 283–294
+   – PDF page 42, footnote 33: Pedersen 1931: 283–294
 
-38. Logar 1959a
-   – PDF page 14, footnote 435: Logar 1959a; 1981f; 1993: 42–43, 117–118.
+38. Moguš 1977: 99–104.
+   – PDF page 48, footnote 36: Moguš 1977: 99–104.
+   – PDF page 160, footnote 204: Moguš 1977: 35-36
+   – PDF page 426, footnote 543: Moguš 1977: 99–104
 
-39. Stanonik 1977
-   – PDF page 15, footnote 437: Stanonik 1977
+39. Марковиќ 2001: 16
+   – PDF page 49, footnote 37: Марковиќ 2001: 16
 
-40. Beguš 2011.
-   – PDF page 15, footnote 437: Beguš 2011.
+40. Šekli 2013č: 298–299.
+   – PDF page 50, footnote 39: Šekli 2013č: 298–299.
+   – PDF pages 375–376, footnote 501: Šekli 2013
+
+41. Tekavčić 1982: 271–272)
+   – PDF page 51, footnote 40: Tekavčić 1982: 271–272)
+
+42. rie in Greville G. Corbett
+   – PDF page 52, footnote 41: rie in Greville G. Corbett
+
+43. London, New York, 1993, ponatis 2002
+   – PDF page 52, footnote 41: London, New York, 1993, ponatis 2002
+
+44. Comrie, Corbett 2002
+   – PDF page 52, footnote 41: Comrie, Corbett 2002
+
+45. Lončarić 1996: 23, 29
+   – PDF page 52, footnote 42: Lončarić 1996: 23, 29
+   – PDF page 97, footnote 122: Lončarić 1996: 29
+   – PDF page 110, footnote 142: Lončarić 1996: 23, 29
+   – PDF page 354, footnote 479: Lončarić 1996: 32.
+   – PDF page 364, footnote 489: Lončarić 1996: 141–148
+   – PDF page 379, footnote 515: Lončarić 1996: 14
+   – PDF page 386, footnote 526: Lončarić 1996: 142–144.
+   – PDF page 386, footnote 527: Lončarić 1996: 146
+
+46. Mira Menac-Mihalić in Vesna Zečević v ОЛА 4a (2006): 158
+   – PDF page 52, footnote 42: Mira Menac-Mihalić in Vesna Zečević v ОЛА 4a (2006): 158
+   – PDF page 110, footnote 142: Mira Menac-Mihalić in Vesna Zečević v ОЛА 4a (2006): 158
+
+47. Асенова 2002
+   – PDF page 53, footnote 43: Асенова 2002
+
+48. Fiedler 2009.
+   – PDF page 53, footnote 43: Fiedler 2009.
+
+49. Babič 2003 (2014): 87–97, 94–97
+   – PDF page 54, footnote 45: Babič 2003 (2014): 181-192.
+   – PDF page 56, footnote 49: Babič 2003 (2014): 192–193.
+   – PDF page 60, footnote 57: Babič 2003 (2014): 200-201.
+   – PDF page 62, footnote 59: Babič 2003 (2014): 194–198.
+   – PDF page 66, footnote 67: Babič 2003 (2014): 118–120.
+   – PDF page 67, footnote 88: Babič 2003 (2014): 87–97, 94–97
+   – PDF page 69, footnote 2: Babič 2003 (2014): 136–139
+   – PDF page 70, footnote 74: Babič 2003 (2014): 119–121.
+
+50. Babič 2012: 49.
+   – PDF page 54, footnote 46: Babič 2012: 49.
+   – PDF page 56, footnote 50: Babič 2012: 50.
+
+51. Алексова 2013: 135.
+   – PDF page 54, footnote 47: Алексова 2013: 135.
+
+52. Алексова 2013: 134.
+   – PDF page 54, footnote 48: Алексова 2013: 134.
+
+53. 2009
+   – PDF page 57, footnote 51: 2009
+
+54. P
+   – PDF page 57, footnote 51: P
+
+55. 2016:
+   – PDF page 57, footnote 51: 2016:
+
+56. Плунгян 2009: 323-324)
+   – PDF page 57, footnote 51: Плунгян 2009: 323-324)
+
+57. Плунгян 2009: 323
+   – PDF page 58, footnote 32: Плунгян 2009: 323
+
+58. Plungjan 2016: 397–398
+   – PDF page 58, footnote 32: Plungjan 2016: 397–398
+
+59. Бојковска idr. 2008: 210
+   – PDF page 60, footnote 54: Бојковска idr. 2008: 210
+
+60. Алексова 2013: 128-129
+   – PDF page 60, footnote 54: Алексова 2013: 128-129
+
+61. Дуриданов idr. 1993: 418-420
+   – PDF page 60, footnote 55: Дуриданов idr. 1993: 418-420
+
+62. Дуриданов idr
+   – PDF page 60, footnote 56: Дуриданов idr
+
+63. 1993: 417-418
+   – PDF page 60, footnote 56: 1993: 417-418
+
+64. Sekli 2016b: 192
+   – PDF page 60, footnote 56: Sekli 2016b: 192
+
+65. Антоан де Сент-Егзипери: Малиот принц, Превод од француски Паскал Гилевски, Скопје 2003, str. 28
+   – PDF page 61, footnote 88: Антоан де Сент-Егзипери: Малиот принц, Превод од француски Паскал Гилевски, Скопје 2003, str. 28
+
+66. Антоан дьо Сент-Екзюпери: Малкият принц, Превод: Лъчезар Минчев, София [brez letnice izida], str. 28
+   – PDF page 61, footnote 88: Антоан дьо Сент-Екзюпери: Малкият принц, Превод: Лъчезар Минчев, София [brez letnice izida], str. 28
+
+67. Šekli 2017c: 301-302, 304
+   – PDF page 62, footnote 60: Šekli 2017c: 301-302, 304
+
+68. Конески 1982 (1996): 502–506
+   – PDF page 63, footnote 61: Конески 1982 (1996): 502–506
+
+69. Бојковска idr. 2008: 208–210
+   – PDF page 63, footnote 61: Бојковска idr. 2008: 208–210
+
+70. Алексова 2013: 136, 140–141
+   – PDF page 63, footnote 61: Алексова 2013: 136, 140–141
+
+71. Skubic 2007: 129-131
+   – PDF pages 63–64, footnote 63: Skubic 2007: 129-131
+   – PDF pages 64–65, footnote 59: Skubic ²2007: 129–131.
+
+72. Бојковска idr. 2008: 214
+   – PDF page 67, footnote 69: Бојковска idr. 2008: 214
+
+73. Петрова 2009: 53
+   – PDF page 67, footnote 69: Петрова 2009: 53
+
+74. Конески 1982 (1996): 237–241, 255–257
+   – PDF page 67, footnote 88: Конески 1982 (1996): 237–241, 255–257
+
+75. Бојковска idr. 2008: 167-168
+   – PDF page 67, footnote 88: Бојковска idr. 2008: 167-168
+
+76. Стоянов idr. 1983: 113-115
+   – PDF page 67, footnote 88: Стоянов idr. 1983: 113-115
+
+77. Repanšek 2017: 242.
+   – PDF page 68, footnote 71: Repanšek 2017: 242.
+
+78. Дьбо 2000: 209–2
+   – PDF page 69, footnote 2: Дьбо 2000: 209–2
+
+79. Vondrák 21928: 261.
+   – PDF page 70, footnote 75: Vondrák 21928: 261.
+   – PDF page 73, footnote 2: Vondrák 21928: 568)
+
+80. Breznik 1908
+   – PDF page 71, footnote 16: Breznik 1908
+
+81. Mathesius 1939
+   – PDF page 71, footnote 16: Mathesius 1939
+
+82. Petr idr. 1987: 549)
+   – PDF page 71, footnote 16: Petr idr. 1987: 549)
+
+83. Лопашов 1972: 32
+   – PDF page 71, footnote 16: Лопашов 1972: 32
+
+84. Dardano, Trifone 1995: 508)
+   – PDF page 71, footnote 16: Dardano, Trifone 1995: 508)
+
+85. Zuljan Kumer 2008 in 2009.
+   – PDF page 71, footnote 16: Zuljan Kumer 2008 in 2009.
+
+86. Лопашов 1972: 32
+   – PDF page 71, footnote 16: Лопашов 1972: 32
+
+87. Минова-Гуркова 2000: 210, 214.
+   – PDF page 71, footnote 16: Минова-Гуркова 2000: 210, 214.
+
+88. Минова-Ґуркова 2000: 210, 214
+   – PDF page 72, footnote 78: Минова-Ґуркова 2000: 210, 214
+
+89. Лопашов 1978: 28-38
+   – PDF page 72, footnote 78: Лопашов 1978: 28-38
+
+90. Минова-Ґуркова 2000: 207.
+   – PDF page 72, footnote 79: Минова-Ґуркова 2000: 207.
+
+91. Илиевски 1972.
+   – PDF page 72, footnote 80: Илиевски 1972.
+
+92. Šekli 2009b
+   – PDF pages 72–73, footnote 81: Šekli 2009b
+
+93. Wackernagel 1892.
+   – PDF page 73, footnote 2: Wackernagel 1892.
+
+94. Benacchio 1988: 459.
+   – PDF page 73, footnote 4: Benacchio 1988: 459.
+
+95. Renzi 1994: 275-282)
+   – PDF page 74, footnote 85: Renzi 1994: 275-282)
+   – PDF page 74, footnote 86: Renzi 1994. 275–282)
+
+96. Havránek 1963a
+   – PDF page 75, footnote 89: Havránek 1963a, 1963b in 1969
+   – PDF page 75, footnote 89: Havránek 1963a, 1963b in 1969
+
+97. Jedlička 1965
+   – PDF page 75, footnote 89: Jedlička 1965
+
+98. Rehder 1995: 353)
+   – PDF page 75, footnote 90: Rehder 1995: 353)
+
+99. Дуличенко 1981.
+   – PDF page 77, footnote 91: Дуличенко 1981.
+
+100. Dapit 2003
+   – PDF page 78, footnote 92: Dapit 2003
+
+101. Šekli 2004.
+   – PDF page 78, footnote 92: Šekli 2004.
+
+102. Rehder 31998, 2009
+   – PDF page 78, footnote 93: Rehder 31998, 2009
+
+103. Okuka 2002
+   – PDF page 78, footnote 93: Okuka 2002
+
+104. Дуличенко 2015: 376–651
+   – PDF page 78, footnote 93: Дуличенко 2015: 376–651
+
+105. Kapović 2017: 609)
+   – PDF page 80, footnote 96: Kapović 2017: 609)
+   – PDF page 354, footnote 477: Kapović 2017: 612-613.
+   – PDF page 354, footnote 478: Kapović 2017: 614-615)
+
+106. Stang 1957
+   – PDF page 82, footnote 99: Stang 1957
+
+107. Дыбо 1981 in 2000
+   – PDF page 82, footnote 99: Дыбо 1981 in 2000
+
+108. Bezlaj III (1995): 222.
+   – PDF page 84, footnote 101: Bezlaj III (1995): 222.
+   – PDF page 87, footnote 109: Bezlaj III (1995): 348.
+
+109. Ramovš 1924: 195–197
+   – PDF page 86, footnote 105: Ramovš 1924: 195–197
+   – PDF page 87, footnote 107: Ramovš 1924: 207-209
+   – PDF page 87, footnote 108: Ramovš 1924: 197
+   – PDF page 91, footnote 116: Ramovš 1924: 250–252)
+   – PDF page 94, footnote 118: Ramovš 1924: 279–281)
+   – PDF page 151, footnote 191: Ramovš 1924: 136-137)
+
+110. Šekli 2007a: 424)
+   – PDF page 86, footnote 105: Šekli 2007a: 424)
+   – PDF page 328, footnote 417: Šekli 2007a
+
+111. Šivic Dular 2011.
+   – PDF page 87, footnote 110: Šivic Dular 2011.
+
+112. БЕР 1: 138-139
+   – PDF page 87, footnote 111: БЕР 1: 138-139
+
+113. Bezlaj IV (2005): 176-177.
+   – PDF page 87, footnote 112: Bezlaj IV (2005): 176-177.
+
+114. Logar 1981a: 30-31.
+   – PDF page 91, footnote 116: Logar 1981b
+   – PDF page 153, footnote 2: Logar 1954, 1968, 1971, 1981
+   – PDF page 155, footnote 197: Logar 1981a: 30-31.
+   – PDF page 156, footnote 201: Logar 1981a: 29
+   – PDF page 318, footnote 394: Logar 1981a.
+   – PDF page 324, footnote 406: Logar 1968, 1981b
+   – PDF page 325, footnote 409: Logar 1981h.
+   – PDF page 329, footnote 421: Logar 1981i.
+   – PDF page 330, footnote 423: Logar 1981č
+   – PDF page 335, footnote 432: Logar 1981e
+   – PDF page 336, footnote 435: Logar 1959a; 1981f; 1993: 42–43, 117–118.
+
+115. Orožen 1981b
+   – PDF page 91, footnote 116: Orožen 1981b
+   – PDF page 330, footnote 423: Orožen 1981a
+   – PDF page 343, footnote 453: Orožen 1981c
+
+116. Šekli 2008b: 33–34)
+   – PDF page 94, footnote 118: Šekli 2008b: 33–34)
+   – PDF page 356, footnote 181: Sekli 2008a: 108
+
+117. Moguš 1993: 11-12
+   – PDF page 97, footnote 121: Moguš 1993: 11-12
+
+118. Havlík 1889.
+   – PDF page 98, footnote 123: Havlík 1889.
+   – PDF page 188, footnote 256: Havlík 1889.
+   – PDF page 235, footnote 313: Havlík 1889.
+
+119. Šivic Dular 1998.
+   – PDF page 101, footnote 127: Šivic Dular 1998.
+   – PDF page 190, footnote 262: Šivic Dular 1998.
+   – PDF page 238, footnote 319: Šivic Dular 1998.
+
+120. Мирчев 1958: [152–153
+   – PDF page 105, footnote 134: Мирчев 1958: [152–153
+
+121. Конески 1965: 55
+   – PDF page 105, footnote 134: Конески 1965: 55
+
+122. 2001: 55
+   – PDF page 105, footnote 134: 2001: 55
+
+123. Харалампиев 2001: 84
+   – PDF page 105, footnote 134: Харалампиев 2001: 84
+
+124. Cvetko Orešnik 1987-1988
+   – PDF page 111, footnote 143: Cvetko Orešnik 1987-1988
+
+125. Greenberg 1999a
+   – PDF page 111, footnote 143: Greenberg 1999a
+
+126. Ивић 1956 (2001): [22]
+   – PDF page 111, footnote 143: Ивић 1956 (2001): [22]
+
+127. Rigler 1963b: 44, 53–56.
+   – PDF page 115, footnote 154: Rigler 1963b: 26-30
+   – PDF page 118, footnote 156: Rigler 1963b: 34-36
+   – PDF page 198, footnote 270: Rigler 1963b: 26-30
+   – PDF page 244, footnote 325: Rigler 1963b: 26-30
+   – PDF page 299, footnote 366: Rigler 1963b
+   – PDF page 299, footnote 367: Rigler 1963b: 28-31
+   – PDF page 301, footnote 370: Rigler 1963b: 34-36
+   – PDF page 302, footnote 371: Rigler 1963b: 31–33
+   – PDF page 305, footnote 374: Rigler 1963b: 34
+   – PDF page 308, footnote 376: Rigler 1963b: 34-36
+   – PDF page 312, footnote 380: Rigler 1963b: 34
+   – PDF page 317, footnote 993: Rigler 1963b: 47
+   – PDF page 319, footnote 400: Rigler 1963b: 47.
+   – PDF page 322, footnote 402: Rigler 1963b: 36.
+   – PDF page 323, footnote 404: Rigler 1963b: 46-47.
+   – PDF page 327, footnote 415: Rigler 1963b: 36.
+   – PDF page 328, footnote 416: Rigler 1963b: 46.
+   – PDF page 331, footnote 424: Rigler 1963b: 45-46.
+   – PDF page 333, footnote 430: Rigler 1963b: 35.
+   – PDF page 334, footnote 431: Rigler 1963b: 43-44.
+   – PDF page 338, footnote 439: Rigler 1963b: 44.
+   – PDF page 340, footnote 447: Rigler 1963b: 13
+   – PDF page 340, footnote 448: Rigler 1963a, 1981c
+   – PDF page 342, footnote 451: Rigler 1963b: 44-45.
+   – PDF page 342, footnote 452: Rigler 1963b: 44−45)
+   – PDF page 345, footnote 458: Rigler 1963b: 35.
+   – PDF page 345, footnote 459: Rigler 1963b: 45.
+   – PDF page 347, footnote 464: Rigler 1963b: 45.
+   – PDF page 348, footnote 467: Rigler 1963b: 62
+   – PDF page 376, footnote 503: Rigler 1963a: 12
+   – PDF page 378, footnote 511: Rigler 1963b: 44, 53–56.
+   – PDF page 384, footnote 524: Rigler 1963b: 44-45, 58-59.
+   – PDF page 387, footnote 532: Rigler 1963b: 45, 60-62.
+
+128. Moszyński 1967
+   – PDF page 115, footnote 154: Moszyński 1967
+   – PDF page 198, footnote 270: Moszyński 1967
+   – PDF page 244, footnote 325: Moszyński 1967
+
+129. Logar 1974: [333]
+   – PDF page 118, footnote 156: Logar 1974
+   – PDF page 299, footnote 367: Logar 1974
+   – PDF page 301, footnote 370: Logar 1974
+   – PDF page 302, footnote 371: Logar 1974: [333]
+   – PDF page 305, footnote 374: Logar 1974
+   – PDF page 308, footnote 376: Logar 1974
+   – PDF page 312, footnote 380: Logar 1974
+
+130. Smole 2001: 55
+   – PDF page 121, footnote 163: Smole 2001: 55
+   – PDF page 124, footnote 167: Smole 2001: 55–56
+   – PDF page 348, footnote 467: Smole 2001: 43
+
+131. Kapović 2015: 219-221
+   – PDF page 137, footnote 182: Kapović 2015.
+   – PDF page 137, footnote 184: Kapović 2015: 219-221
+   – PDF page 149, footnote 188: Kapović 2015: 363–399
+   – PDF pages 151–152, footnote 193: Kapović 2015: 254
+   – PDF page 316, footnote 389: Kapovič 2015: 84
+   – PDF page 355, footnote 481: Kapović 2015: 354–359
+
+132. Ramovš 1950: 17-18, 23.
+   – PDF page 137, footnote 183: Ramovš 1950: 17.
+   – PDF page 140, footnote 186: Ramovš 1950: 17.
+   – PDF page 151, footnote 192: Ramovš 1950: 17-18, 23.
+   – PDF page 155, footnote 198: Ramovš 1950: 18.
+   – PDF page 303, footnote 372: Ramovš 1950: 17.
+   – PDF page 305, footnote 374: Ramovš 1950: 18
+   – PDF page 312, footnote 380: Ramovš 1950: 18
+
+133. Реметић 2004
+   – PDF page 137, footnote 184: Реметић 2004
+
+134. 2017: 610
+   – PDF page 149, footnote 188: 2017: 610
+
+135. Kos 1955: 49–50
+   – PDF page 150, footnote 190: Kos 1955: 49–50
+
+136. Śtih, Simoniti 1996: 26–28)
+   – PDF page 150, footnote 190: Śtih, Simoniti 1996: 26–28)
+
+137. Snoj, Greenberg 2012: 292-293)
+   – PDF page 151, footnote 191: Snoj, Greenberg 2012: 292-293)
+
+138. Jedvaj 1956
+   – PDF pages 151–152, footnote 193: Jedvaj 1956
+
+139. Celenić, Menac-Mihalić 2017: 93
+   – PDF pages 151–152, footnote 193: Celenić, Menac-Mihalić 2017: 93
+   – PDF pages 375–376, footnote 501: Celenić, Menac-Mihalić 2017: 101
+
+140. Stankiewicz 1984–1985
+   – PDF page 153, footnote 2: Stankiewicz 1984–1985
+
+141. Vermeer 1987b
+   – PDF page 153, footnote 2: Vermeer 1987b
+   – PDF page 156, footnote 201: Vermeer 1982, 1987
+
+142. Greenberg 2000: 105-107
+   – PDF page 153, footnote 2: Greenberg 2000: 105-107
+
+143. 2002: 117-118
+   – PDF page 153, footnote 2: 2002: 117-118
+
+144. Greenberg 1992
+   – PDF page 153, footnote 2: Greenberg 1992; 1993: 478-480
+
+145. Greenberg 1993: 473, 476
+   – PDF page 153, footnote 2: Greenberg 1992; 1993: 478-480
+   – PDF page 355, footnote 480: Greenberg 1993: 473, 476
+
+146. 1994: 93–95
+   – PDF page 153, footnote 2: 1994: 93–95
+
+147. b: 131
+   – PDF page 153, footnote 2: b: 131
+
+148. : 105–107
+   – PDF page 153, footnote 2: : 105–107
+
+149. : 117–1
+   – PDF page 153, footnote 2: : 117–1
+
+150. Greenberg 2005: 118
+   – PDF page 153, footnote 2: Greenberg 2005: 118
+   – PDF page 153, footnote 2: Greenberg 2005: 112
+   – PDF page 388, footnote 538: Greenberg 2005: 121.
+
+151. Lundberg 1997: 72, 75-77
+   – PDF page 153, footnote 2: Lundberg 1997: 72, 75-77
+
+152. Zorko 1998: 16, 19, 28
+   – PDF page 153, footnote 2: Zorko 1998: 15
+   – PDF page 346, footnote 460: Zorko 1998a, 1998b.
+   – PDF page 346, footnote 460: Zorko 1998a, 1998b.
+   – PDF page 349, footnote 472: Zorko 1998c.
+   – PDF page 355, footnote 480: Zorko 1998: 16, 19, 28
+
+153. Ramovš 1918
+   – PDF page 153, footnote 2: Ramovš 1918
+
+154. Bajec 1921-1922
+   – PDF page 153, footnote 2: Bajec 1921-1922
+
+155. Logar 1954: [41-43].
+   – PDF page 153, footnote 2: Logar 1954, 1968, 1971, 1981
+   – PDF page 318, footnote 396: Logar 1954: [41-43].
+   – PDF page 324, footnote 407: Logar 1954.
+   – PDF page 329, footnote 422: Logar 1954: [54]
+
+156. Logar 1968
+   – PDF page 153, footnote 2: Logar 1954, 1968, 1971, 1981
+   – PDF page 324, footnote 406: Logar 1968, 1981b
+
+157. 1971
+   – PDF page 153, footnote 2: Logar 1954, 1968, 1971, 1981
+
+158. Rigler 1972
+   – PDF page 153, footnote 2: Rigler 1972
+
+159. Šekli 2006c: 168–169, 173.
+   – PDF page 153, footnote 2: Šekli 2006b
+   – PDF page 316, footnote 388: Šekli 2006c: 168–169, 173.
+   – PDF page 316, footnote 389: Šekli 2006c: 168-169, 173
+   – PDF page 329, footnote 418: Šekli 2006c
+
+160. Pronk 2011)
+   – PDF page 153, footnote 2: Pronk 2011)
+
+161. Beguš 2012: 22-30)
+   – PDF page 153, footnote 2: Beguš 2012: 22-30)
+
+162. Kolarič 1956: 163
+   – PDF page 153, footnote 2: Kolarič 1956: 163
+
+163. Kovačič 1910: 194
+   – PDF page 153, footnote 2: Kovačič 1910: 194
+
+164. Toporišič 1992: 107.
+   – PDF page 155, footnote 196: Toporišič 1992: 107.
+   – PDF page 314, footnote 383: Toporišič 1992: 107.
+   – PDF page 314, footnote 384: Toporišič 1992: 107.
+
+165. Ramovš 1951a: 4–5.
+   – PDF page 156, footnote 200: Ramovš 1951a: 4–5.
+
+166. Vermeer 1982: 98
+   – PDF page 156, footnote 201: Vermeer 1982, 1987
+   – PDF page 156, footnote 201: Vermeer 1982: 98
+   – PDF page 299, footnote 366: Vermeer 1982
+
+167. Greenberg 2002: 125, 127–128)
+   – PDF page 156, footnote 201: Greenberg 2002
+   – PDF page 156, footnote 201: Greenberg 2002: 125, 127–128)
+   – PDF page 299, footnote 366: Greenberg 2002: 127
+
+168. Matasović 2008: 66
+   – PDF page 158, footnote 202: Matasović 2008: 66
+
+169. Lisac 2009a: 42, 46.
+   – PDF page 158, footnote 202: Lisac 2009b: 261)
+   – PDF page 161, footnote 206: Lisac 2009b: 263-264
+   – PDF page 161, footnote 207: Lisac 2009a: 35-36.
+   – PDF page 376, footnote 507: Lisac 2009a: 42, 46.
+   – PDF page 377, footnote 508: Lisac 2009a: 38-39
+   – PDF page 377, footnote 510: Lisac 2009a: 46.
+
+170. Finka 1971: 17
+   – PDF page 160, footnote 204: Finka 1971: 17
+   – PDF page 163, footnote 212: Finka 1971: 18
+
+171. Brozović, Ivić 1988: 83
+   – PDF page 160, footnote 204: Brozović, Ivić 1988: 83
+   – PDF page 162, footnote 209: Brozović, Ivić 1988: 70–71.
+   – PDF page 379, footnote 515: Brozović – Ivić 1988: 93)
+
+172. Jukubinskij 1925
+   – PDF page 161, footnote 208: Jukubinskij 1925
+
+173. Meyer 1929
+   – PDF page 161, footnote 208: Meyer 1929
+
+174. Oblak 1894: 174–175, 170–172
+   – PDF page 163, footnote 212: Oblak 1894: 174–175, 170–172
+
+175. Ивић 1956 [2001]: [213, 147–148], 1958: 10
+   – PDF page 163, footnote 212: Ивић 1956 [2001]: [213, 147–148], 1958: 10
+
+176. Greenberg 1998: 102–103.
+   – PDF page 163, footnote 212: Greenberg 1998: 102–103.
+
+177. Ivić 1958b: [129–130, 159–161, 178
+   – PDF page 163, footnote 213: Ivić 1958a: 8
+   – PDF page 164, footnote 214: Ivić 1958a: 8
+   – PDF page 372, footnote 499: Ivić 1958b: [269–271]
+   – PDF page 372, footnote 499: Ivić 1958b:
+   – PDF page 372, footnote 499: Ivić 1958b:
+   – PDF page 372, footnote 499: Ivić 1958b: [129–130, 159–161, 178
+
+178. Lukežić 2012: 184–186
+   – PDF page 163, footnote 213: Lukežić 2012: 184–186
+   – PDF page 164, footnote 214: Lukežić 2012: 181–182.
+
+179. Мирчев 1958: [155—156]
+   – PDF page 165, footnote 216: Мирчев 1958: [155—156]
+
+180. Конески 1965: 69—74
+   – PDF page 165, footnote 216: Конески 1965: 69—74
+
+181. 2001: 58—62
+   – PDF page 165, footnote 216: 2001: 58—62
+
+182. Харалампиев 2001: 81—83
+   – PDF page 165, footnote 216: Харалампиев 2001: 81—83
+
+183. БДА: 211-218
+   – PDF page 165, footnote 216: БДА: 211-218
+
+184. Булаховскій 1921.
+   – PDF page 167, footnote 225: Булаховскій 1921.
+
+185. Конески 2001: 2)
+   – PDF page 168, footnote 226: Конески 2001: 2)
+
+186. Конески 1965: 31
+   – PDF page 168, footnote 228: Конески 1965: 31
+
+187. 2001: 30
+   – PDF page 168, footnote 228: 2001: 30
+
+188. Видоески 1974: 33
+   – PDF page 168, footnote 228: Видоески 1974: 33
+
+189. Марковиќ 2001: 13.
+   – PDF page 168, footnote 228: Марковиќ 2001: 13.
+
+190. Видоески 1999
+   – PDF page 170, footnote 229: Видоески 1999
+
+191. Марковиќ 2001.
+   – PDF page 170, footnote 229: Марковиќ 2001.
+
+192. Видоески 1999: 160
+   – PDF page 170, footnote 230: Видоески 1999: 160
+
+193. Марковиќ 2001: 26.
+   – PDF page 170, footnote 230: Марковиќ 2001: 26.
+
+194. Стойков 1962
+   – PDF page 171, footnote 231: Стойков 1962
+
+195. Иванов 1994.
+   – PDF page 171, footnote 231: Иванов 1994.
+
+196. Зализняк 2004: 41–45)
+   – PDF page 174, footnote 233: Зализняк 2004: 41–45)
+
+197. Касаткин idr
+   – PDF page 174, footnote 233: Касаткин idr
+
+198. 2013: 62
+   – PDF page 174, footnote 233: 2013: 62
+
+199. Галинская 2014: 68-70)
+   – PDF page 174, footnote 233: Галинская 2014: 68-70)
+
+200. Фасмер 1971: 61, 321
+   – PDF page 175, footnote 235: Фасмер 1971: 61, 321
+
+201. Зализняк 2004: 41-45
+   – PDF page 175, footnote 235: Зализняк 2004: 41-45
+
+202. Касаткин idr. 2013: 62
+   – PDF page 175, footnote 235: Касаткин idr. 2013: 62
+
+203. Галинская 2014: 70
+   – PDF page 175, footnote 235: Галинская 2014: 70
+
+204. Борковский, Кузнецов 1963: 92
+   – PDF page 175, footnote 236: Борковский, Кузнецов 1963: 92
+
+205. Борковский, Кузнецов 1963: 92
+   – PDF pages 175–176, footnote 237: Борковский, Кузнецов 1963: 92
+
+206. Shevelov 1964: 299
+   – PDF pages 175–176, footnote 237: Shevelov 1964: 299
+   – PDF pages 175–176, footnote 237: Shevelov 1964: 297-300).
+   – PDF page 176, footnote 238: Shevelov 1964: 301
+   – PDF pages 186–187, footnote 255: Shevelov 1964:
+
+207. Борковский, Кузнецов 1963: 92-93
+   – PDF pages 175–176, footnote 237: Борковский, Кузнецов 1963: 92-93
+
+208. Борковский, Кузнецов 1963: 69
+   – PDF page 176, footnote 238: Борковский, Кузнецов 1963: 69
+
+209. Янкоўскі 1974: 74-75
+   – PDF page 176, footnote 238: Янкоўскі 1974: 74-75
+
+210. Wexler 1977: 93)
+   – PDF page 176, footnote 238: Wexler 1977: 93)
+   – PDF page 176, footnote 238: Wexler 1977: 93)
+
+211. Беспалько idr. 1962: 103
+   – PDF page 176, footnote 238: Беспалько idr. 1962: 103
+
+212. Борковский, Кузнецов 1963: 94–95)
+   – PDF page 177, footnote 239: Борковский, Кузнецов 1963: 94–95)
+
+213. Зализняк 2004: 49)
+   – PDF page 177, footnote 239: Зализняк 2004: 49)
+
+214. Борковский, Кузнецов 1963: 70.
+   – PDF page 177, footnote 240: Борковский, Кузнецов 1963: 70.
+
+215. Фасмер III (1971): 494)
+   – PDF page 178, footnote 243: Фасмер III (1971): 494)
+
+216. Борковский, Кузнецов 1963: 84-88
+   – PDF page 184, footnote 250: Борковский, Кузнецов 1963: 84-88
+
+217. Касаткин idr. 2013: 67-70
+   – PDF page 184, footnote 250: Касаткин idr. 2013: 67-70
+
+218. Блінава, Мяцельская 1980: 57, 205
+   – PDF page 184, footnote 250: Блінава, Мяцельская 1980: 57, 205
+
+219. ΓορμικοΒα 1972: 68-69)
+   – PDF page 184, footnote 251: ΓορμικοΒα 1972: 68-69)
+
+220. Dejna 1981: 23, 33, 39
+   – PDF page 184, footnote 252: Dejna 1981: 23, 33, 39
+   – PDF page 261, footnote 340: Dejna 1973, 1981, 1988–2000.
+   – PDF page 262, footnote 343: Dejna 1981
+   – PDF page 262, footnote 344: Dejna 1973, 1981, 1998-2002
+
+221. Борковский, Кузнецов 1963: 62, 80-81, 139-140
+   – PDF page 184, footnote 253: Борковский, Кузнецов 1963: 62, 80-81, 139-140
+
+222. Касаткин idr. 2013: 30-31
+   – PDF page 184, footnote 253: Касаткин idr. 2013: 30-31
+
+223. Bacunbeb 1929
+   – PDF pages 184–185, footnote 254: Bacunbeb 1929
+
+224. Wexler 1974: 75–76
+   – PDF pages 186–187, footnote 255: Wexler 1974: 75–76
+
+225. Горшкова 1972
+   – PDF pages 186–187, footnote 255: Горшкова 1972
+
+226. Горшкова 1972: 64–71)
+   – PDF pages 186–187, footnote 255: Горшкова 1972: 64–71)
+
+227. Борковский, Кузнецов 1963: 97-99)
+   – PDF page 188, footnote 257: Борковский, Кузнецов 1963: 97-99)
+
+228. Борковский, Кузнецов 1963: 127—128
+   – PDF page 189, footnote 260: Борковский, Кузнецов 1963: 127—128
+
+229. Янкоўскі 1974: 123—124
+   – PDF page 189, footnote 260: Янкоўскі 1974: 123—124
+
+230. Беспалько idr. 1962: 148—149
+   – PDF page 189, footnote 260: Беспалько idr. 1962: 148—149
+
+231. Касаткин idr
+   – PDF page 189, footnote 260: Касаткин idr
+
+232. 2013: 61–62
+   – PDF page 189, footnote 260: 2013: 61–62
+
+233. Борковский, Кузнецов 1963: 127
+   – PDF page 190, footnote 261: Борковский, Кузнецов 1963: 127
+
+234. Борковский, Кузнецов 1963: 53
+   – PDF page 192, footnote 264: Борковский, Кузнецов 1963: 53
+
+235. Борковский, Кузнецов 1963: 99
+   – PDF page 193, footnote 265: Борковский, Кузнецов 1963: 99
+
+236. Борковский, Кузнецов 1963: 105—106
+   – PDF page 193, footnote 266: Борковский, Кузнецов 1963: 105—106
+
+237. Борковский, Кузнецов 1963: 64-65, 61
+   – PDF page 195, footnote 267: Борковский, Кузнецов 1963: 64-65, 61
+
+238. Tep-Aванесова 1995
+   – PDF page 195, footnote 267: Tep-Aванесова 1995
+
+239. Борковский, Кузнецов 1963: 62, 80-81, 139-140
+   – PDF page 198, footnote 271: Борковский, Кузнецов 1963: 62, 80-81, 139-140
+
+240. Касаткин idr. 2013: 30-31)
+   – PDF page 198, footnote 271: Касаткин idr. 2013: 30-31)
+
+241. Гурскі 1962: 20.
+   – PDF page 199, footnote 272: Гурскі 1962: 20.
+
+242. Аванесаў 1964: 21–24)
+   – PDF page 199, footnote 273: Аванесаў 1964: 21–24)
+
+243. Жилко 1955: 67-68, 92, 159
+   – PDF page 199, footnote 273: Жилко 1955: 67-68, 92, 159
+
+244. Борковский, Кузнецов 1963: 125-126
+   – PDF page 200, footnote 274: Борковский, Кузнецов 1963: 125-126
+
+245. Янкоўскі 1974: 88
+   – PDF page 200, footnote 274: Янкоўскі 1974: 88
+
+246. Блінава, Мяцельская 1980: 32-37, 202
+   – PDF page 200, footnote 274: Блінава, Мяцельская 1980: 32-37, 202
+
+247. Беспалько idr
+   – PDF page 200, footnote 274: Беспалько idr
+
+248. 1962: 135-136, 152-164
+   – PDF page 200, footnote 274: 1962: 135-136, 152-164
+
+249. Кальнынь 2000а: 29.
+   – PDF page 200, footnote 274: Кальнынь 2000а: 29.
+
+250. Борковский, Кузнецов 1963: 125
+   – PDF page 200, footnote 276: Борковский, Кузнецов 1963: 125
+
+251. Аванесаў 1964: 21-24
+   – PDF page 200, footnote 277: Аванесаў 1964: 21-24
+
+252. Жилко 1955: 66-67, 92, 158-159
+   – PDF page 200, footnote 277: Жилко 1955: 66-67, 92, 158-159
+
+253. Аванесаў 1964: 35-39)
+   – PDF page 201, footnote 278: Аванесаў 1964: 35-39)
+
+254. Жилко 1955: 65-66, 92, 158
+   – PDF page 201, footnote 278: Жилко 1955: 65-66, 92, 158
+
+255. Борковский, Кузнецов 1963: 106-109
+   – PDF page 201, footnote 279: Борковский, Кузнецов 1963: 106-109
+
+256. Янкоўскі 1974: 88-90
+   – PDF page 201, footnote 279: Янкоўскі 1974: 88-90
+
+257. Беспалько idr. 1962: 128-130
+   – PDF page 201, footnote 279: Беспалько idr. 1962: 128-130
+
+258. Кальнынь 2000b: 36.
+   – PDF page 201, footnote 279: Кальнынь 2000b: 36.
+
+259. Борковский, Кузнецов 1963: 107-108
+   – PDF pages 201–202, footnote 280: Борковский, Кузнецов 1963: 107-108
+
+260. Борковский, Кузнецов 1963: 108-109.
+   – PDF page 202, footnote 281: Борковский, Кузнецов 1963: 108-109.
+
+261. Борковский, Кузнецов 1963: 101-105
+   – PDF page 202, footnote 282: Борковский, Кузнецов 1963: 101-105
+
+262. Янкоўскі 1974: 104-106
+   – PDF page 202, footnote 282: Янкоўскі 1974: 104-106
+
+263. Беспалько idr
+   – PDF page 202, footnote 282: Беспалько idr
+
+264. 1962: 130–132
+   – PDF page 202, footnote 282: 1962: 130–132
+
+265. Пшеничнова 1995: 21.
+   – PDF page 202, footnote 282: Пшеничнова 1995: 21.
+
+266. Борковский, Кузнецов 1963: 102
+   – PDF page 202, footnote 284: Борковский, Кузнецов 1963: 102
+
+267. Борковский, Кузнецов 1963: 128—133
+   – PDF page 203, footnote 286: Борковский, Кузнецов 1963: 128—133
+
+268. Янкоўскі 1974: 107—111
+   – PDF page 203, footnote 286: Янкоўскі 1974: 107—111
+
+269. Беспалько idr. 1962: 144-148
+   – PDF page 203, footnote 286: Беспалько idr. 1962: 144-148
+
+270. Борковский, Кузнецов 1963: 129–130)
+   – PDF page 203, footnote 288: Борковский, Кузнецов 1963: 129–130)
+
+271. Борковский, Кузнецов 1963: 126-127
+   – PDF page 203, footnote 289: Борковский, Кузнецов 1963: 126-127
+
+272. Беспалько idr. 1962: 160-162, 169-171
+   – PDF page 203, footnote 289: Беспалько idr. 1962: 160-162, 169-171
+
+273. Борковский, Кузнецов 1963: 116-117
+   – PDF page 205, footnote 292: Борковский, Кузнецов 1963: 116-117
+
+274. Янкоўскі 1974: 104
+   – PDF page 205, footnote 292: Янкоўскі 1974: 104
+
+275. Борковский, Кузнецов 1963: 116-117)
+   – PDF page 206, footnote 293: Борковский, Кузнецов 1963: 116-117)
+
+276. Аванесов, Орлова 1964
+   – PDF page 216, footnote 299: Аванесов, Орлова 1964
+
+277. Кастаткин idr
+   – PDF page 216, footnote 299: Кастаткин idr
+
+278. 2013.
+   – PDF page 216, footnote 299: 2013.
+
+279. Жилко 1955.
+   – PDF page 219, footnote 301: Жилко 1955.
+
+280. Nahtigal 1936: 17-19
+   – PDF page 222, footnote 303: Nahtigal 1936: 17-19
+
+281. Brückner 1957: 59
+   – PDF page 222, footnote 303: Brückner 1957: 59
+
+282. Machek 1971: 87
+   – PDF page 222, footnote 303: Machek 1971: 87
+
+283. Фасмер 1973: 300
+   – PDF page 222, footnote 303: Фасмер 1973: 300
+
+284. ЭССЯ 3 (1976): 198–199
+   – PDF page 222, footnote 303: ЭССЯ 3 (1976): 198–199
+
+285. Schuster-Šewc 2 (1978): 105
+   – PDF page 222, footnote 303: Schuster-Šewc 2 (1978): 105
+
+286. Boryś 2005: 54
+   – PDF page 222, footnote 303: Boryś 2005: 54
+   – PDF page 228, footnote 906: Boryś 2005: 754)
+
+287. Trávníček 1935: 118
+   – PDF page 223, footnote 104: Trávníček 1935: 118
+   – PDF page 223, footnote 104: Trávníček 1935: 117-118)
+
+288. Krajčovič 1974: 74–76)
+   – PDF page 223, footnote 104: Krajčovič 1974: 74–76)
+   – PDF pages 248–249, footnote 229: Krajčovič 1974: 83–89)
+
+289. Schuster-Šewc 1958: 36-39:
+   – PDF pages 245–246, footnote 328: Schuster-Šewc 1958: 36-39:
+
+290. SSA 14: 9-27)
+   – PDF pages 245–246, footnote 328: SSA 14: 9-27)
+
+291. Lamprecht, Slosar, Bauer 1986: 84-85.
+   – PDF page 254, footnote 336: Lamprecht, Slosar, Bauer 1986: 84-85.
+   – PDF page 286, footnote 361: Lamprecht, Ślosar, Bauer 1986: 422-423.
+   – PDF page 286, footnote 362: Lamprecht, Šlosar, Bauer 1986: 219–220
+
+292. Dejna 1973
+   – PDF page 261, footnote 340: Dejna 1973, 1981, 1988–2000.
+   – PDF page 262, footnote 344: Dejna 1973, 1981, 1998-2002
+
+293. 1988–2000.
+   – PDF page 261, footnote 340: Dejna 1973, 1981, 1988–2000.
+
+294. Lehr-Spławinski 1937, 1956
+   – PDF page 262, footnote 343: Lehr-Spławinski 1937, 1956
+
+295. Jeżowa 1961
+   – PDF page 262, footnote 343: Jeżowa 1961
+
+296. R
+   – PDF page 262, footnote 343: R
+
+297. telska-F
+   – PDF page 262, footnote 343: telska-F
+
+298. szko, Duma 1996
+   – PDF page 262, footnote 343: szko, Duma 1996
+
+299. Lorentz 1958: 25
+   – PDF page 262, footnote 344: Lorentz 1958: 25
+   – PDF page 263, footnote 345: Lorentz 1958: 15–22.
+
+300. Tréder 2014
+   – PDF page 262, footnote 344: Tréder 2014
+
+301. Stieber 1956a
+   – PDF page 262, footnote 344: Stieber 1956a, 1956b
+   – PDF page 262, footnote 344: Stieber 1956a, 1956b
+
+302. Topolińska 1974
+   – PDF page 262, footnote 344: Topolińska 1974
+
+303. Popowka-Taborska 1980
+   – PDF page 262, footnote 344: Popowka-Taborska 1980, 1988
+
+304. 1988
+   – PDF page 262, footnote 344: Popowka-Taborska 1980, 1988
+
+305. Mucke 1891: 3)
+   – PDF page 277, footnote 354: Mucke 1891: 3)
+
+306. Lötzsch 1963
+   – PDF page 277, footnote 354: Lötzsch 1963, 1965
+
+307. 1965
+   – PDF page 277, footnote 354: Lötzsch 1963, 1965
+
+308. Faßke 1968
+   – PDF page 277, footnote 354: Faßke 1968, 1975, 1998
+
+309. 1975
+   – PDF page 277, footnote 354: Faßke 1968, 1975, 1998
+
+310. 1998
+   – PDF page 277, footnote 354: Faßke 1968, 1975, 1998
+
+311. Michałk 1982
+   – PDF page 277, footnote 354: Michałk 1982
+   – PDF page 277, footnote 355: Michałk 1982.
+
+312. Marti 1996
+   – PDF page 277, footnote 354: Marti 1996
+
+313. Stieber 1934: 82, 93)
+   – PDF page 277, footnote 354: Stieber 1934: 82, 93)
+
+314. Schuster-Šewc 1959
+   – PDF page 277, footnote 354: Schuster-Šewc 1959, 1997
+
+315. 1997
+   – PDF page 277, footnote 354: Schuster-Šewc 1959, 1997
+
+316. Brozović 1961-1962
+   – PDF page 277, footnote 354: Brozović 1961-1962, 1987
+
+317. 1987
+   – PDF page 277, footnote 354: Brozović 1961-1962, 1987
+
+318. Bělič 1972: 11–12
+   – PDF page 286, footnote 362: Bělič 1972: 11–12
+
+319. Krajčovič 1988: 314
+   – PDF page 287, footnote 363: Krajčovič 1988: 314
+
+320. Múcsková, Muziková, Wambach 2012: 18–19
+   – PDF page 287, footnote 363: Múcsková, Muziková, Wambach 2012: 18–19
+
+321. Smole 1998b: 2-3
+   – PDF page 312, footnote 380: Smole 1998a
+   – PDF page 317, footnote 391: Smole 1998b: 2-3
+   – PDF page 339, footnote 441: Smole 1998c.
+   – PDF page 376, footnote 502: Smole 1998b: 2-3
+
+322. Gostenčnik: v tisku.
+   – PDF page 316, footnote 387: Gostenčnik: v tisku.
+
+323. Logar in Rigler 1983
+   – PDF page 317, footnote 391: Logar-Rigler 1983
+   – PDF page 332, footnote 427: Logar in Rigler 1983
+   – PDF page 376, footnote 502: Logar-Rigler 1983
+
+324. Smole 2000.
+   – PDF page 317, footnote 992: Smole 2000.
+
+325. Logar 1962
+   – PDF page 317, footnote 993: Logar 1962
+   – PDF page 340, footnote 449: Logar 1962.
+
+326. Rigler 1976
+   – PDF page 317, footnote 993: Rigler 1976
+
+327. Kenda-Jež v Logar 1996 b: VIII–XV
+   – PDF page 318, footnote 395: Kenda-Jež v Logar 1996 b: VIII–XV
+
+328. Logar 1955: [65-66]
+   – PDF page 319, footnote 397: Logar 1955: [65-66]
+   – PDF page 340, footnote 448: Logar 1955, 1959c
+
+329. Logar 1956: [68]
+   – PDF page 319, footnote 398: Logar 1956: [68]
+   – PDF page 329, footnote 419: Logar 1956: [72-74], 1977
+   – PDF page 329, footnote 420: Logar 1956, 1977, 1981d
+
+330. Rigler 1977: 97–98)
+   – PDF page 322, footnote 403: Rigler 1977: 97–98)
+   – PDF page 324, footnote 405: Rigler 1977
+
+331. Logar 1967a
+   – PDF page 324, footnote 405: Logar 1967a
+   – PDF page 336, footnote 434: Logar 1967b
+
+332. Rigler 1981d: 175-176.
+   – PDF page 324, footnote 405: Rigler 1981a
+   – PDF page 332, footnote 428: Rigler 1981b
+   – PDF page 338, footnote 440: Rigler 1981č.
+   – PDF page 340, footnote 448: Rigler 1963a, 1981c
+   – PDF page 348, footnote 469: Rigler 1981d: 175-176.
+
+333. Pronk 2009
+   – PDF page 324, footnote 406: Pronk 2009
+
+334. Neweklowsky 2015
+   – PDF page 324, footnote 406: Neweklowsky 2015
+
+335. Škofic, Klinar 2015.
+   – PDF page 324, footnote 406: Škofic, Klinar 2015.
+
+336. Karničar 1990: 35-40.
+   – PDF page 325, footnote 408: Karničar 1990: 35-40.
+
+337. Logar 1993: 65–66, 63–64
+   – PDF page 325, footnote 410: Logar 1993: 79-81.
+   – PDF page 330, footnote 423: Logar 1993: 65–66, 63–64
+   – PDF page 332, footnote 426: Logar 1993: 50
+   – PDF page 332, footnote 427: Logar 1993: 50–52)
+   – PDF page 332, footnote 428: Logar 1993: 46-47
+   – PDF page 333, footnote 429: Logar 1993: 44, 118-119
+   – PDF page 335, footnote 433: Logar 1993: 29–30, 110–111
+   – PDF page 336, footnote 434: Logar 1993: 27–28, 110
+   – PDF page 336, footnote 435: Logar 1959a; 1981f; 1993: 42–43, 117–118.
+   – PDF page 336, footnote 436: Logar 1993: 38-39, 114-115.
+   – PDF page 337, footnote 438: Logar 1993: 53, 122–123.
+
+338. Zorko 1995a.
+   – PDF page 326, footnote 411: Zorko 1995a.
+   – PDF page 346, footnote 461: Zorko 1995b, 1995c.
+   – PDF page 346, footnote 461: Zorko 1995b, 1995c.
+
+339. Steenwijk 1992.
+   – PDF page 326, footnote 413: Steenwijk 1992.
+
+340. Steenwijk 1997: 12–17.
+   – PDF page 326, footnote 414: Steenwijk 1997: 12–17.
+
+341. Logar 1996a
+   – PDF page 328, footnote 417: Logar 1996a
+   – PDF page 471, footnote 544: Logar 1996
+
+342. Spinozzi Monai 2009.
+   – PDF page 329, footnote 418: Spinozzi Monai 2009.
+
+343. Ježovnik 2018a
+   – PDF page 329, footnote 418: Ježovnik 2018a
+
+344. 1977
+   – PDF page 329, footnote 419: Logar 1956: [72-74], 1977
+   – PDF page 329, footnote 420: Logar 1956, 1977, 1981d
+
+345. Zuljan Kumar 2007: 167-201
+   – PDF page 329, footnote 420: Zuljan Kumar 2007: 167-201
+
+346. Šumenjak 2013
+   – PDF page 330, footnote 423: Šumenjak 2013
+
+347. Cossutta 2001
+   – PDF page 330, footnote 423: Cossutta 2001
+
+348. Ivančič Kutin 2007
+   – PDF page 331, footnote 425: Ivančič Kutin 2007
+
+349. Drnovšek 2009.
+   – PDF page 331, footnote 425: Drnovšek 2009.
+
+350. Božič 2001
+   – PDF page 332, footnote 426: Božič 2001
+
+351. Čujec Stres 2010.
+   – PDF page 332, footnote 426: Čujec Stres 2010.
+
+352. Kenda-Jež 1999.
+   – PDF page 332, footnote 428: Kenda-Jež 1999.
+
+353. Tominc 1964
+   – PDF page 333, footnote 429: Tominc 1964
+
+354. Škofic 1997
+   – PDF page 335, footnote 432: Škofic 1997, 1999, 2000, 2013.
+
+355. 1999
+   – PDF page 335, footnote 432: Škofic 1997, 1999, 2000, 2013.
+
+356. 2000, 2013.
+   – PDF page 335, footnote 432: Škofic 1997, 1999, 2000, 2013.
+
+357. Benedik 1995.
+   – PDF page 335, footnote 433: Benedik 1995.
+
+358. Logar 1959a
+   – PDF page 336, footnote 435: Logar 1959a; 1981f; 1993: 42–43, 117–118.
+   – PDF page 339, footnote 444: Logar 1958, 1959b
+   – PDF page 340, footnote 448: Logar 1955, 1959c
+
+359. Stanonik 1977
+   – PDF page 337, footnote 437: Stanonik 1977
+
+360. Beguš 2011.
+   – PDF page 337, footnote 437: Beguš 2011.
+
+361. Smole 1999: 71
+   – PDF page 339, footnote 442: Smole 1999: 71
+   – PDF page 339, footnote 443: Smole 1999
+
+362. Zemljak 2001
+   – PDF page 339, footnote 443: Zemljak 2001
+
+363. Mulej 2004
+   – PDF page 339, footnote 443: Mulej 2004
+
+364. Medved in Smole 2005.
+   – PDF page 339, footnote 443: Medved in Smole 2005.
+
+365. Logar 1958: [79]
+   – PDF page 339, footnote 444: Logar 1958, 1959b
+   – PDF page 376, footnote 504: Logar 1958: [79]
+
+366. Kramarič 2014.
+   – PDF page 339, footnote 444: Kramarič 2014.
+
+367. Lipovec 1981
+   – PDF page 339, footnote 445: Lipovec 1981
+   – PDF page 380, footnote 516: Lipovec 1981
+
+368. Gostenčnik 2018: 70–79)
+   – PDF page 339, footnote 445: Gostenčnik 2018:
+   – PDF page 380, footnote 516: Gostenčnik 2018: 70–79)
+   – PDF page 381, footnote 517: Gostenčnik 2018: 179.
+
+369. ac-
+   – PDF page 339, footnote 445: ac-
+
+370. rum 1993:
+   – PDF page 339, footnote 445: rum 1993:
+
+371. Lisac 2006: 34-
+   – PDF page 339, footnote 445: Lisac 2006: 34-
+   – PDF page 339, footnote 445: Lisac 2006: 34-
+   – PDF page 380, footnote 516: Lisac 2006: 34–
+
+372. Gorše 2010: 190-197
+   – PDF page 339, footnote 445: Gorše 2010: 190-197
+   – PDF page 380, footnote 516: Gorše 2010: 190–197)
+
+373. Lisac 2000: 27-
+   – PDF page 339, footnote 445: Lisac 2000: 27-
+   – PDF page 380, footnote 516: Lisac 2000: 27–32)
+
+374. Majnarić 1938-1939
+   – PDF page 339, footnote 445: Majnarić 1938-1939
+   – PDF page 380, footnote 516: Majnarić 1938–1939
+
+375. Barac-Grum 1993: 51-
+   – PDF page 339, footnote 445: Barac-Grum 1993: 51-
+   – PDF page 380, footnote 516: Barac-Grum 1993: 72–
+   – PDF page 380, footnote 516: Barac-Grum 1993: 51–57)
+
+376. Pavešić, Magaš, Laloš 2006,
+   – PDF page 339, footnote 445: Pavešić, Magaš, Laloš 2006, Gregorič 2014.
+
+377. Gregorič 2014.
+   – PDF page 339, footnote 445: Pavešić, Magaš, Laloš 2006, Gregorič 2014.
+
+378. Skofic 2006.
+   – PDF page 340, footnote 448: Skofic 2006.
+
+379. Povše 1990
+   – PDF page 342, footnote 452: Povše 1990
+   – PDF page 343, footnote 453: Povše 1990
+
+380. Toporišič 1981
+   – PDF page 343, footnote 455: Toporišič 1981
+
+381. Kajba 2005.
+   – PDF page 343, footnote 455: Kajba 2005.
+
+382. Jakop 2001.
+   – PDF page 344, footnote 457: Jakop 2001.
+
+383. Weiss 2001.
+   – PDF page 346, footnote 462: Weiss 2001.
+
+384. Šramel 2003.
+   – PDF page 347, footnote 463: Šramel 2003.
+
+385. Benedik 1981: 181.
+   – PDF page 348, footnote 466: Benedik 1981: 181.
+
+386. Koletnik 1999
+   – PDF page 349, footnote 471: Koletnik 1999, 2001.
+
+387. Koletnik 2001: 53, 62
+   – PDF page 349, footnote 471: Koletnik 1999, 2001.
+   – PDF page 355, footnote 480: Koletnik 2001: 53, 62
+
+388. Belić 1929: 226–227)
+   – PDF pages 352–353, footnote 474: Belić 1929: 226–227)
+   – PDF page 361, footnote 485: Belić 1929: 226–227.
+   – PDF page 364, footnote 490: Belić 1929: 226
+
+389. Дыбо 1982.
+   – PDF page 353, footnote 475: Дыбо 1982.
+
+390. Ivšić 1937: 185, 188
+   – PDF page 353, footnote 476: Ivšić 1937: 185.
+   – PDF page 355, footnote 481: Ivšić 1937: 185, 188
+   – PDF page 355, footnote 481: Ivšić 1937: 185, 188
+
+391. 2005: 113
+   – PDF page 355, footnote 480: 2005: 113
+
+392. Bajzek Lukač 2009: 180
+   – PDF page 355, footnote 480: Bajzek Lukač 2009: 180
+
+393. Rajh 2010: 100, 263)
+   – PDF page 355, footnote 480: Rajh 2010: 100, 263)
+
+394. Vermeer 1983: 440
+   – PDF page 355, footnote 481: Vermeer 1983: 440
+
+395. Булатова 1982
+   – PDF page 355, footnote 481: Булатова 1982
+
+396. Дыбо 2000: 33-34
+   – PDF page 355, footnote 481: Дыбо 2000: 33-34
+
+397. Pronk 2007.
+   – PDF page 355, footnote 481: Pronk 2007.
+   – PDF page 356, footnote 465: Pronk 2007:
+
+398. Ivšić 1936: 72–74)
+   – PDF page 358, footnote 482: Ivšić 1936: 72–74)
+   – PDF page 358, footnote 482: Ivšić 1936: 79–81
+   – PDF page 359, footnote 483: Ivšić 1936: 74
+   – PDF page 360, footnote 484: Ivšić 1936: 73
+   – PDF page 362, footnote 486: Ivšić 1936: 79-85.
+   – PDF page 364, footnote 489: Ivšić 1936: 79–81
+   – PDF page 364, footnote 490: Ivšić 1936: 80
+   – PDF page 365, footnote 491: Ivšić 1936: 80.
+   – PDF page 366, footnote 492: Ivšić 1936: 80.
+   – PDF page 366, footnote 493: Ivšić 1936: 80-81.
+   – PDF page 368, footnote 494: Ivšić 1936: 74–78
+
+399. Ivić 1968: 59–67)
+   – PDF page 363, footnote 488: Ivić 1968: 59–67)
+
+400. Brabec 1966
+   – PDF page 368, footnote 494: Brabec 1966, 1969
+
+401. 1969
+   – PDF page 368, footnote 494: Brabec 1966, 1969
+
+402. Šojat 1976
+   – PDF page 368, footnote 494: Šojat 1976
+
+403. Zečević 1988 (2000)
+   – PDF page 368, footnote 494: Zečević 1988 (2000)
+
+404. Kapović 2009: 12
+   – PDF page 368, footnote 494: Kapović 2009.
+   – PDF page 379, footnote 515: Kapović 2009: 12
+
+405. Ivić 1963: 31.
+   – PDF page 368, footnote 495: Ivić 1963: 31.
+   – PDF pages 375–376, footnote 501: Ivić 1963: 36
+
+406. 14
+   – PDF page 372, footnote 499: 14
+
+407. Ivić 1956: [148]
+   – PDF page 374, footnote 500: Ivić 1956: [148]
+   – PDF page 376, footnote 505: Ivić 1956: karta.
+
+408. Vranić 2006, 2009
+   – PDF page 376, footnote 503: Vranić 2006, 2009
+
+409. Zubčić 2009.
+   – PDF page 376, footnote 503: Zubčić 2009.
+
+410. 1959b: [203]
+   – PDF page 376, footnote 504: 1959b: [203]
+
+411. Petrović 2006: 30-35
+   – PDF page 376, footnote 504: Petrović 2006: 30-35
+
+412. Vivoda 2005: 215–226
+   – PDF page 377, footnote 509: Vivoda 2005: 215–226
+   – PDF page 378, footnote 512: Vivoda 2005: 111–138
+   – PDF page 379, footnote 513: Vivoda 2005: 128
+
+413. Marc Bratina 2005: 234–238
+   – PDF page 378, footnote 512: Marc Bratina 2005: 234–238
+
+414. Barac-Grum 1981: 299-300
+   – PDF page 379, footnote 514: Barac-Grum 1981: 299-300
+
+415. Lisac 1999: 163
+   – PDF page 379, footnote 515: Lisac 1999: 163
+
+416. Pronk 2010: 127
+   – PDF page 379, footnote 515: Pronk 2010: 127
+   – PDF page 382, footnote 519: Pronk 2010: 118–119)
+
+417. Turni (Lisac 2006: 34–56)
+   – PDF page 380, footnote 516: Turni (Lisac 2006: 34–56)
+
+418. Lončarić 1985: 48–50
+   – PDF page 383, footnote 520: Lončarić 1985: 48–50
+   – PDF page 383, footnote 521: Lončarić 1985: 50-51
+   – PDF page 384, footnote 523: Lončarić 1985: 51-53)
+
+419. inić 2006:
+   – PDF page 384, footnote 322: inić 2006:
+   – PDF page 384, footnote 322: inić 2006:
+
+420. Celinić 2006: 123
+   – PDF page 384, footnote 322: Celinić 2006:
+   – PDF page 384, footnote 322: Celinić 2006: 123
+
+421. Zorko 2006: 465
+   – PDF page 384, footnote 523: Zorko 2006: 465
+   – PDF page 385, footnote 525: Zorko 2006: 265-268
+
+422. Blažeka 2006: 110
+   – PDF page 386, footnote 527: Blažeka 2006: 110, 2008: 12–14
+
+423. Blažeka 2008: 35, 43-45, 77-79.
+   – PDF page 386, footnote 527: Blažeka 2006: 110, 2008: 12–14
+   – PDF page 386, footnote 529: Blažeka 1998: 27–29, 2008: 34, 40–42, 77–79
+   – PDF page 386, footnote 530: Blažeka 2008: 35, 43-45, 77-79.
+   – PDF page 387, footnote 531: Blažeka 2008: 12-14, 77-79.
+   – PDF page 389, footnote 539: Blažeka 2008: 37
+
+424. Šojat 1981b: 334–336
+   – PDF page 386, footnote 529: Šojat 1981b: 334–336
+
+425. Blažeka 1998: 27–29
+   – PDF page 386, footnote 529: Blažeka 1998: 27–29, 2008: 34, 40–42, 77–79
+
+426. Oblak 1896: 44-52
+   – PDF page 387, footnote 532: Oblak 1896: 44-52
+
+427. Blažeka 2003: 12-15
+   – PDF page 387, footnote 532: Blažeka 2003: 12-15
+   – PDF page 388, footnote 536: Blažeka 2003: 13-14)
+
+428. 2005: 37-45
+   – PDF page 387, footnote 532: 2005: 37-45
+
+429. Blažeka 2005: 37–45)
+   – PDF page 387, footnote 534: Blažeka 2005: 37–45)
+
+430. Zorko 2007: 15
+   – PDF page 389, footnote 540: Zorko 2007: 15

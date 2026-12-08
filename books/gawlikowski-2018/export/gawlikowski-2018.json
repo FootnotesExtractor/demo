@@ -1,0 +1,2327 @@
+{
+  "results": [
+    {
+      "text": "Dans ce volume, les directions ne sont indiquées qu’approximativement. En réalité, l’axe du sanctuaire accuse une déviation de 35º vers le nord par rapport a l’axe est-ouest que nous lui attribuons dans nos descriptions pour plus de simplicité, tandis que l’axe du Camp de Dioclétien dévie de 39º du vrai ouest. Ainsi, le côté nord du temple est en réalité côté nord-ouest, à 55º du nord magnétique. Tous les niveaux sont indiqués par rapport au repère de nivellement fixé au début de la fouille en 1959 sur le seuil de la porto praetoria.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.1007,
+      "id": "c6be87fa-af31-481a-839f-3c7502b1983e",
+      "page": 16,
+      "bbox": {
+        "x1": 67,
+        "y1": 684,
+        "x2": 519,
+        "y2": 738
+      },
+      "confidence": 0.8922305703163147,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 67,
+            "y1": 684,
+            "x2": 519,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "2 RTP 182, 513, 758. Le prétendu bétyle signalé dans la source Efqa par R. du Mesnil du Buisson (CRAI 1966: 160–162, Fig. I 1), disparu depuis, n’était sans doute qu’un pyrée abîmé.",
+      "references": [
+        {
+          "text": "R. du Mesnil du Buisson (CRAI 1966: 160–162",
+          "confidence": 0.9846805930137634,
+          "start": 72,
+          "end": 115,
+          "components": [
+            {
+              "label": "Author",
+              "text": "R. du Mesnil du Buisson",
+              "confidence": 0.9989774227142334,
+              "start": 72,
+              "end": 95,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "R.",
+                  "confidence": 0.990982711315155,
+                  "start": 72,
+                  "end": 74,
+                  "id": "01cfcaf2-fcaf-46e4-a671-73228e6a0587"
+                },
+                {
+                  "label": "LastName",
+                  "text": "du Mesnil du Buisson",
+                  "confidence": 0.990970253944397,
+                  "start": 75,
+                  "end": 95,
+                  "id": "fdf13d66-4a26-47bb-ae25-891adafd3b07"
+                }
+              ],
+              "id": "47543539-bfac-4ff1-8751-66b78d61ef63"
+            },
+            {
+              "label": "Journal",
+              "text": "C",
+              "confidence": 0.7013270854949951,
+              "start": 97,
+              "end": 98,
+              "id": "3cad785c-93b7-4f5d-8051-a28b372b10cf"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1966",
+              "confidence": 0.999338686466217,
+              "start": 102,
+              "end": 106,
+              "id": "9bdc4f78-26e4-40d0-ac7f-14571b7422a9"
+            },
+            {
+              "label": "Pages",
+              "text": "160–162",
+              "confidence": 0.9997149109840393,
+              "start": 108,
+              "end": 115,
+              "id": "86ccf7c6-9bd5-45e3-9b2f-d6974beee1e9"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "be6d9172-318c-4b80-9a81-fa56aac5e598"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2524,
+      "id": "50d81088-3218-4d48-9308-ba39704ae29d",
+      "page": 55,
+      "bbox": {
+        "x1": 60,
+        "y1": 707,
+        "x2": 515,
+        "y2": 738
+      },
+      "confidence": 0.765530526638031,
+      "spans": [
+        {
+          "page": 55,
+          "bbox": {
+            "x1": 60,
+            "y1": 707,
+            "x2": 515,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "3 Je remercie la D.ssa Palmira Piersimoni de m’en avoir informé. L’inscription de trois lignes se lit comme suit: msb’dnh dy ’I’ ’św’/ țbí' qrb yrhy br bwlh' / [br...]tm’, «Cette stèle d’Allat, la bonne déesse, a été offerte par Yarḥai fils de Bôlḥa [fils de... ]tm’».",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0995,
+      "id": "28daa984-b10d-4b69-bbdd-6f67a62bd088",
+      "page": 56,
+      "bbox": {
+        "x1": 66,
+        "y1": 709,
+        "x2": 520,
+        "y2": 738
+      },
+      "confidence": 0.8116299510002136,
+      "spans": [
+        {
+          "page": 56,
+          "bbox": {
+            "x1": 66,
+            "y1": 709,
+            "x2": 520,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "4 Voir Dirven 1998, qui interprète le bas-relief du temple de Bel comme scène de l’arrivée d’Allat à Palmyre.",
+      "references": [
+        {
+          "text": "Dirven 1998",
+          "confidence": 0.9994195699691772,
+          "start": 7,
+          "end": 18,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Dirven",
+              "confidence": 0.9981999397277832,
+              "start": 7,
+              "end": 13,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Dirven",
+                  "confidence": 0.9925411939620972,
+                  "start": 7,
+                  "end": 13,
+                  "id": "0bc2eaa0-bf5e-4404-be16-fa0458e8d0d9"
+                }
+              ],
+              "id": "7523d948-6640-4db1-9352-3e2a8b434de1"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1998",
+              "confidence": 0.9997326731681824,
+              "start": 14,
+              "end": 18,
+              "id": "9d6cdf7e-306e-4ca8-9ac9-76327d06073d"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "66a02dd5-d743-4472-9460-464aa0990e28"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2527,
+      "id": "88013c5d-6a8a-44e1-8771-33eec6f80cb3",
+      "page": 58,
+      "bbox": {
+        "x1": 68,
+        "y1": 720,
+        "x2": 441,
+        "y2": 738
+      },
+      "confidence": 0.6439987421035767,
+      "spans": [
+        {
+          "page": 58,
+          "bbox": {
+            "x1": 68,
+            "y1": 720,
+            "x2": 441,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "> Je trouve inutile de comprendre hmn ' ... {b}bt 'šrw, «chapelle ... au temple de Iššarî», comme le veut Milik.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0991,
+      "id": "71067720-3918-44f6-aad5-7f2f3bb17999",
+      "page": 64,
+      "bbox": {
+        "x1": 66,
+        "y1": 720,
+        "x2": 424,
+        "y2": 738
+      },
+      "confidence": 0.6283082962036133,
+      "spans": [
+        {
+          "page": 64,
+          "bbox": {
+            "x1": 66,
+            "y1": 720,
+            "x2": 424,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "° Collart et Vicari 1969, I, p. 89 sq. et 176–198, sur le “tracé régulateur” prétendument inspiré par le sanctuaire à Sî.“. Les nouveaux relevés de ce dernier par l’équipe de J.-M. Dentzer et Dentzer-Feydy 199: 44) lui enlèvent cependant toute ressemblance au sanctuaire palmyrénien.",
+      "references": [
+        {
+          "text": "Collart et Vicari 1969, I, p. 89 sq. et 176–198",
+          "confidence": 0.9999686479568481,
+          "start": 2,
+          "end": 49,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Collart",
+              "confidence": 0.9983383417129517,
+              "start": 2,
+              "end": 9,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Collart",
+                  "confidence": 0.995453953742981,
+                  "start": 2,
+                  "end": 9,
+                  "id": "82330fda-6000-418e-832c-1f22cdfdfb95"
+                }
+              ],
+              "id": "ba8f21fb-fcec-4d90-b8dd-6fe0408f7f91"
+            },
+            {
+              "label": "Author",
+              "text": "Vicari",
+              "confidence": 0.9984287619590759,
+              "start": 13,
+              "end": 19,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Vicari",
+                  "confidence": 0.993523120880127,
+                  "start": 13,
+                  "end": 19,
+                  "id": "26352eda-d13a-46ee-bce9-5dd459cf73e1"
+                }
+              ],
+              "id": "2cb7cdde-5a66-4e81-a05f-9ada3131ee3f"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1969",
+              "confidence": 0.9997290968894958,
+              "start": 20,
+              "end": 24,
+              "id": "48ab90a3-0e03-43b4-b283-b5b26d340bd2"
+            },
+            {
+              "label": "Volume",
+              "text": "I",
+              "confidence": 0.9847737550735474,
+              "start": 26,
+              "end": 27,
+              "id": "951fe674-6ad6-4c7d-a148-06768115d22d"
+            },
+            {
+              "label": "Pages",
+              "text": "p. 89 sq. et 176–198",
+              "confidence": 0.9996336698532104,
+              "start": 29,
+              "end": 49,
+              "id": "16ef068e-b067-4f13-b1ab-05836294535d"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "18e419d7-4ab8-49bd-aae3-e2fb29c202f1"
+        },
+        {
+          "text": "Feydy",
+          "confidence": 0.8958584666252136,
+          "start": 200,
+          "end": 205,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Feydy",
+              "confidence": 0.9975172281265259,
+              "start": 200,
+              "end": 205,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Feydy",
+                  "confidence": 0.9887784123420715,
+                  "start": 200,
+                  "end": 205,
+                  "id": "a1a0b20b-8b4a-4abd-ae41-d3475b5732d0"
+                }
+              ],
+              "id": "ba0b2b1d-b2b1-4503-b8fd-9faa988f1554"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "604c7f2d-218a-4416-906b-e5c3c984d7ad"
+        },
+        {
+          "text": "44",
+          "confidence": 0.7344218492507935,
+          "start": 211,
+          "end": 213,
+          "components": [
+            {
+              "label": "Pages",
+              "text": "44",
+              "confidence": 0.9816038608551025,
+              "start": 211,
+              "end": 213,
+              "id": "ff6fc1ec-3f15-4664-b382-0644895e437a"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "32320952-9221-4f08-a0f3-6283b75fd5de"
+        }
+      ],
+      "summary": {
+        "ref_count": 3,
+        "total_components": 7,
+        "refs_with_components": 3
+      },
+      "inference_time_seconds": 0.5551,
+      "id": "64dd6473-a4c0-4716-b2b5-d765e135959a",
+      "page": 67,
+      "bbox": {
+        "x1": 59,
+        "y1": 696,
+        "x2": 514,
+        "y2": 737
+      },
+      "confidence": 0.8152360916137695,
+      "spans": [
+        {
+          "page": 67,
+          "bbox": {
+            "x1": 59,
+            "y1": 696,
+            "x2": 514,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "7 Quoi qu’en dise Aggoula 1977; voir Gawlikowski 2001. Tout récemment, Lipiński 2016: 188–191, maintient que le terme /ugba désignait plutôt le mur d’enceinte du téménos (fence). Dans la pratique, cela me paraît revenir au même. Voir infra, p. 248.",
+      "references": [
+        {
+          "text": "Aggoula 1977",
+          "confidence": 0.9995067119598389,
+          "start": 18,
+          "end": 30,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Aggoula",
+              "confidence": 0.9972363114356995,
+              "start": 18,
+              "end": 25,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Aggoula",
+                  "confidence": 0.9915896058082581,
+                  "start": 18,
+                  "end": 25,
+                  "id": "99aff8d9-a5c2-4b3e-98ce-d240c0602212"
+                }
+              ],
+              "id": "f7ea7ce8-42eb-4096-883e-c99990f2ce92"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1977",
+              "confidence": 0.9996660947799683,
+              "start": 26,
+              "end": 30,
+              "id": "765d2854-344f-4f50-aaff-26f155b4cb57"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "15340cd8-0a99-485d-9a0c-dcaecfad4d36"
+        },
+        {
+          "text": "Gawlikowski 2001.",
+          "confidence": 0.9998538494110107,
+          "start": 37,
+          "end": 54,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gawlikowski",
+              "confidence": 0.998013973236084,
+              "start": 37,
+              "end": 48,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gawlikowski",
+                  "confidence": 0.9944930076599121,
+                  "start": 37,
+                  "end": 48,
+                  "id": "5e05b49c-8978-46b8-8b46-ced952d7e2dd"
+                }
+              ],
+              "id": "d60fa481-8cef-46b0-b2a9-e7fe176b6263"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2001.",
+              "confidence": 0.9997206330299377,
+              "start": 49,
+              "end": 54,
+              "id": "84870ea2-5135-47c4-986d-3697f9009e81"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "613d8408-df25-4cc8-af5f-8e97e2165a6e"
+        },
+        {
+          "text": "Lipiński 2016: 188–191",
+          "confidence": 0.9999372959136963,
+          "start": 71,
+          "end": 93,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Lipiński",
+              "confidence": 0.9938269257545471,
+              "start": 71,
+              "end": 79,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Lipiński",
+                  "confidence": 0.993370771408081,
+                  "start": 71,
+                  "end": 79,
+                  "id": "b203bf55-694d-4222-8f52-eb377268b3a4"
+                }
+              ],
+              "id": "fc4d094a-7aab-44c6-9683-92e87c068aca"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2016",
+              "confidence": 0.9996732473373413,
+              "start": 80,
+              "end": 84,
+              "id": "b52d9f0b-3432-479b-ae6e-e4a6b4ddc0db"
+            },
+            {
+              "label": "Pages",
+              "text": "188–191",
+              "confidence": 0.9997909665107727,
+              "start": 86,
+              "end": 93,
+              "id": "5d5bca55-37ad-4d91-81a9-2ca5b6e6b25f"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "f993b57f-4498-409b-8595-dbcfb72db0cd"
+        },
+        {
+          "text": "infra, p. 248",
+          "confidence": 0.9808539152145386,
+          "start": 234,
+          "end": 247,
+          "components": [
+            {
+              "label": "Pages",
+              "text": "248",
+              "confidence": 0.9992687106132507,
+              "start": 244,
+              "end": 247,
+              "id": "2a248723-968d-42c9-8e7b-03bee87815a4"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "c88bae63-03a9-44f7-8940-9939aba5f4eb"
+        }
+      ],
+      "summary": {
+        "ref_count": 4,
+        "total_components": 8,
+        "refs_with_components": 4
+      },
+      "inference_time_seconds": 0.6553,
+      "id": "13a0ae0c-101f-41a8-a064-3128605e5811",
+      "page": 96,
+      "bbox": {
+        "x1": 66,
+        "y1": 708,
+        "x2": 519,
+        "y2": 739
+      },
+      "confidence": 0.8151819705963135,
+      "spans": [
+        {
+          "page": 96,
+          "bbox": {
+            "x1": 66,
+            "y1": 708,
+            "x2": 519,
+            "y2": 739
+          }
+        }
+      ]
+    },
+    {
+      "text": "8 L’orvx figure également sur quelques monuments palmyréniens mineurs représentant la biche cérynéenne: Gawilkowski 2000; LIMC V: Herakles 2233 = RTP 1032, Fig. 46; Bounni 2004: 105-106, Fig. 66-67 (peint sur verre).",
+      "references": [
+        {
+          "text": "Gawilkowski 2000",
+          "confidence": 0.999733030796051,
+          "start": 104,
+          "end": 120,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gawilkowski",
+              "confidence": 0.9975454211235046,
+              "start": 104,
+              "end": 115,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gawilkowski",
+                  "confidence": 0.9944445490837097,
+                  "start": 104,
+                  "end": 115,
+                  "id": "c44c6f49-23c3-4b13-a744-81cbcaf1dfe5"
+                }
+              ],
+              "id": "c51ae0d0-ce22-4d0e-a6de-55def23f2d96"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2000",
+              "confidence": 0.9997616410255432,
+              "start": 116,
+              "end": 120,
+              "id": "1e543fa8-a887-4194-af09-205908e2f442"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "372dc9fc-14de-4bac-a662-8714ef485e2b"
+        },
+        {
+          "text": "Bounni 2004: 105-106, Fig. 66-67",
+          "confidence": 0.9998830556869507,
+          "start": 165,
+          "end": 197,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Bounni",
+              "confidence": 0.9991384744644165,
+              "start": 165,
+              "end": 171,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Bounni",
+                  "confidence": 0.9921476244926453,
+                  "start": 165,
+                  "end": 171,
+                  "id": "9a6ac079-b763-4db1-9243-0cbe03006ecb"
+                }
+              ],
+              "id": "5dd96a1a-ba06-4741-b046-4f20278a6d68"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2004",
+              "confidence": 0.9997434020042419,
+              "start": 172,
+              "end": 176,
+              "id": "42ec0c4b-0362-4cb4-af68-f38610a6d7f2"
+            },
+            {
+              "label": "Pages",
+              "text": "105-106",
+              "confidence": 0.9993550181388855,
+              "start": 178,
+              "end": 185,
+              "id": "5d41e215-dfb1-43b0-921c-a294642c11cc"
+            },
+            {
+              "label": "Pages",
+              "text": "66-67",
+              "confidence": 0.9969223141670227,
+              "start": 192,
+              "end": 197,
+              "id": "d9cac8bd-d5ab-49c8-948d-06107d777a7e"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "feb57b5b-0752-4ebf-b7ac-3a156fbd8c82"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 6,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.4048,
+      "id": "d363624c-9648-4811-a8d2-04e8ea374a68",
+      "page": 98,
+      "bbox": {
+        "x1": 61,
+        "y1": 708,
+        "x2": 523,
+        "y2": 738
+      },
+      "confidence": 0.7475875616073608,
+      "spans": [
+        {
+          "page": 98,
+          "bbox": {
+            "x1": 61,
+            "y1": 708,
+            "x2": 523,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "9 Je remercie la Ny Carlsberg Glyptotek de m'avoir obligeamment fourni la photo de la Fig. 83.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0996,
+      "id": "af76cde5-41ec-432a-a433-225f03354f00",
+      "page": 99,
+      "bbox": {
+        "x1": 59,
+        "y1": 707,
+        "x2": 378,
+        "y2": 737
+      },
+      "confidence": 0.8338688611984253,
+      "spans": [
+        {
+          "page": 99,
+          "bbox": {
+            "x1": 59,
+            "y1": 707,
+            "x2": 378,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "10 Contrairement à Drijvers 1982: 65.",
+      "references": [
+        {
+          "text": "Drijvers 1982: 65",
+          "confidence": 0.9999849796295166,
+          "start": 19,
+          "end": 36,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Drijvers",
+              "confidence": 0.9979937076568604,
+              "start": 19,
+              "end": 27,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Drijvers",
+                  "confidence": 0.991111695766449,
+                  "start": 19,
+                  "end": 27,
+                  "id": "ff1db241-1ab7-49ae-a583-3302d86f46cf"
+                }
+              ],
+              "id": "94544605-1a4b-4165-9947-d27f0f60ddb5"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1982",
+              "confidence": 0.9998015761375427,
+              "start": 28,
+              "end": 32,
+              "id": "1f5f9594-234c-4327-b1b9-8f8afafa2100"
+            },
+            {
+              "label": "Pages",
+              "text": "65",
+              "confidence": 0.9993963241577148,
+              "start": 34,
+              "end": 36,
+              "id": "a731bf8f-17c3-4b9b-8fb2-041e3e28cd7a"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "59833068-f747-437e-b64b-31c5ea4edcbb"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2527,
+      "id": "847b70ac-414d-4426-93c3-1b28a6edb180",
+      "page": 99,
+      "bbox": {
+        "x1": 59,
+        "y1": 707,
+        "x2": 378,
+        "y2": 737
+      },
+      "confidence": 0.8338688611984253,
+      "spans": [
+        {
+          "page": 99,
+          "bbox": {
+            "x1": 59,
+            "y1": 707,
+            "x2": 378,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "\" Par exemple dans la maison dite à péristyle rhodien, Collart et Vicari 1969, II: Pl. LXXXVII, ainsi que dans la Grande Colonnade (inédit).",
+      "references": [
+        {
+          "text": "Collart et Vicari 1969, II: Pl. LXXXVII",
+          "confidence": 0.999957799911499,
+          "start": 55,
+          "end": 94,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Collart",
+              "confidence": 0.9986687898635864,
+              "start": 55,
+              "end": 62,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Collart",
+                  "confidence": 0.995453953742981,
+                  "start": 55,
+                  "end": 62,
+                  "id": "ebc0be02-6ee8-42db-838d-4c0019a75d64"
+                }
+              ],
+              "id": "6dd15f9b-e431-40a3-aaa8-4d96fa1a959c"
+            },
+            {
+              "label": "Author",
+              "text": "Vicari",
+              "confidence": 0.9980992674827576,
+              "start": 66,
+              "end": 72,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Vicari",
+                  "confidence": 0.993523120880127,
+                  "start": 66,
+                  "end": 72,
+                  "id": "4b1ce0a2-36b9-471e-b35b-3646ac273753"
+                }
+              ],
+              "id": "e285ab2c-6e33-4ac6-b179-fef46e709b74"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1969",
+              "confidence": 0.9997715353965759,
+              "start": 73,
+              "end": 77,
+              "id": "a2d03c3b-8f34-4a2c-977d-1e4085d603f2"
+            },
+            {
+              "label": "Volume",
+              "text": "II",
+              "confidence": 0.984758734703064,
+              "start": 79,
+              "end": 81,
+              "id": "aae0cca8-6311-43dc-8d00-fbfd1ccf11a1"
+            },
+            {
+              "label": "Pages",
+              "text": "Pl.",
+              "confidence": 0.7861904501914978,
+              "start": 83,
+              "end": 86,
+              "id": "adf124a8-4862-4a40-9478-ff9afbdc6a55"
+            },
+            {
+              "label": "Pages",
+              "text": "LXXXVII",
+              "confidence": 0.9831544160842896,
+              "start": 87,
+              "end": 94,
+              "id": "a8d39ac8-0adf-4e8f-b2d5-857eecba19a3"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "2f078b5c-4ed0-4951-8106-4f2a0a0f6e61"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 6,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.3044,
+      "id": "ff01e22b-afe5-4282-b3e7-7bee191bb42c",
+      "page": 123,
+      "bbox": {
+        "x1": 60,
+        "y1": 719,
+        "x2": 515,
+        "y2": 739
+      },
+      "confidence": 0.7190223336219788,
+      "spans": [
+        {
+          "page": 123,
+          "bbox": {
+            "x1": 60,
+            "y1": 719,
+            "x2": 515,
+            "y2": 739
+          }
+        }
+      ]
+    },
+    {
+      "text": "12 Seyrig. Amy et Will 1975: 119–120 (demi-coudée babylonienne de 27.25 cm). 43 Collart et Vicari 1969, I: 102–103, 109 (pied de 28.75 cm, module 86.25 cm).",
+      "references": [
+        {
+          "text": "Seyrig",
+          "confidence": 0.9997968077659607,
+          "start": 3,
+          "end": 9,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Seyrig",
+              "confidence": 0.998862624168396,
+              "start": 3,
+              "end": 9,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Seyrig",
+                  "confidence": 0.9923455119132996,
+                  "start": 3,
+                  "end": 9,
+                  "id": "099ea691-51c8-4008-a9cc-c681aaee3d00"
+                }
+              ],
+              "id": "6ee5504a-edcf-4cb1-84fc-5a57f9182764"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "12cbd8c4-6c1c-4319-8a72-8897d442964b"
+        },
+        {
+          "text": "Amy et Will 1975: 119–120",
+          "confidence": 0.9997419714927673,
+          "start": 11,
+          "end": 36,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Amy",
+              "confidence": 0.9967932105064392,
+              "start": 11,
+              "end": 14,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Amy",
+                  "confidence": 0.9894220232963562,
+                  "start": 11,
+                  "end": 14,
+                  "id": "e5e35e7a-b9f7-4e02-babc-80f570aaac79"
+                }
+              ],
+              "id": "8c61f532-29d9-43cd-8fc1-3bc04775732b"
+            },
+            {
+              "label": "Author",
+              "text": "Will",
+              "confidence": 0.96345454454422,
+              "start": 18,
+              "end": 22,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Will",
+                  "confidence": 0.9905017614364624,
+                  "start": 18,
+                  "end": 22,
+                  "id": "05f6816b-ff19-498f-8f07-ec8004bdd316"
+                }
+              ],
+              "id": "52cacd6a-1734-4719-89d0-9bffac8ef820"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1975",
+              "confidence": 0.9997416138648987,
+              "start": 23,
+              "end": 27,
+              "id": "4c5d4426-55d2-4b85-ab47-789822d4f84b"
+            },
+            {
+              "label": "Pages",
+              "text": "119–120",
+              "confidence": 0.9997473359107971,
+              "start": 29,
+              "end": 36,
+              "id": "da17b5d1-630e-4625-b4cb-ac5ee4c3b169"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "5f6eb9f1-b2e0-4e29-9940-3b548740e24e"
+        },
+        {
+          "text": "Collart et Vicari 1969, I: 102–103, 109",
+          "confidence": 0.9998898506164551,
+          "start": 80,
+          "end": 119,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Collart",
+              "confidence": 0.9980612397193909,
+              "start": 80,
+              "end": 87,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Collart",
+                  "confidence": 0.995453953742981,
+                  "start": 80,
+                  "end": 87,
+                  "id": "79091b90-afee-43cb-8b55-0aa9ee888e43"
+                }
+              ],
+              "id": "65dd076c-2f21-46c0-ba9d-9825a799f15d"
+            },
+            {
+              "label": "Author",
+              "text": "Vicari",
+              "confidence": 0.9978564381599426,
+              "start": 91,
+              "end": 97,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Vicari",
+                  "confidence": 0.993523120880127,
+                  "start": 91,
+                  "end": 97,
+                  "id": "a9efaa1b-3b49-4322-91eb-578842e81a45"
+                }
+              ],
+              "id": "a03af496-ce52-4c28-8d7c-0bb458ee1602"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1969",
+              "confidence": 0.9997720122337341,
+              "start": 98,
+              "end": 102,
+              "id": "f1732b15-1e5f-4bea-9a58-54948c37a224"
+            },
+            {
+              "label": "Volume",
+              "text": "I",
+              "confidence": 0.981723427772522,
+              "start": 104,
+              "end": 105,
+              "id": "23787de9-9eb5-4571-9bad-eee37037566e"
+            },
+            {
+              "label": "Pages",
+              "text": "102–103",
+              "confidence": 0.9994545578956604,
+              "start": 107,
+              "end": 114,
+              "id": "ae805720-dc5a-49da-ac0d-381ab64ea12a"
+            },
+            {
+              "label": "Pages",
+              "text": "109",
+              "confidence": 0.9950356483459473,
+              "start": 116,
+              "end": 119,
+              "id": "bd4f6529-9009-4bff-8242-2921a3779e12"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "320f7dc1-6bd0-46c5-80ac-187e48bd5733"
+        }
+      ],
+      "summary": {
+        "ref_count": 3,
+        "total_components": 11,
+        "refs_with_components": 3
+      },
+      "inference_time_seconds": 0.6606,
+      "id": "60388cc5-1789-4ea6-a766-f78e5750ea5a",
+      "page": 143,
+      "bbox": {
+        "x1": 59,
+        "y1": 684,
+        "x2": 327,
+        "y2": 737
+      },
+      "confidence": 0.9196662902832031,
+      "spans": [
+        {
+          "page": 143,
+          "bbox": {
+            "x1": 59,
+            "y1": 684,
+            "x2": 327,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "14 Bounni 2004: 35 (env. 28 cm).",
+      "references": [
+        {
+          "text": "Bounni 2004: 35",
+          "confidence": 0.9999382495880127,
+          "start": 3,
+          "end": 18,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Bounni",
+              "confidence": 0.9981098175048828,
+              "start": 3,
+              "end": 9,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Bounni",
+                  "confidence": 0.9921476244926453,
+                  "start": 3,
+                  "end": 9,
+                  "id": "8384ecba-5db1-4c37-9db1-2d2cf9a8bb15"
+                }
+              ],
+              "id": "a3e12d5a-44b2-470e-910f-6042c331b5b4"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2004",
+              "confidence": 0.9997556805610657,
+              "start": 10,
+              "end": 14,
+              "id": "5491b772-710a-47c1-9fa0-7a92477fa728"
+            },
+            {
+              "label": "Pages",
+              "text": "35",
+              "confidence": 0.9993906021118164,
+              "start": 16,
+              "end": 18,
+              "id": "a63a90ef-5641-49db-9ee2-b1a080ea5d07"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "f7abdd38-2468-41da-97e6-65a3a3fd626b"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2517,
+      "id": "f8ae11bb-c3f5-4d2d-afe3-703ecd9f2f56",
+      "page": 143,
+      "bbox": {
+        "x1": 59,
+        "y1": 684,
+        "x2": 327,
+        "y2": 737
+      },
+      "confidence": 0.9196662902832031,
+      "spans": [
+        {
+          "page": 143,
+          "bbox": {
+            "x1": 59,
+            "y1": 684,
+            "x2": 327,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "15 Gawlikowski 1984: 51–55 (29,7 cm).",
+      "references": [
+        {
+          "text": "Gawlikowski 1984: 51–55",
+          "confidence": 0.9999579191207886,
+          "start": 3,
+          "end": 26,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gawlikowski",
+              "confidence": 0.9981313347816467,
+              "start": 3,
+              "end": 14,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gawlikowski",
+                  "confidence": 0.9944930076599121,
+                  "start": 3,
+                  "end": 14,
+                  "id": "37dfcb8c-d7be-4356-9bc1-42e0fff4f172"
+                }
+              ],
+              "id": "24c4e055-ac9c-492d-a8c5-1217c60f9589"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1984",
+              "confidence": 0.9997467398643494,
+              "start": 15,
+              "end": 19,
+              "id": "b3695610-b787-47da-ba7c-86093c895712"
+            },
+            {
+              "label": "Pages",
+              "text": "51–55",
+              "confidence": 0.9997759461402893,
+              "start": 21,
+              "end": 26,
+              "id": "1e928fd4-1e8f-4726-8bdc-f7d0ff2f3d65"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "2b4ff8a3-319a-4285-91d2-9a6692199d76"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2529,
+      "id": "32f9da22-42ac-475b-9857-8d8b80ed4e74",
+      "page": 143,
+      "bbox": {
+        "x1": 59,
+        "y1": 684,
+        "x2": 327,
+        "y2": 737
+      },
+      "confidence": 0.9196662902832031,
+      "spans": [
+        {
+          "page": 143,
+          "bbox": {
+            "x1": 59,
+            "y1": 684,
+            "x2": 327,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "19 Ainsi, à comparer P1. XIII et tableau p. 105, le dé de colonne est compté deux fois (avec le socle et avec la base), le fût a un demi-pied de plus sur le dessin que dans le tableau, mais un pied de moins que sur la cote correspondante du dessin...",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0991,
+      "id": "45538602-d518-4cca-a7d7-1f1ecd702cf2",
+      "page": 153,
+      "bbox": {
+        "x1": 61,
+        "y1": 708,
+        "x2": 517,
+        "y2": 738
+      },
+      "confidence": 0.7968612909317017,
+      "spans": [
+        {
+          "page": 153,
+          "bbox": {
+            "x1": 61,
+            "y1": 708,
+            "x2": 517,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "47 Pour Bel. voir note 105; pour Baalshamîn, Dunant 1971: No 31, p. 43, et IGLS XVII/ 1, 154 (302 après J.-C.); pour Arşû, As‘ad et Gawlikowski 1986/87: 167, mais voir IGLS XVII/1, 81, pour une date plus haute.",
+      "references": [
+        {
+          "text": "Baalshamîn, Dunant 1971: No 31, p. 43",
+          "confidence": 0.9998689889907837,
+          "start": 33,
+          "end": 70,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Baalshamîn",
+              "confidence": 0.998860239982605,
+              "start": 33,
+              "end": 43,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Baalshamîn",
+                  "confidence": 0.9934110045433044,
+                  "start": 33,
+                  "end": 43,
+                  "id": "e8660e1d-0643-4a55-9736-872d855a5430"
+                }
+              ],
+              "id": "8b787773-de97-4ce9-b857-3eae317188d4"
+            },
+            {
+              "label": "Author",
+              "text": "Dunant",
+              "confidence": 0.9981203675270081,
+              "start": 45,
+              "end": 51,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Dunant",
+                  "confidence": 0.9917623996734619,
+                  "start": 45,
+                  "end": 51,
+                  "id": "b7e52333-1934-4052-8456-d5f5303c20ae"
+                }
+              ],
+              "id": "37520a6f-0d9c-49a0-b8c5-22abb19308f0"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1971",
+              "confidence": 0.9998218417167664,
+              "start": 52,
+              "end": 56,
+              "id": "2708b920-e550-45fa-b8a1-ba4b9e445fab"
+            },
+            {
+              "label": "Issue",
+              "text": "31,",
+              "confidence": 0.9655705094337463,
+              "start": 61,
+              "end": 64,
+              "id": "e2721e04-c9b2-4bca-991e-cdbca76152bd"
+            },
+            {
+              "label": "Pages",
+              "text": "43",
+              "confidence": 0.9993460774421692,
+              "start": 68,
+              "end": 70,
+              "id": "9ed93e9a-c584-4a2e-84fc-057da948d2fa"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "33caf7a9-c101-4902-8a67-e13c00e013a2"
+        },
+        {
+          "text": "As‘ad et Gawlikowski 1986/87: 167",
+          "confidence": 0.999675989151001,
+          "start": 123,
+          "end": 156,
+          "components": [
+            {
+              "label": "Author",
+              "text": "As‘ad",
+              "confidence": 0.9963397979736328,
+              "start": 123,
+              "end": 128,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "As‘ad",
+                  "confidence": 0.9895316362380981,
+                  "start": 123,
+                  "end": 128,
+                  "id": "81899b44-e9be-488a-b71d-5ed630ced16d"
+                }
+              ],
+              "id": "d2ecbb94-ab78-4edd-b33e-740be6a27518"
+            },
+            {
+              "label": "Author",
+              "text": "Gawlikowski",
+              "confidence": 0.99856036901474,
+              "start": 132,
+              "end": 143,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gawlikowski",
+                  "confidence": 0.9944930076599121,
+                  "start": 132,
+                  "end": 143,
+                  "id": "858bee79-cc84-42db-9dfa-52d4b67f5893"
+                }
+              ],
+              "id": "6b866a8c-9f5f-4c26-a0ef-ff2a41db19bf"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1986/87",
+              "confidence": 0.9996883869171143,
+              "start": 144,
+              "end": 151,
+              "id": "cc1da34b-8b4c-47c9-87d5-247c4186c27c"
+            },
+            {
+              "label": "Pages",
+              "text": "167",
+              "confidence": 0.9994749426841736,
+              "start": 153,
+              "end": 156,
+              "id": "2aa2e531-ce91-4c40-9864-e643b7c4e219"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "758a2960-9a17-4acf-a5dc-b702ff9d884c"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 9,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.5089,
+      "id": "406012e8-f3e4-423f-9750-e9ad62fdc979",
+      "page": 156,
+      "bbox": {
+        "x1": 67,
+        "y1": 707,
+        "x2": 519,
+        "y2": 738
+      },
+      "confidence": 0.8028022050857544,
+      "spans": [
+        {
+          "page": 156,
+          "bbox": {
+            "x1": 67,
+            "y1": 707,
+            "x2": 519,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "19 Cette conclusion ne s’est pas imposée à nous tout de suite. Je l’ai formulée seulement dans Gawlikowski 1996; voir 2008a. Par conséquent, la statue était longtemps considérée comme faisant partie du temple du 2e siècle.",
+      "references": [
+        {
+          "text": "Gawlikowski 1996",
+          "confidence": 0.9985703229904175,
+          "start": 95,
+          "end": 111,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gawlikowski",
+              "confidence": 0.9980378746986389,
+              "start": 95,
+              "end": 106,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gawlikowski",
+                  "confidence": 0.9944930076599121,
+                  "start": 95,
+                  "end": 106,
+                  "id": "a7257775-9f25-43c2-b7db-d15f81731806"
+                }
+              ],
+              "id": "9317cb07-d488-43f6-8ecd-226f9ab62955"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1996",
+              "confidence": 0.9995984435081482,
+              "start": 107,
+              "end": 111,
+              "id": "7a4fd779-a932-4764-8578-cb5dc25e6c9c"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "e4a31929-9086-4b81-b6e7-9a84a6603589"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2518,
+      "id": "a57d8af8-d788-48be-a0da-5f67dfda2b16",
+      "page": 165,
+      "bbox": {
+        "x1": 59,
+        "y1": 707,
+        "x2": 516,
+        "y2": 738
+      },
+      "confidence": 0.812567949295044,
+      "spans": [
+        {
+          "page": 165,
+          "bbox": {
+            "x1": 59,
+            "y1": 707,
+            "x2": 516,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "Fig. 157. Perspective cavalière du Camp de Dioclétien avec la ruine du sanctuaire d’Allat et la maison installée sur le téménos",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0991,
+      "id": "c6122cf5-7fe3-4a03-afdc-b5d5abef9765",
+      "page": 179,
+      "bbox": {
+        "x1": 57,
+        "y1": 706,
+        "x2": 489,
+        "y2": 738
+      },
+      "confidence": 0.50705885887146,
+      "spans": [
+        {
+          "page": 179,
+          "bbox": {
+            "x1": 57,
+            "y1": 706,
+            "x2": 489,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "19 Ces monnaies ont dû rester longtemps en circulation, car elles ont été massivement imitées à l’époque omeyyade avant la réforme du Calife Abdel Malik. Voir Morisson 1992.",
+      "references": [
+        {
+          "text": "Morisson 1992.",
+          "confidence": 0.9998714923858643,
+          "start": 159,
+          "end": 173,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Morisson",
+              "confidence": 0.9979580640792847,
+              "start": 159,
+              "end": 167,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Morisson",
+                  "confidence": 0.994017481803894,
+                  "start": 159,
+                  "end": 167,
+                  "id": "7eed14df-bc09-41ba-8e0f-8885b87ab629"
+                }
+              ],
+              "id": "bf729b32-8fa2-4fd6-8d1e-b684d6dccf2c"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1992.",
+              "confidence": 0.9996445178985596,
+              "start": 168,
+              "end": 173,
+              "id": "7321b381-8f54-4620-9141-d3910e039da9"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "579a1a4b-da2c-4ccd-9ab1-2c007767e8a6"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2521,
+      "id": "cfd27da0-e8fb-4926-8e15-460f5c18f096",
+      "page": 190,
+      "bbox": {
+        "x1": 66,
+        "y1": 708,
+        "x2": 518,
+        "y2": 738
+      },
+      "confidence": 0.804977297782898,
+      "spans": [
+        {
+          "page": 190,
+          "bbox": {
+            "x1": 66,
+            "y1": 708,
+            "x2": 518,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "20 Autant les dieux masculins sont souvent attestés, les deux déesses ne sont expressément associées à Bel et à Baalshamîn que dans notre inscription 35, Le nom de Belti apparaît aussi sur deux tessères, avec celui de Bel, RTP 128-129.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0993,
+      "id": "02990492-360d-4c82-82f3-df46e4bd3beb",
+      "page": 193,
+      "bbox": {
+        "x1": 60,
+        "y1": 708,
+        "x2": 515,
+        "y2": 738
+      },
+      "confidence": 0.791721522808075,
+      "spans": [
+        {
+          "page": 193,
+          "bbox": {
+            "x1": 60,
+            "y1": 708,
+            "x2": 515,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "21 Voir Gawlikowski 1972: 90, mais Cantineau y voit une “corbeille d’argent” placée devant le dieu.",
+      "references": [
+        {
+          "text": "Gawlikowski 1972: 90",
+          "confidence": 0.999971866607666,
+          "start": 8,
+          "end": 28,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gawlikowski",
+              "confidence": 0.9979538917541504,
+              "start": 8,
+              "end": 19,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gawlikowski",
+                  "confidence": 0.9944930076599121,
+                  "start": 8,
+                  "end": 19,
+                  "id": "86350447-629c-45da-88ff-fa5e7de803e9"
+                }
+              ],
+              "id": "3f1cd19b-1cb1-49e5-af06-244b72ee21e0"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1972",
+              "confidence": 0.999790608882904,
+              "start": 20,
+              "end": 24,
+              "id": "1786cac8-d0c4-4290-bf18-349848c5abb1"
+            },
+            {
+              "label": "Pages",
+              "text": "90",
+              "confidence": 0.9995493292808533,
+              "start": 26,
+              "end": 28,
+              "id": "6989d5ff-b73c-44e8-83d2-32dccb398fb3"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "93ecee36-4a22-4b7a-b23b-4d60229a29e0"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2488,
+      "id": "917bd905-e477-4a17-b806-2df2386c16b9",
+      "page": 194,
+      "bbox": {
+        "x1": 66,
+        "y1": 684,
+        "x2": 518,
+        "y2": 737
+      },
+      "confidence": 0.9128692150115967,
+      "spans": [
+        {
+          "page": 194,
+          "bbox": {
+            "x1": 66,
+            "y1": 684,
+            "x2": 518,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "22 Mais cf. IGLS XVII/1, 81.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0982,
+      "id": "55a77d3e-f3e0-46e0-b2eb-ac5534380013",
+      "page": 194,
+      "bbox": {
+        "x1": 66,
+        "y1": 684,
+        "x2": 518,
+        "y2": 737
+      },
+      "confidence": 0.9128692150115967,
+      "spans": [
+        {
+          "page": 194,
+          "bbox": {
+            "x1": 66,
+            "y1": 684,
+            "x2": 518,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "23 La vocalisation, inspirée par l'arabe classique, est incertaine.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0987,
+      "id": "7bd3a5e8-5b3c-4b2d-bb95-ea1c72e89739",
+      "page": 194,
+      "bbox": {
+        "x1": 66,
+        "y1": 684,
+        "x2": 518,
+        "y2": 737
+      },
+      "confidence": 0.9128692150115967,
+      "spans": [
+        {
+          "page": 194,
+          "bbox": {
+            "x1": 66,
+            "y1": 684,
+            "x2": 518,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "24 II n’y a pas eu d’autre corégence avant la Tétrarchie et après le règne de Valérien-Gallien, sinon le bref épisode des Macriens (260–261).",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.099,
+      "id": "8b70ba18-6696-489b-82a5-5e037827b653",
+      "page": 194,
+      "bbox": {
+        "x1": 66,
+        "y1": 684,
+        "x2": 518,
+        "y2": 737
+      },
+      "confidence": 0.9128692150115967,
+      "spans": [
+        {
+          "page": 194,
+          "bbox": {
+            "x1": 66,
+            "y1": 684,
+            "x2": 518,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "25 La thèse de Garbini 1998 sur une colonie phénicienne à Palmyre me paraît excessive.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0988,
+      "id": "8d352f74-0c9c-45a2-890f-748d0f585f5e",
+      "page": 196,
+      "bbox": {
+        "x1": 67,
+        "y1": 719,
+        "x2": 356,
+        "y2": 737
+      },
+      "confidence": 0.6811295747756958,
+      "spans": [
+        {
+          "page": 196,
+          "bbox": {
+            "x1": 67,
+            "y1": 719,
+            "x2": 356,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "26 Michałowski 1964: 11–26, plan I (A, Ostrasz); Michałowski 1966: 10–14, plan I (A. Ostrasz); Michałowski 1966: 10–14, plan I (M. Niepokólczycki).",
+      "references": [
+        {
+          "text": "Michałowski 1964: 11–26",
+          "confidence": 0.9970404505729675,
+          "start": 3,
+          "end": 26,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Michałowski",
+              "confidence": 0.9957706332206726,
+              "start": 3,
+              "end": 14,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Michałowski",
+                  "confidence": 0.9950399994850159,
+                  "start": 3,
+                  "end": 14,
+                  "id": "bb899e8b-b0b7-4d73-8e72-6f94ad559d2f"
+                }
+              ],
+              "id": "9edbb821-162c-4fc6-9b81-ee07b72b9bf8"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1964",
+              "confidence": 0.9997522234916687,
+              "start": 15,
+              "end": 19,
+              "id": "521bc57b-d2f6-4e69-89d0-302d34fe24c6"
+            },
+            {
+              "label": "Pages",
+              "text": "11–26",
+              "confidence": 0.999786913394928,
+              "start": 21,
+              "end": 26,
+              "id": "92f4ae32-6521-4e93-b566-b824e82d6aac"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "7c16066c-31d6-4984-a520-c58e62c752f4"
+        },
+        {
+          "text": "owski 1966: 10",
+          "confidence": 0.9364340305328369,
+          "start": 55,
+          "end": 69,
+          "components": [
+            {
+              "label": "Author",
+              "text": "owski",
+              "confidence": 0.9913329482078552,
+              "start": 55,
+              "end": 60,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "owski",
+                  "confidence": 0.9786834716796875,
+                  "start": 55,
+                  "end": 60,
+                  "id": "fdc75087-3125-47cb-94b1-a37ef9f646e7"
+                }
+              ],
+              "id": "3ad522ba-0440-4e34-8bdd-e960db8a3f55"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1966",
+              "confidence": 0.9996745586395264,
+              "start": 61,
+              "end": 65,
+              "id": "304a8ba3-3848-4a72-9479-1889dae584e9"
+            },
+            {
+              "label": "Pages",
+              "text": "10",
+              "confidence": 0.9981354475021362,
+              "start": 67,
+              "end": 69,
+              "id": "225d00dd-12f1-4f04-b44a-dd483596c389"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "50406e0b-b40e-49be-b9ba-aa2e924f2048"
+        },
+        {
+          "text": "owski 1966",
+          "confidence": 0.8616339564323425,
+          "start": 101,
+          "end": 111,
+          "components": [
+            {
+              "label": "Author",
+              "text": "owski",
+              "confidence": 0.9909919500350952,
+              "start": 101,
+              "end": 106,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "owski",
+                  "confidence": 0.9786834716796875,
+                  "start": 101,
+                  "end": 106,
+                  "id": "1f5ff5c9-1de2-40db-ad96-89e0eaf447d2"
+                }
+              ],
+              "id": "c2f19ee3-f09f-40ba-9a75-d6d0b5ea9a09"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1966",
+              "confidence": 0.9995495676994324,
+              "start": 107,
+              "end": 111,
+              "id": "01aa767f-f24c-450f-945e-312b4f69adb7"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "b06d05b5-971e-42b5-b920-f4e6d6b6e5aa"
+        }
+      ],
+      "summary": {
+        "ref_count": 3,
+        "total_components": 8,
+        "refs_with_components": 3
+      },
+      "inference_time_seconds": 0.5457,
+      "id": "4f6df9e7-9415-4c86-a1d1-bdde0c96eda2",
+      "page": 197,
+      "bbox": {
+        "x1": 60,
+        "y1": 707,
+        "x2": 516,
+        "y2": 738
+      },
+      "confidence": 0.8075475096702576,
+      "spans": [
+        {
+          "page": 197,
+          "bbox": {
+            "x1": 60,
+            "y1": 707,
+            "x2": 516,
+            "y2": 738
+          }
+        }
+      ]
+    },
+    {
+      "text": "20 Pour les parallèles, voir Gawlikowski 1996. Voir aussi une statue acéphale à l’Ashmolean Museum d’Oxford (AN1891,732), provenant de Salamis de Chypre. 29 Thompson 1976: 108, 201, Fig. 104, voir s.v. Athéna 244, LIMC II: 980. Reconnu comme l’original de la copie de Palmyre déjà par Prag 1984: 182-183. Maintenant Stewart 2016: 588, 616-619.",
+      "references": [
+        {
+          "text": "Gawlikowski 1996.",
+          "confidence": 0.999483585357666,
+          "start": 29,
+          "end": 46,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gawlikowski",
+              "confidence": 0.998136043548584,
+              "start": 29,
+              "end": 40,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gawlikowski",
+                  "confidence": 0.9944930076599121,
+                  "start": 29,
+                  "end": 40,
+                  "id": "2f0f6c97-91f4-4240-81f0-450476264351"
+                }
+              ],
+              "id": "16961e7d-1da6-4dcd-92a4-649f77715028"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1996.",
+              "confidence": 0.9997091889381409,
+              "start": 41,
+              "end": 46,
+              "id": "61ce1791-16c0-4db5-8672-9e0858ec9481"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "a7713928-5a87-483c-af5b-d58187d16c2b"
+        },
+        {
+          "text": "Thompson 1976: 108, 201",
+          "confidence": 0.9996064305305481,
+          "start": 157,
+          "end": 180,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Thompson",
+              "confidence": 0.9981321692466736,
+              "start": 157,
+              "end": 165,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Thompson",
+                  "confidence": 0.9953184723854065,
+                  "start": 157,
+                  "end": 165,
+                  "id": "c0315903-9311-405e-b3b6-cb9732998871"
+                }
+              ],
+              "id": "ea0bbb4a-464b-4941-b399-20630f44c19e"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1976",
+              "confidence": 0.9997676014900208,
+              "start": 166,
+              "end": 170,
+              "id": "6a223f97-c678-475b-a018-d629283083a6"
+            },
+            {
+              "label": "Pages",
+              "text": "108",
+              "confidence": 0.9989883303642273,
+              "start": 172,
+              "end": 175,
+              "id": "5097935a-c947-4afa-ae9b-64dc82b9d1f3"
+            },
+            {
+              "label": "Pages",
+              "text": "201",
+              "confidence": 0.9899260997772217,
+              "start": 177,
+              "end": 180,
+              "id": "d5864e8c-9d29-49f5-b35f-6bdd4b3926f2"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "bfd7de9b-0d70-4644-adae-fb1a12fed3e3"
+        },
+        {
+          "text": "Prag 1984: 182-183",
+          "confidence": 0.9987831711769104,
+          "start": 285,
+          "end": 303,
+          "components": [
+            {
+              "label": "PublicationYear",
+              "text": "1984",
+              "confidence": 0.9997965693473816,
+              "start": 290,
+              "end": 294,
+              "id": "8af6069d-af17-4bc8-87ce-4cbcaa981641"
+            },
+            {
+              "label": "Pages",
+              "text": "182-183",
+              "confidence": 0.9996434450149536,
+              "start": 296,
+              "end": 303,
+              "id": "c8ecd044-707f-4012-8345-1ef67c84861f"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "26dca7ed-bebf-4b8b-a4e4-fbba8dbe015f"
+        },
+        {
+          "text": "Stewart 2016: 588, 616-619",
+          "confidence": 0.999603807926178,
+          "start": 316,
+          "end": 342,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Stewart",
+              "confidence": 0.9981874823570251,
+              "start": 316,
+              "end": 323,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Stewart",
+                  "confidence": 0.9954782128334045,
+                  "start": 316,
+                  "end": 323,
+                  "id": "9742d422-f4b6-45d8-8fff-01f83e725b11"
+                }
+              ],
+              "id": "694d416f-1584-47aa-8fff-ebeca1dc6c24"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2016",
+              "confidence": 0.9998120665550232,
+              "start": 324,
+              "end": 328,
+              "id": "8bd9ce87-e3c7-40dd-94b1-ed272609c7d1"
+            },
+            {
+              "label": "Pages",
+              "text": "588",
+              "confidence": 0.9987736344337463,
+              "start": 330,
+              "end": 333,
+              "id": "a5dc9094-ea88-477e-938b-96fa9dd08287"
+            },
+            {
+              "label": "Pages",
+              "text": "616-619",
+              "confidence": 0.9995618462562561,
+              "start": 335,
+              "end": 342,
+              "id": "60ac0d29-2afe-48f4-909c-9a18ab537225"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "3ea5a613-d06e-4e44-a47e-e4999edc7a1e"
+        }
+      ],
+      "summary": {
+        "ref_count": 4,
+        "total_components": 12,
+        "refs_with_components": 4
+      },
+      "inference_time_seconds": 0.6446,
+      "id": "32fa09a0-49a9-4f28-ab9d-a4dc37567d1a",
+      "page": 222,
+      "bbox": {
+        "x1": 65,
+        "y1": 684,
+        "x2": 521,
+        "y2": 737
+      },
+      "confidence": 0.9158375859260559,
+      "spans": [
+        {
+          "page": 222,
+          "bbox": {
+            "x1": 65,
+            "y1": 684,
+            "x2": 521,
+            "y2": 737
+          }
+        }
+      ]
+    },
+    {
+      "text": "3º La littérature sur le type Giustiniani dans Gawlikowski 1983c: 92.",
+      "references": [
+        {
+          "text": "Gawlikowski 1983c: 92",
+          "confidence": 0.9999701976776123,
+          "start": 47,
+          "end": 68,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gawlikowski",
+              "confidence": 0.9980440139770508,
+              "start": 47,
+              "end": 58,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gawlikowski",
+                  "confidence": 0.9944930076599121,
+                  "start": 47,
+                  "end": 58,
+                  "id": "9671a975-8fee-41a1-9ab0-f589f1ad8275"
+                }
+              ],
+              "id": "15d0b9cb-2186-410e-9a48-6457c6987357"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1983",
+              "confidence": 0.9994993209838867,
+              "start": 59,
+              "end": 63,
+              "id": "4f097b7a-513c-4342-8041-f08d1addc832"
+            },
+            {
+              "label": "PublicationYearSuffix",
+              "text": "c",
+              "confidence": 0.9550410509109497,
+              "start": 63,
+              "end": 64,
+              "id": "2c73d1d5-2b7e-4402-b394-6493e546ca6c"
+            },
+            {
+              "label": "Pages",
+              "text": "92",
+              "confidence": 0.9993215799331665,
+              "start": 66,
+              "end": 68,
+              "id": "76bcfce7-629a-4fd0-96a7-783cc90f9ef0"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "11cb62f4-49ca-44d7-9d41-4b3d630f863e"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2473,
+      "id": "b5978539-b7ac-4c24-b0eb-ccaf6af58ff1",
+      "page": 224,
+      "bbox": {
+        "x1": 66,
+        "y1": 732,
+        "x2": 302,
+        "y2": 749
+      },
+      "confidence": 0.5630043148994446,
+      "spans": [
+        {
+          "page": 224,
+          "bbox": {
+            "x1": 66,
+            "y1": 732,
+            "x2": 302,
+            "y2": 749
+          }
+        }
+      ]
+    },
+    {
+      "text": "3} La description dans Krzyżanowska qui donne 1986 comme date de la trouvaille se rapporte par erreur à une autre momaie, mais l'illustration représente bien celle-ci.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0983,
+      "id": "350c6b7a-9ed8-4a12-b6c5-fc9152c2755f",
+      "page": 276,
+      "bbox": {
+        "x1": 65,
+        "y1": 708,
+        "x2": 521,
+        "y2": 738
+      },
+      "confidence": 0.8022998571395874,
+      "spans": [
+        {
+          "page": 276,
+          "bbox": {
+            "x1": 65,
+            "y1": 708,
+            "x2": 521,
+            "y2": 738
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "input_file": "gawlikowski-2018.pdf",
+    "total_footnotes_processed": 29,
+    "total_references_detected": 31,
+    "total_components_extracted": 93,
+    "references_with_components": 31,
+    "footnotes_with_inference": 0,
+    "total_inferred_components": 0,
+    "citation_type_distribution": {
+      "normal": 31,
+      "ibidem": 0,
+      "opus_citatum": 0
+    },
+    "references_split_multi_work": 0,
+    "processing_date": "2026-12-08T18:50:34.210105",
+    "processing_time_seconds": 69.85,
+    "od_inference_time_seconds": 6.6249,
+    "ocr_inference_time_seconds": 34.885,
+    "models_used": [
+      "YOLOv8",
+      "Enhanced_NER_Reference_BERT",
+      "Enhanced_NER_Component_BERT"
+    ],
+    "debug_mode": false,
+    "structure": "enhanced_hierarchical_references_with_citation_type_classification_and_author_matching",
+    "version": "2.0",
+    "success_rates": {
+      "footnote_detection": "29 footnotes",
+      "reference_detection": "31 references",
+      "component_extraction": "93 components",
+      "component_coverage": "31/31 (100.0%)",
+      "enhanced_processing": "0 ibidem + 0 opus citatum with 0 inferred components"
+    }
+  }
+}
