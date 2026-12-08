@@ -1,0 +1,4172 @@
+{
+  "results": [
+    {
+      "text": "1 Freidson, E. The Profession of medicine: A Study of the Sociology of Applied Knowledge New York, Dodd, Mead & Company, 1973, p. 13.",
+      "references": [
+        {
+          "text": "Freidson, E. The Profession of medicine: A Study of the Sociology of Applied Knowledge New York, Dodd, Mead & Company, 1973, p. 13.",
+          "confidence": 0.999996542930603,
+          "start": 2,
+          "end": 133,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Freidson, E.",
+              "confidence": 0.9995372295379639,
+              "start": 2,
+              "end": 14,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Freidson",
+                  "confidence": 0.9949681162834167,
+                  "start": 2,
+                  "end": 10,
+                  "id": "171844c1-1ebc-451f-8a94-1c01626a0764"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "E.",
+                  "confidence": 0.9982585310935974,
+                  "start": 12,
+                  "end": 14,
+                  "id": "e20da570-9ea2-4706-8d00-05897d39e33a"
+                }
+              ],
+              "id": "88cdb5ca-4d4e-4dba-b8ba-9e7e989f8652"
+            },
+            {
+              "label": "Title",
+              "text": "The Profession of medicine: A Study of the Sociology of Applied Knowledge",
+              "confidence": 0.9995941519737244,
+              "start": 15,
+              "end": 88,
+              "id": "73bed8bf-7296-4d92-8780-910c42acb1c4"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "New York",
+              "confidence": 0.9972374439239502,
+              "start": 89,
+              "end": 97,
+              "id": "d5c7bd7f-1a44-4344-b1b3-a73872bbbdeb"
+            },
+            {
+              "label": "Publisher",
+              "text": "Dodd, Mead & Company",
+              "confidence": 0.9996123909950256,
+              "start": 99,
+              "end": 119,
+              "id": "c82bff65-0da3-4368-88b4-6e758507ce28"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1973",
+              "confidence": 0.9996932744979858,
+              "start": 121,
+              "end": 125,
+              "id": "9342278f-a788-41bb-acf1-8e7c18c5de5e"
+            },
+            {
+              "label": "Pages",
+              "text": "13.",
+              "confidence": 0.998857855796814,
+              "start": 130,
+              "end": 133,
+              "id": "5fa03691-4d23-4547-bf68-55f001bc488a"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "bddf0aa8-c2d5-4df0-9605-1764772ba63c"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 6,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2465,
+      "id": "a55cfe42-4a69-4bec-988a-4c8c96d75dff",
+      "page": 1,
+      "bbox": {
+        "x1": 73,
+        "y1": 768,
+        "x2": 560,
+        "y2": 807
+      },
+      "confidence": 0.8818760514259338,
+      "spans": [
+        {
+          "page": 1,
+          "bbox": {
+            "x1": 73,
+            "y1": 768,
+            "x2": 560,
+            "y2": 807
+          }
+        }
+      ]
+    },
+    {
+      "text": "2 Utilizei livremente as seguintes fontes sobre o desenvolvimento da medicina na Inglaterra: Berlant, J. L. , Profession and Monopoly: A Study of Medicine in the United States and Great Britain. Berkeley, The University of California Press, 1975; Jewson, N. D., \"Medical knowledge and the patronage system in 18th century England\". Sociology, 8, 3, Sept. 1974, 369-385; Sadler, J. \"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\". In: Wolfgang Kronh, Edwin T. L. Jr. e Peter W. (eds.). The Dynamics of Science and Technology. Dordrecht, D. Reidel Publisching Co., 1878, 177-215; Underhill, P. \"Alternative views of science in intra-professional conflict: general practitioners and the medical and surgical elite, 1815-58\". The Journal of Historical Sociology, 5, 3, Sept. 1992, 322-350; Holloway, S. W. F. , \"Medical Education in England, 1830-1858\". History, 49, 1964, 299-324.",
+      "references": [
+        {
+          "text": "Berlant, J. L. , Profession and Monopoly: A Study of Medicine in the United States and Great Britain. Berkeley, The University of California Press, 1975",
+          "confidence": 0.9999963045120239,
+          "start": 93,
+          "end": 245,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Berlant, J. L.",
+              "confidence": 0.9995902180671692,
+              "start": 93,
+              "end": 107,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9946876764297485,
+                  "start": 93,
+                  "end": 100,
+                  "id": "a823d0f6-ae6d-4f27-8b31-46e647e8d317"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "J. L.",
+                  "confidence": 0.9983071088790894,
+                  "start": 102,
+                  "end": 107,
+                  "id": "236f19a1-9e87-4c21-b456-9c72de8a404c"
+                }
+              ],
+              "id": "346b25c9-5d11-4fbf-840e-19457e173f1c"
+            },
+            {
+              "label": "Title",
+              "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+              "confidence": 0.9997658133506775,
+              "start": 110,
+              "end": 193,
+              "id": "d151b6eb-3202-40d8-ab66-54b36a62d03f"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Berkeley",
+              "confidence": 0.9983934760093689,
+              "start": 195,
+              "end": 203,
+              "id": "b52eed40-7d05-4e54-8aa8-7553c781550a"
+            },
+            {
+              "label": "Publisher",
+              "text": "The University of California Press",
+              "confidence": 0.999674916267395,
+              "start": 205,
+              "end": 239,
+              "id": "ce31c7bd-34c5-4a0f-8417-6433e14c020c"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1975",
+              "confidence": 0.9995102882385254,
+              "start": 241,
+              "end": 245,
+              "id": "5f89a2c8-b7c8-430b-b3b9-c99e6507413d"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "6f4fc6a6-39c8-400b-9f11-a71958a9db9d"
+        },
+        {
+          "text": "Jewson, N. D., \"Medical knowledge and the patronage system in 18th century England\". Sociology, 8, 3, Sept. 1974, 369-385",
+          "confidence": 0.999993085861206,
+          "start": 247,
+          "end": 368,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Jewson, N. D.",
+              "confidence": 0.9995328187942505,
+              "start": 247,
+              "end": 260,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Jewson",
+                  "confidence": 0.9946436882019043,
+                  "start": 247,
+                  "end": 253,
+                  "id": "554bc9c7-6332-4316-842a-fa7f627c0bdd"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "N. D.",
+                  "confidence": 0.9977654218673706,
+                  "start": 255,
+                  "end": 260,
+                  "id": "a9fe06a9-6d15-47c9-84b2-e6c25544ef2a"
+                }
+              ],
+              "id": "9e07494d-0575-42af-b6a6-86c925454da5"
+            },
+            {
+              "label": "Title",
+              "text": "\"Medical knowledge and the patronage system in 18th century England\".",
+              "confidence": 0.9998824596405029,
+              "start": 262,
+              "end": 331,
+              "id": "2aaae7f8-79f5-4b7c-8cb0-e911df2f6563"
+            },
+            {
+              "label": "Journal",
+              "text": "Sociology",
+              "confidence": 0.9942130446434021,
+              "start": 332,
+              "end": 341,
+              "id": "397ce4cb-21f0-47b9-a067-df9ac3a9c7db"
+            },
+            {
+              "label": "Volume",
+              "text": "8",
+              "confidence": 0.9973245859146118,
+              "start": 343,
+              "end": 344,
+              "id": "c6d9195e-ff30-40e0-a15f-5889d8793e5f"
+            },
+            {
+              "label": "Issue",
+              "text": "3",
+              "confidence": 0.9546818733215332,
+              "start": 346,
+              "end": 347,
+              "id": "841aed05-556e-4108-816a-9718b76e55dd"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1974",
+              "confidence": 0.9995310306549072,
+              "start": 355,
+              "end": 359,
+              "id": "467dc8ab-8f61-452d-9d38-78d96f5fdb1e"
+            },
+            {
+              "label": "Pages",
+              "text": "369-385",
+              "confidence": 0.9997525811195374,
+              "start": 361,
+              "end": 368,
+              "id": "d46e5693-294e-4bdb-9953-f55c05206b27"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "69efc0cd-745f-4baf-bc77-f9aa62dcb509"
+        },
+        {
+          "text": "Sadler, J. \"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\".",
+          "confidence": 0.9999915361404419,
+          "start": 370,
+          "end": 529,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Sadler, J.",
+              "confidence": 0.9995790123939514,
+              "start": 370,
+              "end": 380,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Sadler",
+                  "confidence": 0.9962775111198425,
+                  "start": 370,
+                  "end": 376,
+                  "id": "b2a16e4f-9248-43ac-982f-033b74a511e3"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "J.",
+                  "confidence": 0.9981290698051453,
+                  "start": 378,
+                  "end": 380,
+                  "id": "a41307c8-1095-4fed-83e5-821400c8fc40"
+                }
+              ],
+              "id": "cb9e6511-faa2-4cc7-8c7f-d7f8960f26c7"
+            },
+            {
+              "label": "Title",
+              "text": "\"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\".",
+              "confidence": 0.9998304843902588,
+              "start": 381,
+              "end": 529,
+              "id": "ce6956f0-4a97-4b27-b5fe-3dfd787da43c"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "e66bc716-b220-4d6a-9e55-99b572221b1f"
+        },
+        {
+          "text": "Wolfgang Kronh, Edwin T. L. Jr. e Peter W. (eds.). The Dynamics of Science and Technology. Dordrecht, D. Reidel Publisching Co., 1878, 177-215",
+          "confidence": 0.9999957084655762,
+          "start": 534,
+          "end": 676,
+          "components": [
+            {
+              "label": "Editor",
+              "text": "Wolfgang Kronh",
+              "confidence": 0.9940178394317627,
+              "start": 534,
+              "end": 548,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Wolfgang",
+                  "confidence": 0.9982031583786011,
+                  "start": 534,
+                  "end": 542,
+                  "id": "e862d0ff-6f52-4bbf-8a85-cced47c7424e"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Kronh",
+                  "confidence": 0.995216965675354,
+                  "start": 543,
+                  "end": 548,
+                  "id": "aa92718f-b539-4a69-a074-67c19f494c82"
+                }
+              ],
+              "id": "22e6687e-f832-4f9e-965b-d8bdc1752842"
+            },
+            {
+              "label": "Editor",
+              "text": "Edwin T. L. Jr.",
+              "confidence": 0.9930447936058044,
+              "start": 550,
+              "end": 565,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Edwin T. L",
+                  "confidence": 0.9974283576011658,
+                  "start": 550,
+                  "end": 560,
+                  "id": "c742d180-0310-4baf-b720-caf9516ad851"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Jr.",
+                  "confidence": 0.9880558252334595,
+                  "start": 562,
+                  "end": 565,
+                  "id": "d64b0ef3-20e4-4bea-914a-f839dea7c543"
+                }
+              ],
+              "id": "d0f74f6f-aef1-4821-a15b-ef8c405b2104"
+            },
+            {
+              "label": "Editor",
+              "text": "Peter W.",
+              "confidence": 0.9924889802932739,
+              "start": 568,
+              "end": 576,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Peter",
+                  "confidence": 0.9962324500083923,
+                  "start": 568,
+                  "end": 573,
+                  "id": "b9e1c672-84bc-480d-b716-1d11eeb38157"
+                },
+                {
+                  "label": "LastName",
+                  "text": "W.",
+                  "confidence": 0.922976016998291,
+                  "start": 574,
+                  "end": 576,
+                  "id": "62fd8875-6b10-4d83-b43a-4f0691822adb"
+                }
+              ],
+              "id": "3a52e9ae-6b42-4f73-b388-9bd60358062c"
+            },
+            {
+              "label": "BookTitle",
+              "text": "The Dynamics of Science and Technology",
+              "confidence": 0.9980200529098511,
+              "start": 585,
+              "end": 623,
+              "id": "f911cec5-0437-4aa6-abac-dc4ed65d46ce"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Dordrecht",
+              "confidence": 0.9971910119056702,
+              "start": 625,
+              "end": 634,
+              "id": "ca4a408f-24a9-43f3-be42-b4eb147fbf07"
+            },
+            {
+              "label": "Publisher",
+              "text": "D. Reidel Publisching Co.",
+              "confidence": 0.9995606541633606,
+              "start": 636,
+              "end": 661,
+              "id": "aa37ccb9-09bc-4943-938f-506882675f5a"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1878",
+              "confidence": 0.9992145299911499,
+              "start": 663,
+              "end": 667,
+              "id": "e6e41f05-6fd2-4c5f-87e0-4c0213d31128"
+            },
+            {
+              "label": "Pages",
+              "text": "177-215",
+              "confidence": 0.9998200535774231,
+              "start": 669,
+              "end": 676,
+              "id": "231c89bb-2d9c-4a65-9587-55033fe3d83d"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "48a84569-b105-4c6e-88a5-60f7916e850d"
+        },
+        {
+          "text": "Underhill, P. \"Alternative views of science in intra-professional conflict: general practitioners and the medical and surgical elite, 1815-58\". The Journal of Historical Sociology, 5, 3, Sept. 1992, 322-350",
+          "confidence": 0.9999949932098389,
+          "start": 678,
+          "end": 884,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Underhill, P.",
+              "confidence": 0.9995763897895813,
+              "start": 678,
+              "end": 691,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Underhill",
+                  "confidence": 0.9963370561599731,
+                  "start": 678,
+                  "end": 687,
+                  "id": "f6c03ca3-07aa-4db2-a493-bc29670c916a"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "P.",
+                  "confidence": 0.9983032941818237,
+                  "start": 689,
+                  "end": 691,
+                  "id": "8f0ab28d-f5fd-402a-b03c-f44bee35b512"
+                }
+              ],
+              "id": "23b0fcf2-9568-4a91-88bf-f47c16ef4afd"
+            },
+            {
+              "label": "Title",
+              "text": "\"Alternative views of science in intra-professional conflict: general practitioners and the medical and surgical elite, 1815-58\".",
+              "confidence": 0.9998687505722046,
+              "start": 692,
+              "end": 821,
+              "id": "00fde3e7-a5e5-4bbf-849e-d3c1543164d4"
+            },
+            {
+              "label": "Journal",
+              "text": "The Journal of Historical Sociology",
+              "confidence": 0.998904824256897,
+              "start": 822,
+              "end": 857,
+              "id": "d78e388d-7ca5-4492-bbb5-1fe6d4daf603"
+            },
+            {
+              "label": "Volume",
+              "text": "5",
+              "confidence": 0.9971633553504944,
+              "start": 859,
+              "end": 860,
+              "id": "e1e5ac2e-9647-431f-9f9d-43e7b1b99c22"
+            },
+            {
+              "label": "Issue",
+              "text": "3",
+              "confidence": 0.9481902718544006,
+              "start": 862,
+              "end": 863,
+              "id": "691a4ff3-3a75-4317-9049-d463f9fca765"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1992",
+              "confidence": 0.9982168078422546,
+              "start": 871,
+              "end": 875,
+              "id": "92044976-164e-48ec-84aa-a1ce3c8a9de7"
+            },
+            {
+              "label": "Pages",
+              "text": "322-350",
+              "confidence": 0.999762237071991,
+              "start": 877,
+              "end": 884,
+              "id": "eaee4397-e8fd-40e6-8cd7-4cd740a7d736"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "f4089447-45be-432e-8ae1-b758877698bc"
+        },
+        {
+          "text": "Holloway, S. W. F. , \"Medical Education in England, 1830-1858\". History, 49, 1964, 299-324.",
+          "confidence": 0.9999922513961792,
+          "start": 886,
+          "end": 977,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Holloway, S. W. F.",
+              "confidence": 0.9994064569473267,
+              "start": 886,
+              "end": 904,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Holloway",
+                  "confidence": 0.9960797429084778,
+                  "start": 886,
+                  "end": 894,
+                  "id": "363e3b47-2653-4520-8f2f-b0e3f4e751a6"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "S. W. F.",
+                  "confidence": 0.9978278279304504,
+                  "start": 896,
+                  "end": 904,
+                  "id": "fb63a718-59aa-4ac2-89cc-f4f7fd955e0e"
+                }
+              ],
+              "id": "9c010b75-e993-43f8-8880-b494a8b89356"
+            },
+            {
+              "label": "Title",
+              "text": "\"Medical Education in England, 1830-1858\".",
+              "confidence": 0.9998276233673096,
+              "start": 907,
+              "end": 949,
+              "id": "6e7eb1a7-26e9-4065-9545-9c779a90a972"
+            },
+            {
+              "label": "Journal",
+              "text": "History",
+              "confidence": 0.9439375996589661,
+              "start": 950,
+              "end": 957,
+              "id": "b5a8d6b6-0e34-4c63-8d2e-d77b2f275630"
+            },
+            {
+              "label": "Volume",
+              "text": "49",
+              "confidence": 0.995594322681427,
+              "start": 959,
+              "end": 961,
+              "id": "c2453b95-e485-4fc5-a0c6-e69c41db6faf"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1964",
+              "confidence": 0.9996390342712402,
+              "start": 963,
+              "end": 967,
+              "id": "7fca3596-0881-42d7-8baa-0db93c376721"
+            },
+            {
+              "label": "Pages",
+              "text": "299-324.",
+              "confidence": 0.9998577833175659,
+              "start": 969,
+              "end": 977,
+              "id": "78e4a8b9-c34e-4d4c-8a49-14808d2ce3ce"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "77621ebe-e002-4a85-95db-7b8b3576ca16"
+        }
+      ],
+      "summary": {
+        "ref_count": 6,
+        "total_components": 35,
+        "refs_with_components": 6
+      },
+      "inference_time_seconds": 1.186,
+      "id": "0cd9a309-fffd-4afc-991c-fee0cefb70f1",
+      "page": 4,
+      "bbox": {
+        "x1": 34,
+        "y1": 633,
+        "x2": 526,
+        "y2": 813
+      },
+      "confidence": 0.9580419063568115,
+      "spans": [
+        {
+          "page": 4,
+          "bbox": {
+            "x1": 34,
+            "y1": 633,
+            "x2": 526,
+            "y2": 813
+          }
+        }
+      ]
+    },
+    {
+      "text": "3 Uma excelente exposição sobre a extinção gradativa das fronteiras entre as três ordens encontra-se em Holloway, op. cit.",
+      "references": [
+        {
+          "text": "Holloway, op. cit",
+          "confidence": 0.9999630451202393,
+          "start": 104,
+          "end": 121,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Holloway",
+              "confidence": 0.9978057742118835,
+              "start": 104,
+              "end": 112,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Holloway",
+                  "confidence": 0.9934172630310059,
+                  "start": 104,
+                  "end": 112,
+                  "id": "945f8c16-0ec9-43e0-b846-daac683e6b72"
+                }
+              ],
+              "id": "15198396-31d1-497e-ad19-21532a04ea18"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9994184970855713,
+              "start": 114,
+              "end": 121,
+              "id": "71c05262-470b-4182-9cd1-304e767a4be2"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "06f6ccd5-1c3e-488f-bb0e-dc169a72640d",
+          "inferred_from": "77621ebe-e002-4a85-95db-7b8b3576ca16",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Holloway, S. W. F."
+            },
+            {
+              "label": "Pages",
+              "text": "299-324."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Holloway",
+              "confidence": 0.9978057742118835,
+              "start": 104,
+              "end": 112,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Holloway",
+                  "confidence": 0.9934172630310059,
+                  "start": 104,
+                  "end": 112,
+                  "id": "945f8c16-0ec9-43e0-b846-daac683e6b72"
+                }
+              ],
+              "id": "15198396-31d1-497e-ad19-21532a04ea18"
+            },
+            {
+              "label": "Journal",
+              "text": "History",
+              "confidence": 0.9439375996589661,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9994184970855713,
+              "start": 114,
+              "end": 121,
+              "id": "71c05262-470b-4182-9cd1-304e767a4be2"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1964",
+              "confidence": 0.9996390342712402,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "\"Medical Education in England, 1830-1858\".",
+              "confidence": 0.9998276233673096,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Volume",
+              "text": "49",
+              "confidence": 0.995594322681427,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2454,
+      "id": "b490891f-19bf-4e92-87de-1a032daf637c",
+      "page": 5,
+      "bbox": {
+        "x1": 63,
+        "y1": 709,
+        "x2": 558,
+        "y2": 784
+      },
+      "confidence": 0.9156035780906677,
+      "spans": [
+        {
+          "page": 5,
+          "bbox": {
+            "x1": 63,
+            "y1": 709,
+            "x2": 558,
+            "y2": 784
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "\"Medical Education in England, 1830-1858\".",
+          "confidence": 0.9998276233673096,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Journal",
+          "text": "History",
+          "confidence": 0.9439375996589661,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Volume",
+          "text": "49",
+          "confidence": 0.995594322681427,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1964",
+          "confidence": 0.9996390342712402,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "4 Observe-se, todavia, que a competência para curar dos físicos, cirurgiões e apotecários era exatamente igual à dos “práticos” e charlatães. Vale dizer, nula.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0982,
+      "id": "c6955217-eb22-4f01-8d73-34c60266845a",
+      "page": 5,
+      "bbox": {
+        "x1": 63,
+        "y1": 709,
+        "x2": 558,
+        "y2": 784
+      },
+      "confidence": 0.9156035780906677,
+      "spans": [
+        {
+          "page": 5,
+          "bbox": {
+            "x1": 63,
+            "y1": 709,
+            "x2": 558,
+            "y2": 784
+          }
+        }
+      ]
+    },
+    {
+      "text": "5 Sobre o estado do conhecimento médico na Inglaterra do séc. XVIII, ver Jewson, op. cit; no séc. XIX, ver Holloway, op. cit. Jewson formula a interessante hipótese de que a autoridade do paciente aristocrático sobre o físico, que lhe era socialmente inferior, foi um dos obstáculos ao desenvolvimento do conhecimento médico. Excelente sob outros aspectos, o texto de Holloway exagera nas transformações pelas quais teria passado a educação médica na Inglaterra a partir de 1830. De fato, a medicina inglesa permaneceu muito conservadora até o final do século.",
+      "references": [
+        {
+          "text": "Jewson, op. cit",
+          "confidence": 0.9999324083328247,
+          "start": 73,
+          "end": 88,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Jewson",
+              "confidence": 0.9979380965232849,
+              "start": 73,
+              "end": 79,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Jewson",
+                  "confidence": 0.9893448948860168,
+                  "start": 73,
+                  "end": 79,
+                  "id": "def8b4aa-9bc4-4cb8-9655-89b678a28999"
+                }
+              ],
+              "id": "79c53d54-5805-4315-9b33-12e1792ee921"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9993822574615479,
+              "start": 81,
+              "end": 88,
+              "id": "bcc6486e-f384-43fc-9207-bf3303845e00"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "be4bc0ce-a3ad-4f8d-9654-34e8d34da5dc",
+          "inferred_from": "69efc0cd-745f-4baf-bc77-f9aa62dcb509",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Jewson, N. D."
+            },
+            {
+              "label": "Pages",
+              "text": "369-385"
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Jewson",
+              "confidence": 0.9979380965232849,
+              "start": 73,
+              "end": 79,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Jewson",
+                  "confidence": 0.9893448948860168,
+                  "start": 73,
+                  "end": 79,
+                  "id": "def8b4aa-9bc4-4cb8-9655-89b678a28999"
+                }
+              ],
+              "id": "79c53d54-5805-4315-9b33-12e1792ee921"
+            },
+            {
+              "label": "Issue",
+              "text": "3",
+              "confidence": 0.9546818733215332,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Journal",
+              "text": "Sociology",
+              "confidence": 0.9942130446434021,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9993822574615479,
+              "start": 81,
+              "end": 88,
+              "id": "bcc6486e-f384-43fc-9207-bf3303845e00"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1974",
+              "confidence": 0.9995310306549072,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "\"Medical knowledge and the patronage system in 18th century England\".",
+              "confidence": 0.9998824596405029,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Volume",
+              "text": "8",
+              "confidence": 0.9973245859146118,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        },
+        {
+          "text": "Holloway, op. cit",
+          "confidence": 0.9998956918716431,
+          "start": 107,
+          "end": 124,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Holloway",
+              "confidence": 0.9978057742118835,
+              "start": 107,
+              "end": 115,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Holloway",
+                  "confidence": 0.9934172630310059,
+                  "start": 107,
+                  "end": 115,
+                  "id": "d5ec4d9a-c371-486f-9511-4132dfd149b6"
+                }
+              ],
+              "id": "e6d7d27c-569c-4ff0-ae80-b27e0a6b1d61"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9994184970855713,
+              "start": 117,
+              "end": 124,
+              "id": "e7624cac-f177-4ac1-90d4-2c60696553ac"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "7409e8f6-a2b3-439b-8561-f2191438008b",
+          "inferred_from": "77621ebe-e002-4a85-95db-7b8b3576ca16",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Holloway, S. W. F."
+            },
+            {
+              "label": "Pages",
+              "text": "299-324."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Holloway",
+              "confidence": 0.9978057742118835,
+              "start": 107,
+              "end": 115,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Holloway",
+                  "confidence": 0.9934172630310059,
+                  "start": 107,
+                  "end": 115,
+                  "id": "d5ec4d9a-c371-486f-9511-4132dfd149b6"
+                }
+              ],
+              "id": "e6d7d27c-569c-4ff0-ae80-b27e0a6b1d61"
+            },
+            {
+              "label": "Journal",
+              "text": "History",
+              "confidence": 0.9439375996589661,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9994184970855713,
+              "start": 117,
+              "end": 124,
+              "id": "e7624cac-f177-4ac1-90d4-2c60696553ac"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1964",
+              "confidence": 0.9996390342712402,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "\"Medical Education in England, 1830-1858\".",
+              "confidence": 0.9998276233673096,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Volume",
+              "text": "49",
+              "confidence": 0.995594322681427,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 4,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.3931,
+      "id": "fd84891e-2372-4e36-a4b7-ffa3defb81f9",
+      "page": 6,
+      "bbox": {
+        "x1": 35,
+        "y1": 669,
+        "x2": 529,
+        "y2": 786
+      },
+      "confidence": 0.9539478421211243,
+      "spans": [
+        {
+          "page": 6,
+          "bbox": {
+            "x1": 35,
+            "y1": 669,
+            "x2": 529,
+            "y2": 786
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "\"Medical knowledge and the patronage system in 18th century England\".",
+          "confidence": 0.9998824596405029,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Journal",
+          "text": "Sociology",
+          "confidence": 0.9942130446434021,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Volume",
+          "text": "8",
+          "confidence": 0.9973245859146118,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Issue",
+          "text": "3",
+          "confidence": 0.9546818733215332,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1974",
+          "confidence": 0.9995310306549072,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Title",
+          "text": "\"Medical Education in England, 1830-1858\".",
+          "confidence": 0.9998276233673096,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Journal",
+          "text": "History",
+          "confidence": 0.9439375996589661,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Volume",
+          "text": "49",
+          "confidence": 0.995594322681427,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1964",
+          "confidence": 0.9996390342712402,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "6 Havia resistência não apenas ao conhecimento de base experimental, mas também à tecnologia de diagnóstico: ao uso do termômetro, do estetoscópio, do esfigmômetro e, mais tarde, ao raio-X. Ver Lawrence, C. \"Incommunicable knowledge: science, technology and the clinical art in Britain, 1850-1914\". Journal of Contemporary History, 20, 1985, 503-520.",
+      "references": [
+        {
+          "text": "Lawrence, C. \"Incommunicable knowledge: science, technology and the clinical art in Britain, 1850-1914\". Journal of Contemporary History, 20, 1985, 503-520",
+          "confidence": 0.9999924898147583,
+          "start": 194,
+          "end": 349,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Lawrence, C.",
+              "confidence": 0.9994125366210938,
+              "start": 194,
+              "end": 206,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Lawrence",
+                  "confidence": 0.9947649240493774,
+                  "start": 194,
+                  "end": 202,
+                  "id": "c3e47dd1-4d10-493a-b93c-4eb282322400"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "C.",
+                  "confidence": 0.9980328679084778,
+                  "start": 204,
+                  "end": 206,
+                  "id": "e9c407f8-44ac-4cd1-9d2a-4981494210fa"
+                }
+              ],
+              "id": "11219d19-0f04-4a30-a68f-dd70037c4bdf"
+            },
+            {
+              "label": "Title",
+              "text": "\"Incommunicable knowledge: science, technology and the clinical art in Britain, 1850-1914\".",
+              "confidence": 0.9998656511306763,
+              "start": 207,
+              "end": 298,
+              "id": "e56f13fb-db08-46a0-961b-aa8aaec3bd16"
+            },
+            {
+              "label": "Journal",
+              "text": "Journal of Contemporary History",
+              "confidence": 0.9990769624710083,
+              "start": 299,
+              "end": 330,
+              "id": "b8b6e78d-dd0e-4287-92a5-c861935f0c9e"
+            },
+            {
+              "label": "Volume",
+              "text": "20",
+              "confidence": 0.9920016527175903,
+              "start": 332,
+              "end": 334,
+              "id": "2e3da56f-1917-46f4-a482-4d1aab2c42f7"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1985",
+              "confidence": 0.9997734427452087,
+              "start": 336,
+              "end": 340,
+              "id": "db7d4aa1-0a82-415b-a907-85b4f299b0af"
+            },
+            {
+              "label": "Pages",
+              "text": "503-520",
+              "confidence": 0.9996412992477417,
+              "start": 342,
+              "end": 349,
+              "id": "0167be1e-bfb7-492e-a705-0c57c8c227e8"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "56a1a08f-afac-4198-8920-a22cc3d03cfd"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 6,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2455,
+      "id": "b558dcd1-0836-4ea9-87db-c84ca9c8a975",
+      "page": 7,
+      "bbox": {
+        "x1": 56,
+        "y1": 690,
+        "x2": 551,
+        "y2": 815
+      },
+      "confidence": 0.9403802156448364,
+      "spans": [
+        {
+          "page": 7,
+          "bbox": {
+            "x1": 56,
+            "y1": 690,
+            "x2": 551,
+            "y2": 815
+          }
+        }
+      ]
+    },
+    {
+      "text": "7 Neste ponto sigo Sadler, op. cit.",
+      "references": [
+        {
+          "text": "Sadler, op. cit.",
+          "confidence": 0.9999821186065674,
+          "start": 19,
+          "end": 35,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Sadler",
+              "confidence": 0.9986661672592163,
+              "start": 19,
+              "end": 25,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Sadler",
+                  "confidence": 0.9938305020332336,
+                  "start": 19,
+                  "end": 25,
+                  "id": "7e075224-6dc6-4133-976c-9b2416ce5029"
+                }
+              ],
+              "id": "dca6d2fc-e92b-4ed1-afe1-7fc613b05da7"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9995809197425842,
+              "start": 27,
+              "end": 35,
+              "id": "96a2cef2-2250-416f-b7d2-2da7acd17cf0"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "06cb8cbf-9ec3-4cf4-95b6-4ee630b299d4",
+          "inferred_from": "e66bc716-b220-4d6a-9e55-99b572221b1f",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Sadler, J."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Sadler",
+              "confidence": 0.9986661672592163,
+              "start": 19,
+              "end": 25,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Sadler",
+                  "confidence": 0.9938305020332336,
+                  "start": 19,
+                  "end": 25,
+                  "id": "7e075224-6dc6-4133-976c-9b2416ce5029"
+                }
+              ],
+              "id": "dca6d2fc-e92b-4ed1-afe1-7fc613b05da7"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9995809197425842,
+              "start": 27,
+              "end": 35,
+              "id": "96a2cef2-2250-416f-b7d2-2da7acd17cf0"
+            },
+            {
+              "label": "Title",
+              "text": "\"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\".",
+              "confidence": 0.9998304843902588,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2448,
+      "id": "d278733c-fba5-413c-8601-4bd0764d85f6",
+      "page": 7,
+      "bbox": {
+        "x1": 56,
+        "y1": 690,
+        "x2": 551,
+        "y2": 815
+      },
+      "confidence": 0.9403802156448364,
+      "spans": [
+        {
+          "page": 7,
+          "bbox": {
+            "x1": 56,
+            "y1": 690,
+            "x2": 551,
+            "y2": 815
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "\"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\".",
+          "confidence": 0.9998304843902588,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "8 Sobre as divergências e disputas doutrinárias entre físicos, cirurgiões e apotecários ver Underhill, op. cit.",
+      "references": [
+        {
+          "text": "Underhill, op. cit",
+          "confidence": 0.9999630451202393,
+          "start": 92,
+          "end": 110,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Underhill",
+              "confidence": 0.9987118244171143,
+              "start": 92,
+              "end": 101,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Underhill",
+                  "confidence": 0.9934070110321045,
+                  "start": 92,
+                  "end": 101,
+                  "id": "88c54888-0fae-42b5-8be6-851daafaa006"
+                }
+              ],
+              "id": "e8b2d044-54b1-4501-b636-085c9977446d"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9992450475692749,
+              "start": 103,
+              "end": 110,
+              "id": "ffe8fade-3ef5-48d3-8717-ea14be82f932"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "49e23480-7843-45ed-8963-75ea42fe1634",
+          "inferred_from": "f4089447-45be-432e-8ae1-b758877698bc",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Underhill, P."
+            },
+            {
+              "label": "Pages",
+              "text": "322-350"
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Underhill",
+              "confidence": 0.9987118244171143,
+              "start": 92,
+              "end": 101,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Underhill",
+                  "confidence": 0.9934070110321045,
+                  "start": 92,
+                  "end": 101,
+                  "id": "88c54888-0fae-42b5-8be6-851daafaa006"
+                }
+              ],
+              "id": "e8b2d044-54b1-4501-b636-085c9977446d"
+            },
+            {
+              "label": "Issue",
+              "text": "3",
+              "confidence": 0.9481902718544006,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Journal",
+              "text": "The Journal of Historical Sociology",
+              "confidence": 0.998904824256897,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9992450475692749,
+              "start": 103,
+              "end": 110,
+              "id": "ffe8fade-3ef5-48d3-8717-ea14be82f932"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1992",
+              "confidence": 0.9982168078422546,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "\"Alternative views of science in intra-professional conflict: general practitioners and the medical and surgical elite, 1815-58\".",
+              "confidence": 0.9998687505722046,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Volume",
+              "text": "5",
+              "confidence": 0.9971633553504944,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2459,
+      "id": "4ecb7900-8de6-4f05-8654-889466798bf7",
+      "page": 7,
+      "bbox": {
+        "x1": 56,
+        "y1": 690,
+        "x2": 551,
+        "y2": 815
+      },
+      "confidence": 0.9403802156448364,
+      "spans": [
+        {
+          "page": 7,
+          "bbox": {
+            "x1": 56,
+            "y1": 690,
+            "x2": 551,
+            "y2": 815
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "\"Alternative views of science in intra-professional conflict: general practitioners and the medical and surgical elite, 1815-58\".",
+          "confidence": 0.9998687505722046,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Journal",
+          "text": "The Journal of Historical Sociology",
+          "confidence": 0.998904824256897,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Volume",
+          "text": "5",
+          "confidence": 0.9971633553504944,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Issue",
+          "text": "3",
+          "confidence": 0.9481902718544006,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1992",
+          "confidence": 0.9982168078422546,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "9 Sobre este ponto e sobre os efeitos do Medical Act no monopólio profissional, ver Berlant, op. cit.",
+      "references": [
+        {
+          "text": "Berlant, op. cit",
+          "confidence": 0.9998939037322998,
+          "start": 84,
+          "end": 100,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Berlant",
+              "confidence": 0.9983882904052734,
+              "start": 84,
+              "end": 91,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9891013503074646,
+                  "start": 84,
+                  "end": 91,
+                  "id": "ebeceede-ecc5-42a0-ba7b-91fa80f64eaf"
+                }
+              ],
+              "id": "50353318-5665-42a5-a605-08b7ba035d5a"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9993289709091187,
+              "start": 93,
+              "end": 100,
+              "id": "7e600bef-4eae-432e-b5fb-8db7436d802c"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "c1bd5869-548f-4a86-b776-0a0793c715bf",
+          "inferred_from": "6f4fc6a6-39c8-400b-9f11-a71958a9db9d",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Berlant, J. L."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Berlant",
+              "confidence": 0.9983882904052734,
+              "start": 84,
+              "end": 91,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9891013503074646,
+                  "start": 84,
+                  "end": 91,
+                  "id": "ebeceede-ecc5-42a0-ba7b-91fa80f64eaf"
+                }
+              ],
+              "id": "50353318-5665-42a5-a605-08b7ba035d5a"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9993289709091187,
+              "start": 93,
+              "end": 100,
+              "id": "7e600bef-4eae-432e-b5fb-8db7436d802c"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Berkeley",
+              "confidence": 0.9983934760093689,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1975",
+              "confidence": 0.9995102882385254,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Publisher",
+              "text": "The University of California Press",
+              "confidence": 0.999674916267395,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+              "confidence": 0.9997658133506775,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2456,
+      "id": "222a20df-8692-40cb-8353-42d1de89ef0f",
+      "page": 8,
+      "bbox": {
+        "x1": 41,
+        "y1": 736,
+        "x2": 533,
+        "y2": 809
+      },
+      "confidence": 0.9246730208396912,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 41,
+            "y1": 736,
+            "x2": 533,
+            "y2": 809
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+          "confidence": 0.9997658133506775,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "Berkeley",
+          "confidence": 0.9983934760093689,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Publisher",
+          "text": "The University of California Press",
+          "confidence": 0.999674916267395,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1975",
+          "confidence": 0.9995102882385254,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "10 Após uma ligeira reforma em 1880, o Medical Act só voltou a ser revisto em 1972 e reformulado em 1978.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.098,
+      "id": "ed8be856-89b9-47c4-b33f-9f78e8676ee8",
+      "page": 8,
+      "bbox": {
+        "x1": 41,
+        "y1": 736,
+        "x2": 533,
+        "y2": 809
+      },
+      "confidence": 0.9246730208396912,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 41,
+            "y1": 736,
+            "x2": 533,
+            "y2": 809
+          }
+        }
+      ]
+    },
+    {
+      "text": "11 Estes exames, de natureza \"pós-graduada\", superpunham-se àqueles destinados à concessão da licença para registro no Medical Register. Apenas os que obtinham o membership ou o fellowship podiam ser eleitos para os cargos de direção do RCP e do RCS, respectivamente. Na prática, pois, estes exames definiam o pertencimento à elite médica. Ver Sadler, op. cit., 192-3.",
+      "references": [
+        {
+          "text": "Sadler, op. cit., 192-3",
+          "confidence": 0.9999603033065796,
+          "start": 344,
+          "end": 367,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Sadler",
+              "confidence": 0.9986024498939514,
+              "start": 344,
+              "end": 350,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Sadler",
+                  "confidence": 0.9938305020332336,
+                  "start": 344,
+                  "end": 350,
+                  "id": "7070f896-3209-43cc-b0c4-ea1a5dc32684"
+                }
+              ],
+              "id": "d9c793ae-409b-4dac-a955-83f4d811c359"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9995724558830261,
+              "start": 352,
+              "end": 360,
+              "id": "412426b5-e3a2-4502-941c-afd2a1baba30"
+            },
+            {
+              "label": "Pages",
+              "text": "192-3",
+              "confidence": 0.9988969564437866,
+              "start": 362,
+              "end": 367,
+              "id": "75f1f9da-9edb-4f46-88a2-0b1dcc21b59f"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "3bb95671-de44-4374-a9cc-1ae27d5fb427",
+          "inferred_from": "e66bc716-b220-4d6a-9e55-99b572221b1f",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Sadler, J."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Sadler",
+              "confidence": 0.9986024498939514,
+              "start": 344,
+              "end": 350,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Sadler",
+                  "confidence": 0.9938305020332336,
+                  "start": 344,
+                  "end": 350,
+                  "id": "7070f896-3209-43cc-b0c4-ea1a5dc32684"
+                }
+              ],
+              "id": "d9c793ae-409b-4dac-a955-83f4d811c359"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9995724558830261,
+              "start": 352,
+              "end": 360,
+              "id": "412426b5-e3a2-4502-941c-afd2a1baba30"
+            },
+            {
+              "label": "Pages",
+              "text": "192-3",
+              "confidence": 0.9988969564437866,
+              "start": 362,
+              "end": 367,
+              "id": "75f1f9da-9edb-4f46-88a2-0b1dcc21b59f"
+            },
+            {
+              "label": "Title",
+              "text": "\"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\".",
+              "confidence": 0.9998304843902588,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2461,
+      "id": "f4ff92ce-9bd8-47fa-9d31-90df951e263a",
+      "page": 9,
+      "bbox": {
+        "x1": 66,
+        "y1": 481,
+        "x2": 565,
+        "y2": 795
+      },
+      "confidence": 0.9552470445632935,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 66,
+            "y1": 481,
+            "x2": 565,
+            "y2": 795
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "\"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\".",
+          "confidence": 0.9998304843902588,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "12 Entre outras vantagens deste monopólio, o National Health Service, instituíco em 1946, provê quotas de \"leitos privados\" em hospitais públicos. Isto é: os médicos especialistas (hospital-based consultants) podem trazem seus clientes particulares para os hospitais, cobrar honorários destes pacientes e utilizar toda a infraestrutura hospitalar financiada pelo governo, sejam equipamentos (laboratórios, salas de cirurgia etc.) ou serviços (enfermagem etc.). O mais comum é que estes médicos sejam fellows do RCP ou do RCS; isto é, terão passado nos exames especiais que verificam a competência em áreas importantes para a clínica privada e garantem o acesso à elite. Estes exames penalizam todos os especialistas técnicos (radiologistas, anestesistas, patologistas), mas também os sanitaristas e os general practitioners. Ver Sadler, op. cit.",
+      "references": [
+        {
+          "text": "Sadler, op. cit",
+          "confidence": 0.9999428987503052,
+          "start": 829,
+          "end": 844,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Sadler",
+              "confidence": 0.9986531734466553,
+              "start": 829,
+              "end": 835,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Sadler",
+                  "confidence": 0.9938305020332336,
+                  "start": 829,
+                  "end": 835,
+                  "id": "a051fef6-8710-4e3e-bba9-8c11a51dd30f"
+                }
+              ],
+              "id": "e85672af-92fb-44de-afdf-a61a890286b9"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.99932861328125,
+              "start": 837,
+              "end": 844,
+              "id": "18be6a72-608b-4f59-a98a-131d1c336d1d"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "ad798e17-8a31-4abe-be23-d7e8d4b54c94",
+          "inferred_from": "e66bc716-b220-4d6a-9e55-99b572221b1f",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Sadler, J."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Sadler",
+              "confidence": 0.9986531734466553,
+              "start": 829,
+              "end": 835,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Sadler",
+                  "confidence": 0.9938305020332336,
+                  "start": 829,
+                  "end": 835,
+                  "id": "a051fef6-8710-4e3e-bba9-8c11a51dd30f"
+                }
+              ],
+              "id": "e85672af-92fb-44de-afdf-a61a890286b9"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.99932861328125,
+              "start": 837,
+              "end": 844,
+              "id": "18be6a72-608b-4f59-a98a-131d1c336d1d"
+            },
+            {
+              "label": "Title",
+              "text": "\"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\".",
+              "confidence": 0.9998304843902588,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.3441,
+      "id": "e5777838-f0c8-4945-999c-04f09e5cf4d2",
+      "page": 9,
+      "bbox": {
+        "x1": 66,
+        "y1": 481,
+        "x2": 565,
+        "y2": 795
+      },
+      "confidence": 0.9552470445632935,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 66,
+            "y1": 481,
+            "x2": 565,
+            "y2": 795
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "\"Ideologies of 'art' and 'science' in medicine: the transition from medical care to the application of technique in the British medical profession\".",
+          "confidence": 0.9998304843902588,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "13 Utilizei livremente as seguintes fontes sobre o desenvolvimento da medicina nos Estados Unidos: Starr, P. The Social Transformation of American Medicine. New York, Basic Books, 1982. Berlant, J. L. Profession and Monopoly: A Study of Medicine in the United States and Great Britain. Berkeley, University of California Press, 1975.",
+      "references": [
+        {
+          "text": "Starr, P. The Social Transformation of American Medicine. New York, Basic Books, 1982",
+          "confidence": 0.9999945163726807,
+          "start": 99,
+          "end": 184,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Starr, P.",
+              "confidence": 0.9996224641799927,
+              "start": 99,
+              "end": 108,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Starr",
+                  "confidence": 0.9965096116065979,
+                  "start": 99,
+                  "end": 104,
+                  "id": "7cfa7bb9-f188-4e76-87ff-61ac7dde10c4"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "P.",
+                  "confidence": 0.9981260895729065,
+                  "start": 106,
+                  "end": 108,
+                  "id": "2a809cab-963f-4d5e-8c75-ba4981b456ec"
+                }
+              ],
+              "id": "8cf30266-bb2a-451f-9d07-330372e6d4e8"
+            },
+            {
+              "label": "Title",
+              "text": "The Social Transformation of American Medicine",
+              "confidence": 0.9997872710227966,
+              "start": 109,
+              "end": 155,
+              "id": "3b5399a5-8910-4036-84c7-301aa7e787f3"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "New York",
+              "confidence": 0.9980794191360474,
+              "start": 157,
+              "end": 165,
+              "id": "97b784a0-56e1-4160-ac9b-9341171ef67e"
+            },
+            {
+              "label": "Publisher",
+              "text": "Basic Books",
+              "confidence": 0.9994590878486633,
+              "start": 167,
+              "end": 178,
+              "id": "0ad80543-5774-47be-85bf-6df589d94167"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1982",
+              "confidence": 0.9994691014289856,
+              "start": 180,
+              "end": 184,
+              "id": "608d8177-258b-4dcd-b29f-404febbe3062"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "db04dbef-51d4-4927-94da-3be3509a7492"
+        },
+        {
+          "text": "Berlant, J. L. Profession and Monopoly: A Study of Medicine in the United States and Great Britain. Berkeley, University of California Press, 1975",
+          "confidence": 0.9999932050704956,
+          "start": 186,
+          "end": 332,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Berlant, J. L.",
+              "confidence": 0.999591052532196,
+              "start": 186,
+              "end": 200,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9946876764297485,
+                  "start": 186,
+                  "end": 193,
+                  "id": "ced7cdfe-b853-43a8-b3dd-53774c07b4f6"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "J. L.",
+                  "confidence": 0.9983071088790894,
+                  "start": 195,
+                  "end": 200,
+                  "id": "2ee8adf1-8ca7-49f4-aa46-a31c89259711"
+                }
+              ],
+              "id": "ab4d14ab-07cf-4fc8-85e9-7effeb1c62f5"
+            },
+            {
+              "label": "Title",
+              "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+              "confidence": 0.9997770190238953,
+              "start": 201,
+              "end": 284,
+              "id": "f3ebea6a-f46d-40de-8437-cc7300689052"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Berkeley",
+              "confidence": 0.9980402588844299,
+              "start": 286,
+              "end": 294,
+              "id": "50daa595-3820-4bbf-98a4-237dd916bef0"
+            },
+            {
+              "label": "Publisher",
+              "text": "University of California Press",
+              "confidence": 0.9996131062507629,
+              "start": 296,
+              "end": 326,
+              "id": "94965eb8-76b0-4b34-ac16-efdf0f1b58dd"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1975",
+              "confidence": 0.9995728135108948,
+              "start": 328,
+              "end": 332,
+              "id": "0b33f8fa-52e7-4d01-816f-b0986cee2661"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "142e200e-0d2e-4c94-b739-33b391131969"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 10,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.3933,
+      "id": "bf0349ba-3efe-438e-b8da-0a71278f4a98",
+      "page": 9,
+      "bbox": {
+        "x1": 66,
+        "y1": 481,
+        "x2": 565,
+        "y2": 795
+      },
+      "confidence": 0.9552470445632935,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 66,
+            "y1": 481,
+            "x2": 565,
+            "y2": 795
+          }
+        }
+      ]
+    },
+    {
+      "text": "14 A primeira escola médica foi criada em 1765 no College of Philadelphia (hoje University of Pennsylvania); a primeira associação médica (provincial), em 1766 em New Jersey; a primeira lei de licenciamento (com exigência de exames), em 1760 na cidade de New York.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.098,
+      "id": "dbc1ba69-31ee-4965-8b87-2e039a55764c",
+      "page": 10,
+      "bbox": {
+        "x1": 27,
+        "y1": 745,
+        "x2": 519,
+        "y2": 799
+      },
+      "confidence": 0.9048159122467041,
+      "spans": [
+        {
+          "page": 10,
+          "bbox": {
+            "x1": 27,
+            "y1": 745,
+            "x2": 519,
+            "y2": 799
+          }
+        }
+      ]
+    },
+    {
+      "text": "15 Não há acordo entre os estudiosos sobre os determinantes da vaga antimonopolista. Aparentemente, Starr adota o ponto de vista mais convencional segundo o qual as leis de licenciamento, privilegiando a posse do diploma, ofendiam a ideologia antiintelectualista dos democratas jacksonianos e reforçavam o seu repúdio a toda espécie de privilégios. Berlant, entretanto, rejeita este argumento em favor de uma explicação mais multifacetada. Ver Starr, op. cit., p. 56-57; Berlant, op. cit., p. 216-221.",
+      "references": [
+        {
+          "text": "Starr, op. cit., p. 56-57",
+          "confidence": 0.9999631643295288,
+          "start": 444,
+          "end": 469,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Starr",
+              "confidence": 0.9977638721466064,
+              "start": 444,
+              "end": 449,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Starr",
+                  "confidence": 0.9948851466178894,
+                  "start": 444,
+                  "end": 449,
+                  "id": "369be250-a32e-44e6-9602-20493637b52f"
+                }
+              ],
+              "id": "93571293-9825-402c-bc49-e57b3d08b28a"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9995681643486023,
+              "start": 451,
+              "end": 459,
+              "id": "70740992-6abd-434d-ba16-2c76dda0bb14"
+            },
+            {
+              "label": "Pages",
+              "text": "56-57",
+              "confidence": 0.999451220035553,
+              "start": 464,
+              "end": 469,
+              "id": "93c19df3-fe12-47a0-81e4-1b4670fd5d9b"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "e31504b8-8e26-4a98-9f1f-9fc71130397c",
+          "inferred_from": "db04dbef-51d4-4927-94da-3be3509a7492",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Starr, P."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Starr",
+              "confidence": 0.9977638721466064,
+              "start": 444,
+              "end": 449,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Starr",
+                  "confidence": 0.9948851466178894,
+                  "start": 444,
+                  "end": 449,
+                  "id": "369be250-a32e-44e6-9602-20493637b52f"
+                }
+              ],
+              "id": "93571293-9825-402c-bc49-e57b3d08b28a"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9995681643486023,
+              "start": 451,
+              "end": 459,
+              "id": "70740992-6abd-434d-ba16-2c76dda0bb14"
+            },
+            {
+              "label": "Pages",
+              "text": "56-57",
+              "confidence": 0.999451220035553,
+              "start": 464,
+              "end": 469,
+              "id": "93c19df3-fe12-47a0-81e4-1b4670fd5d9b"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "New York",
+              "confidence": 0.9980794191360474,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1982",
+              "confidence": 0.9994691014289856,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Publisher",
+              "text": "Basic Books",
+              "confidence": 0.9994590878486633,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "The Social Transformation of American Medicine",
+              "confidence": 0.9997872710227966,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        },
+        {
+          "text": "Berlant, op. cit., p. 216-221",
+          "confidence": 0.9999642372131348,
+          "start": 471,
+          "end": 500,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Berlant",
+              "confidence": 0.9975811243057251,
+              "start": 471,
+              "end": 478,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9891013503074646,
+                  "start": 471,
+                  "end": 478,
+                  "id": "aef5c05d-85d5-4dd8-bd2e-7f09a3b7e764"
+                }
+              ],
+              "id": "140d79f6-d24d-4c8e-9f3b-f71b56afc3f0"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9995974898338318,
+              "start": 480,
+              "end": 487,
+              "id": "7b52f4d9-9e8f-4a23-954a-7a5f86e9eeb5"
+            },
+            {
+              "label": "Pages",
+              "text": "216-221",
+              "confidence": 0.9995379447937012,
+              "start": 493,
+              "end": 500,
+              "id": "be2e945d-c95a-4fa3-90bf-d62dbbe6052b"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "a7692e0d-09ad-4b23-bcea-9f70cbea7185",
+          "inferred_from": "142e200e-0d2e-4c94-b739-33b391131969",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Berlant, J. L."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Berlant",
+              "confidence": 0.9975811243057251,
+              "start": 471,
+              "end": 478,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9891013503074646,
+                  "start": 471,
+                  "end": 478,
+                  "id": "aef5c05d-85d5-4dd8-bd2e-7f09a3b7e764"
+                }
+              ],
+              "id": "140d79f6-d24d-4c8e-9f3b-f71b56afc3f0"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9995974898338318,
+              "start": 480,
+              "end": 487,
+              "id": "7b52f4d9-9e8f-4a23-954a-7a5f86e9eeb5"
+            },
+            {
+              "label": "Pages",
+              "text": "216-221",
+              "confidence": 0.9995379447937012,
+              "start": 493,
+              "end": 500,
+              "id": "be2e945d-c95a-4fa3-90bf-d62dbbe6052b"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Berkeley",
+              "confidence": 0.9980402588844299,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1975",
+              "confidence": 0.9995728135108948,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Publisher",
+              "text": "University of California Press",
+              "confidence": 0.9996131062507629,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+              "confidence": 0.9997770190238953,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 6,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.3951,
+      "id": "28b635f7-bf44-44e9-8717-57810ebdfefe",
+      "page": 11,
+      "bbox": {
+        "x1": 67,
+        "y1": 568,
+        "x2": 568,
+        "y2": 806
+      },
+      "confidence": 0.952290952205658,
+      "spans": [
+        {
+          "page": 11,
+          "bbox": {
+            "x1": 67,
+            "y1": 568,
+            "x2": 568,
+            "y2": 806
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "The Social Transformation of American Medicine",
+          "confidence": 0.9997872710227966,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "New York",
+          "confidence": 0.9980794191360474,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Publisher",
+          "text": "Basic Books",
+          "confidence": 0.9994590878486633,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1982",
+          "confidence": 0.9994691014289856,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Title",
+          "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+          "confidence": 0.9997770190238953,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "Berkeley",
+          "confidence": 0.9980402588844299,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Publisher",
+          "text": "University of California Press",
+          "confidence": 0.9996131062507629,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1975",
+          "confidence": 0.9995728135108948,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "16 É importante sublinhar que a autoridade da AMA foi constantemente contestada nas primeiras décadas de sua existência, e sua ascensão foi bastante lenta. Basta observar que em 1900 ela contava com apenas 8.000 associados: em 1910 este número subira para 70.000, e em 1920 ela congregava 60% de todos os médicos do país. Segundo Starr, apenas a partir desta última data pode-se falar de \"medicina organizada\" nos Estados Unidos.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0982,
+      "id": "3cff7bfe-ea96-47c0-a724-2f3cb288370b",
+      "page": 11,
+      "bbox": {
+        "x1": 67,
+        "y1": 568,
+        "x2": 568,
+        "y2": 806
+      },
+      "confidence": 0.952290952205658,
+      "spans": [
+        {
+          "page": 11,
+          "bbox": {
+            "x1": 67,
+            "y1": 568,
+            "x2": 568,
+            "y2": 806
+          }
+        }
+      ]
+    },
+    {
+      "text": "17 Uma excelente comparação dos sucessivos códigos de ética promulgados pela AMA encontra-se em Berlant, op. cit., p. 97-127. A argumentação deste autor é de que tais códigos serviram de vários modos aos propósitos monopolísticos da medicina.",
+      "references": [
+        {
+          "text": "Berlant, op. cit., p. 97-127",
+          "confidence": 0.9999727010726929,
+          "start": 96,
+          "end": 124,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Berlant",
+              "confidence": 0.9976207613945007,
+              "start": 96,
+              "end": 103,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9891013503074646,
+                  "start": 96,
+                  "end": 103,
+                  "id": "d411fdce-ca5a-44ef-b6e4-3142d1d7c9bf"
+                }
+              ],
+              "id": "1f800c89-123b-4af2-b4b4-2a6ce659539a"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9996067881584167,
+              "start": 105,
+              "end": 113,
+              "id": "6c505d92-10f7-42d7-9a4b-f7d58b33eed8"
+            },
+            {
+              "label": "Pages",
+              "text": "97-127",
+              "confidence": 0.9988952875137329,
+              "start": 118,
+              "end": 124,
+              "id": "f2beaf7d-b447-4d9e-8333-73a11552c38b"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "9f5c4bd1-5d23-4c9b-973f-e31d27392c8a",
+          "inferred_from": "142e200e-0d2e-4c94-b739-33b391131969",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Berlant, J. L."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Berlant",
+              "confidence": 0.9976207613945007,
+              "start": 96,
+              "end": 103,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9891013503074646,
+                  "start": 96,
+                  "end": 103,
+                  "id": "d411fdce-ca5a-44ef-b6e4-3142d1d7c9bf"
+                }
+              ],
+              "id": "1f800c89-123b-4af2-b4b4-2a6ce659539a"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9996067881584167,
+              "start": 105,
+              "end": 113,
+              "id": "6c505d92-10f7-42d7-9a4b-f7d58b33eed8"
+            },
+            {
+              "label": "Pages",
+              "text": "97-127",
+              "confidence": 0.9988952875137329,
+              "start": 118,
+              "end": 124,
+              "id": "f2beaf7d-b447-4d9e-8333-73a11552c38b"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Berkeley",
+              "confidence": 0.9980402588844299,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1975",
+              "confidence": 0.9995728135108948,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Publisher",
+              "text": "University of California Press",
+              "confidence": 0.9996131062507629,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+              "confidence": 0.9997770190238953,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2472,
+      "id": "7577dbd6-4cfc-4eae-9c9d-e7b81d9bc494",
+      "page": 11,
+      "bbox": {
+        "x1": 67,
+        "y1": 568,
+        "x2": 568,
+        "y2": 806
+      },
+      "confidence": 0.952290952205658,
+      "spans": [
+        {
+          "page": 11,
+          "bbox": {
+            "x1": 67,
+            "y1": 568,
+            "x2": 568,
+            "y2": 806
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+          "confidence": 0.9997770190238953,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "Berkeley",
+          "confidence": 0.9980402588844299,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Publisher",
+          "text": "University of California Press",
+          "confidence": 0.9996131062507629,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1975",
+          "confidence": 0.9995728135108948,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "18 Uma das razões mais importantes da crítica à AMA tinha caráter bastante prático, pois pelo código de ética os médicos não poderiam receber pacientes encaminhados por sectários, perdendo assim uma importante fonte de rendimentos. Ver Berlant, op. cit.",
+      "references": [
+        {
+          "text": "Berlant, op. cit.",
+          "confidence": 0.9999521970748901,
+          "start": 236,
+          "end": 253,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Berlant",
+              "confidence": 0.9987233281135559,
+              "start": 236,
+              "end": 243,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9891013503074646,
+                  "start": 236,
+                  "end": 243,
+                  "id": "9e2b86c9-5ee8-47f0-a9fe-7385cd3b8766"
+                }
+              ],
+              "id": "fe5bb2db-8792-4c91-ad1b-5ef73d88f098"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9996091723442078,
+              "start": 245,
+              "end": 253,
+              "id": "ece8b45b-33b9-4109-b05b-10e601713794"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "40bd7725-0388-4e37-9883-615a7c5f731c",
+          "inferred_from": "142e200e-0d2e-4c94-b739-33b391131969",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Berlant, J. L."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Berlant",
+              "confidence": 0.9987233281135559,
+              "start": 236,
+              "end": 243,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Berlant",
+                  "confidence": 0.9891013503074646,
+                  "start": 236,
+                  "end": 243,
+                  "id": "9e2b86c9-5ee8-47f0-a9fe-7385cd3b8766"
+                }
+              ],
+              "id": "fe5bb2db-8792-4c91-ad1b-5ef73d88f098"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9996091723442078,
+              "start": 245,
+              "end": 253,
+              "id": "ece8b45b-33b9-4109-b05b-10e601713794"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Berkeley",
+              "confidence": 0.9980402588844299,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1975",
+              "confidence": 0.9995728135108948,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Publisher",
+              "text": "University of California Press",
+              "confidence": 0.9996131062507629,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+              "confidence": 0.9997770190238953,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.246,
+      "id": "f08c7b7c-1359-4276-ae34-3f6b36e9184f",
+      "page": 12,
+      "bbox": {
+        "x1": 25,
+        "y1": 748,
+        "x2": 520,
+        "y2": 802
+      },
+      "confidence": 0.89095538854599,
+      "spans": [
+        {
+          "page": 12,
+          "bbox": {
+            "x1": 25,
+            "y1": 748,
+            "x2": 520,
+            "y2": 802
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "Profession and Monopoly: A Study of Medicine in the United States and Great Britain",
+          "confidence": 0.9997770190238953,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "Berkeley",
+          "confidence": 0.9980402588844299,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Publisher",
+          "text": "University of California Press",
+          "confidence": 0.9996131062507629,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1975",
+          "confidence": 0.9995728135108948,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "19 Op. cit., p. 123. Uma das mais importantes inovações na John Hopkins consistiu em colocar os professores de clínica em regime de dedicação exclusiva, como já ocorria nas ciências básicas, permitindo que se dedicassem à pesquisa ao invés de dividirem seu tempo com a clínica privada, como era a norma na época.",
+      "references": [
+        {
+          "text": "Op. cit., p. 123.",
+          "confidence": 0.9999246597290039,
+          "start": 3,
+          "end": 20,
+          "components": [
+            {
+              "label": "OpusCitatum",
+              "text": "Op. cit.",
+              "confidence": 0.9995285272598267,
+              "start": 3,
+              "end": 11,
+              "id": "7f0c8f94-c721-40fe-8ea8-b49b395251c3"
+            },
+            {
+              "label": "Pages",
+              "text": "123",
+              "confidence": 0.9996676445007324,
+              "start": 16,
+              "end": 19,
+              "id": "26b544d5-096c-457c-bb26-65f6e6734f89"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "ac144b19-0ca6-4947-99d6-aaa9fdfdb3f8"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1963,
+      "id": "e5d10d62-4a0d-4d4f-9d81-baa53fa3631d",
+      "page": 13,
+      "bbox": {
+        "x1": 77,
+        "y1": 672,
+        "x2": 574,
+        "y2": 813
+      },
+      "confidence": 0.9563575387001038,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 77,
+            "y1": 672,
+            "x2": 574,
+            "y2": 813
+          }
+        }
+      ]
+    },
+    {
+      "text": "20 A cirurgia, muito antes da medicina interna, aproveitou-se das descobertas de Pasteur aperfeiçoando as técnicas de assepsia nos procedimentos cirúrgicos.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "594ea052-ca20-40f0-a527-e92a01b85854",
+      "page": 13,
+      "bbox": {
+        "x1": 77,
+        "y1": 672,
+        "x2": 574,
+        "y2": 813
+      },
+      "confidence": 0.9563575387001038,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 77,
+            "y1": 672,
+            "x2": 574,
+            "y2": 813
+          }
+        }
+      ]
+    },
+    {
+      "text": "21 Já por volta de 1920 seu número estava estimado em 36 mil, contra 150 mil médicos regulares. Números citados por Starr, op. cit., p. 126.",
+      "references": [
+        {
+          "text": "Starr, op. cit., p. 126",
+          "confidence": 0.9999681711196899,
+          "start": 116,
+          "end": 139,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Starr",
+              "confidence": 0.9977752566337585,
+              "start": 116,
+              "end": 121,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Starr",
+                  "confidence": 0.9948851466178894,
+                  "start": 116,
+                  "end": 121,
+                  "id": "8446bdd1-6a48-4467-a759-0349dc19ab07"
+                }
+              ],
+              "id": "58f86f85-0ae5-473f-9b24-50a50b0ce311"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.999537467956543,
+              "start": 123,
+              "end": 131,
+              "id": "71724d1c-329e-4cb2-9796-37919752d29c"
+            },
+            {
+              "label": "Pages",
+              "text": "126",
+              "confidence": 0.998349666595459,
+              "start": 136,
+              "end": 139,
+              "id": "e428b474-0555-4d35-86c4-f4001b5b8996"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "82f8f352-6972-4bb7-8814-12e5d10364fd",
+          "inferred_from": "db04dbef-51d4-4927-94da-3be3509a7492",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Starr, P."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "Starr",
+              "confidence": 0.9977752566337585,
+              "start": 116,
+              "end": 121,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Starr",
+                  "confidence": 0.9948851466178894,
+                  "start": 116,
+                  "end": 121,
+                  "id": "8446bdd1-6a48-4467-a759-0349dc19ab07"
+                }
+              ],
+              "id": "58f86f85-0ae5-473f-9b24-50a50b0ce311"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.999537467956543,
+              "start": 123,
+              "end": 131,
+              "id": "71724d1c-329e-4cb2-9796-37919752d29c"
+            },
+            {
+              "label": "Pages",
+              "text": "126",
+              "confidence": 0.998349666595459,
+              "start": 136,
+              "end": 139,
+              "id": "e428b474-0555-4d35-86c4-f4001b5b8996"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "New York",
+              "confidence": 0.9980794191360474,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1982",
+              "confidence": 0.9994691014289856,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Publisher",
+              "text": "Basic Books",
+              "confidence": 0.9994590878486633,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            },
+            {
+              "label": "Title",
+              "text": "The Social Transformation of American Medicine",
+              "confidence": 0.9997872710227966,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2465,
+      "id": "63d73786-685a-48ab-aa9f-ef3fe559fa5b",
+      "page": 13,
+      "bbox": {
+        "x1": 77,
+        "y1": 672,
+        "x2": 574,
+        "y2": 813
+      },
+      "confidence": 0.9563575387001038,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 77,
+            "y1": 672,
+            "x2": 574,
+            "y2": 813
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "The Social Transformation of American Medicine",
+          "confidence": 0.9997872710227966,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "New York",
+          "confidence": 0.9980794191360474,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "Publisher",
+          "text": "Basic Books",
+          "confidence": 0.9994590878486633,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1982",
+          "confidence": 0.9994691014289856,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "22 Usei livremente as seguintes fontes sobre a medicina na França: Jamous, H. e B. Peloille, \"Changes in the French university-hospital system\". Em J. A. Jackson (ed.) Professions and Professionalization. Cambridge, Cambridge University Press, 1970, 111-152; Waddington, I. \"The role of the hospital in the development of modern medicine: a sociological analysis\". Sociology, 7, 2, May 1973, 211-224; Steudler, François, \"Hôpital, profession médicale et politique hospitalière\". Revue Française de Sociologie, XIV, numéro spécial, 1973, 13-40; Sussman, George D. \"The glut of doctors in mid-nineteenth-century France\". Comparative Studies in Society and History, 19, 3, July 1977, 287-304. Gelfand, Toby, \"A ‘monarchical profession' in the Old Regime: surgeons, ordinary practitioners, and medical professionalization in eighteenth-century France\". Em Gerald L. Geison (ed.), Professions and the French State, 1700-1900. Philadelphia, University of Pennsylvania Press, 1984, 149-180.",
+      "references": [
+        {
+          "text": "Jamous, H. e B. Peloille, \"Changes in the French university-hospital system\". Em J. A. Jackson (ed.) Professions and Professionalization. Cambridge, Cambridge University Press, 1970, 111-152",
+          "confidence": 0.9999946355819702,
+          "start": 67,
+          "end": 257,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Jamous, H.",
+              "confidence": 0.9995073080062866,
+              "start": 67,
+              "end": 77,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Jamous",
+                  "confidence": 0.99574214220047,
+                  "start": 67,
+                  "end": 73,
+                  "id": "38fa4bda-6ffb-43e7-a16a-cfb846d26b57"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "H.",
+                  "confidence": 0.9976626634597778,
+                  "start": 75,
+                  "end": 77,
+                  "id": "b70e3375-c0d6-4ba1-b0c8-f49eb832b10d"
+                }
+              ],
+              "id": "bba5ff70-a0cf-4107-b412-b542b76c67a6"
+            },
+            {
+              "label": "Author",
+              "text": "B. Peloille",
+              "confidence": 0.9992746710777283,
+              "start": 80,
+              "end": 91,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "B.",
+                  "confidence": 0.9956478476524353,
+                  "start": 80,
+                  "end": 82,
+                  "id": "935b41ae-594c-41ed-b7fb-43658cd57a99"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Peloille",
+                  "confidence": 0.997099757194519,
+                  "start": 83,
+                  "end": 91,
+                  "id": "b46bdd00-5e9f-4875-a61f-2411b577e6be"
+                }
+              ],
+              "id": "41a92bb4-2d2a-46f2-aed8-1ca5b54328f8"
+            },
+            {
+              "label": "Title",
+              "text": "\"Changes in the French university-hospital system",
+              "confidence": 0.9998886585235596,
+              "start": 93,
+              "end": 142,
+              "id": "35441dc1-8e1d-42c5-b0eb-f75f7f429792"
+            },
+            {
+              "label": "Editor",
+              "text": "J. A. Jackson",
+              "confidence": 0.999170184135437,
+              "start": 148,
+              "end": 161,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "J. A.",
+                  "confidence": 0.9956733584403992,
+                  "start": 148,
+                  "end": 153,
+                  "id": "a2063141-fd5b-4777-a163-0d4cbe84ca04"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Jackson",
+                  "confidence": 0.9926372766494751,
+                  "start": 154,
+                  "end": 161,
+                  "id": "2c733cce-2709-423a-b0a7-4b7a82463a6b"
+                }
+              ],
+              "id": "c0c22256-25f5-43c1-9757-d1da6eb4b80a"
+            },
+            {
+              "label": "BookTitle",
+              "text": "Professions and Professionalization",
+              "confidence": 0.938492476940155,
+              "start": 168,
+              "end": 203,
+              "id": "ef5731d5-d9df-40e0-983b-0739148ec5be"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Cambridge",
+              "confidence": 0.7640853524208069,
+              "start": 205,
+              "end": 214,
+              "id": "8af2d3bc-3cfe-4e45-b575-114e40080613"
+            },
+            {
+              "label": "Publisher",
+              "text": "Cambridge University Press",
+              "confidence": 0.9996296167373657,
+              "start": 216,
+              "end": 242,
+              "id": "e9536960-1539-4c80-889d-8404157bfcaf"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1970",
+              "confidence": 0.999788224697113,
+              "start": 244,
+              "end": 248,
+              "id": "28e51df8-3083-466c-91cb-f04698a64199"
+            },
+            {
+              "label": "Pages",
+              "text": "111-152",
+              "confidence": 0.9998119473457336,
+              "start": 250,
+              "end": 257,
+              "id": "b5c03a96-2123-49c3-aa0f-39be1f128b91"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "b90293a5-cf5c-420c-a3e3-0f52067e6f63"
+        },
+        {
+          "text": "Waddington, I",
+          "confidence": 0.9999780654907227,
+          "start": 259,
+          "end": 272,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Waddington, I",
+              "confidence": 0.99924635887146,
+              "start": 259,
+              "end": 272,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Waddington",
+                  "confidence": 0.9963712692260742,
+                  "start": 259,
+                  "end": 269,
+                  "id": "bbcfeb33-2e7e-49ed-b634-3e58f7cba60c"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "I",
+                  "confidence": 0.9976733326911926,
+                  "start": 271,
+                  "end": 272,
+                  "id": "cecba4cb-9c9f-470c-8f2e-d6e228655c65"
+                }
+              ],
+              "id": "a7f541b5-bf35-46e0-865e-3270a5b8e1a7"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "4a2b7d4b-7011-43fd-a14a-ad4c8475f492"
+        },
+        {
+          "text": "\"The role of the hospital in the development of modern medicine: a sociological analysis\". Sociology, 7, 2, May 1973, 211-224",
+          "confidence": 0.9999938011169434,
+          "start": 274,
+          "end": 399,
+          "components": [
+            {
+              "label": "Title",
+              "text": "\"The role of the hospital in the development of modern medicine: a sociological analysis\".",
+              "confidence": 0.9998365640640259,
+              "start": 274,
+              "end": 364,
+              "id": "2a2acb8a-0c2a-46d1-ba5a-583b5d355f32"
+            },
+            {
+              "label": "Journal",
+              "text": "Sociology",
+              "confidence": 0.9874332547187805,
+              "start": 365,
+              "end": 374,
+              "id": "ebb9a4f3-bf76-4c3d-bac0-47e4e4f6f2e7"
+            },
+            {
+              "label": "Volume",
+              "text": "7",
+              "confidence": 0.9947840571403503,
+              "start": 376,
+              "end": 377,
+              "id": "65fa7669-7952-420c-90bb-8b508cbd9321"
+            },
+            {
+              "label": "Issue",
+              "text": "2",
+              "confidence": 0.9824963808059692,
+              "start": 379,
+              "end": 380,
+              "id": "bb9118b6-2778-4489-a555-dc3858189dab"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1973",
+              "confidence": 0.9961020946502686,
+              "start": 386,
+              "end": 390,
+              "id": "f7215286-235d-4d83-a2b6-3035ec4c4672"
+            },
+            {
+              "label": "Pages",
+              "text": "211-224",
+              "confidence": 0.9997838139533997,
+              "start": 392,
+              "end": 399,
+              "id": "cc10c101-70e2-4c9d-a02c-ea21cb62f808"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "482ad66e-93f6-4192-8d8f-0785d4fc583f"
+        },
+        {
+          "text": "Steudler, François, \"Hôpital, profession médicale et politique hospitalière\". Revue Française de Sociologie, XIV, numéro spécial, 1973, 13-40",
+          "confidence": 0.9999935626983643,
+          "start": 401,
+          "end": 542,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Steudler, François",
+              "confidence": 0.9991017580032349,
+              "start": 401,
+              "end": 419,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Steudler",
+                  "confidence": 0.9963781237602234,
+                  "start": 401,
+                  "end": 409,
+                  "id": "d2513202-e80a-4dab-8bf9-117508262e4a"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "François",
+                  "confidence": 0.9984947443008423,
+                  "start": 411,
+                  "end": 419,
+                  "id": "ad86377d-cb8f-4ae6-ba70-773f84f1611c"
+                }
+              ],
+              "id": "80cd3d2e-c03a-4cb6-a19b-cf144eacbc14"
+            },
+            {
+              "label": "Title",
+              "text": "\"Hôpital, profession médicale et politique hospitalière\".",
+              "confidence": 0.9998688697814941,
+              "start": 421,
+              "end": 478,
+              "id": "f3a66dfe-e81c-4725-a93d-ef65e7cc7ef0"
+            },
+            {
+              "label": "Journal",
+              "text": "Revue Française de Sociologie",
+              "confidence": 0.9988215565681458,
+              "start": 479,
+              "end": 508,
+              "id": "cb14677e-1748-4708-9a17-f49fb27262d3"
+            },
+            {
+              "label": "Volume",
+              "text": "XIV",
+              "confidence": 0.997774064540863,
+              "start": 510,
+              "end": 513,
+              "id": "11994e73-5a69-46ed-9b5c-de5aca82f5db"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1973",
+              "confidence": 0.9996103644371033,
+              "start": 531,
+              "end": 535,
+              "id": "bdbe1436-6524-4c74-b7af-8d79d0e90b90"
+            },
+            {
+              "label": "Pages",
+              "text": "13-40",
+              "confidence": 0.999636173248291,
+              "start": 537,
+              "end": 542,
+              "id": "d8082440-a09e-49f2-b20d-4609c5055de3"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "7e3a52c8-9894-4833-90d0-1920a85455ce"
+        },
+        {
+          "text": "Sussman, George D. \"The glut of doctors in mid-nineteenth-century France\". Comparative Studies in Society and History, 19, 3, July 1977, 287-304.",
+          "confidence": 0.9999969005584717,
+          "start": 544,
+          "end": 689,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Sussman, George D.",
+              "confidence": 0.9995023012161255,
+              "start": 544,
+              "end": 562,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Sussman",
+                  "confidence": 0.9963366985321045,
+                  "start": 544,
+                  "end": 551,
+                  "id": "a8380644-44bf-4031-a3b1-3834f0d55abc"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "George D.",
+                  "confidence": 0.9985112547874451,
+                  "start": 553,
+                  "end": 562,
+                  "id": "66be6c7c-23df-479e-8597-de95dea4f712"
+                }
+              ],
+              "id": "a352b29b-381f-43a8-81f0-09be752778b1"
+            },
+            {
+              "label": "Title",
+              "text": "\"The glut of doctors in mid-nineteenth-century France\".",
+              "confidence": 0.9998524188995361,
+              "start": 563,
+              "end": 618,
+              "id": "19236029-8e67-49f5-8d37-03688d532498"
+            },
+            {
+              "label": "Journal",
+              "text": "Comparative Studies in Society and History",
+              "confidence": 0.9987780451774597,
+              "start": 619,
+              "end": 661,
+              "id": "4592df4a-80dd-4456-8510-696504ce43fc"
+            },
+            {
+              "label": "Volume",
+              "text": "19,",
+              "confidence": 0.9938913583755493,
+              "start": 663,
+              "end": 666,
+              "id": "88c00ac3-baa6-4cf8-bc5a-f73b457f3c26"
+            },
+            {
+              "label": "Issue",
+              "text": "3",
+              "confidence": 0.8690815567970276,
+              "start": 667,
+              "end": 668,
+              "id": "709771d4-2341-4298-b38b-ad858963ca04"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1977",
+              "confidence": 0.9993991851806641,
+              "start": 675,
+              "end": 679,
+              "id": "a1c84a96-86b5-457e-ba25-ba4316980579"
+            },
+            {
+              "label": "Pages",
+              "text": "287-304",
+              "confidence": 0.999454915523529,
+              "start": 681,
+              "end": 688,
+              "id": "f04c6c9e-ddb2-418c-906e-d249359c8c76"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "32a5d6a8-0252-4260-b9d3-22fb5c469780"
+        },
+        {
+          "text": "Gelfand, Toby, \"A ‘monarchical profession' in the Old Regime: surgeons, ordinary practitioners, and medical professionalization in eighteenth-century France\". Em Gerald L. Geison (ed.), Professions and the French State, 1700-1900. Philadelphia, University of Pennsylvania Press, 1984, 149-180.",
+          "confidence": 0.9999945163726807,
+          "start": 690,
+          "end": 983,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gelfand, Toby",
+              "confidence": 0.9995852112770081,
+              "start": 690,
+              "end": 703,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gelfand",
+                  "confidence": 0.9970777034759521,
+                  "start": 690,
+                  "end": 697,
+                  "id": "cda0b38e-60a4-4368-902e-05ba974e786f"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "Toby",
+                  "confidence": 0.998175859451294,
+                  "start": 699,
+                  "end": 703,
+                  "id": "7b34fdc5-0b0a-4828-b212-c26e506dd28a"
+                }
+              ],
+              "id": "4808c83b-6b00-4c4b-810d-d9fe0a1770ac"
+            },
+            {
+              "label": "Title",
+              "text": "\"A ‘monarchical profession' in the Old Regime: surgeons, ordinary practitioners, and medical professionalization in eighteenth-century France\".",
+              "confidence": 0.9999063014984131,
+              "start": 705,
+              "end": 848,
+              "id": "d4f919b8-f542-47f9-a9c2-c7f68f18462e"
+            },
+            {
+              "label": "Editor",
+              "text": "Gerald L. Geison",
+              "confidence": 0.9990226030349731,
+              "start": 852,
+              "end": 868,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Gerald L.",
+                  "confidence": 0.9978078007698059,
+                  "start": 852,
+                  "end": 861,
+                  "id": "8df2325f-45a4-463b-963f-5241b9aefd2b"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Geison",
+                  "confidence": 0.9920030832290649,
+                  "start": 862,
+                  "end": 868,
+                  "id": "014a4810-daea-447f-82f7-6343806b635d"
+                }
+              ],
+              "id": "a5e04c91-8360-4976-9eff-4a776b91c240"
+            },
+            {
+              "label": "BookTitle",
+              "text": "Professions and the French State, 1700-1900",
+              "confidence": 0.9990066885948181,
+              "start": 876,
+              "end": 919,
+              "id": "e6319e29-98ff-4698-83c7-147bbbf7c5e8"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Philadelphia",
+              "confidence": 0.9984318614006042,
+              "start": 921,
+              "end": 933,
+              "id": "5f0c18be-a00a-4d0a-b3a4-aca518444cb0"
+            },
+            {
+              "label": "Publisher",
+              "text": "University of Pennsylvania Press",
+              "confidence": 0.9996793270111084,
+              "start": 935,
+              "end": 967,
+              "id": "1d4d552c-7b91-4d20-a8eb-2081bd2d699f"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1984",
+              "confidence": 0.9997156262397766,
+              "start": 969,
+              "end": 973,
+              "id": "e4f1464c-b438-45b4-9a94-b2a0c9ecac9e"
+            },
+            {
+              "label": "Pages",
+              "text": "149-180",
+              "confidence": 0.9995347261428833,
+              "start": 975,
+              "end": 982,
+              "id": "ff171c95-84a5-497f-8280-1d29746a9896"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "74f0cf33-2b7f-4f05-9062-01e8bf945cf0"
+        }
+      ],
+      "summary": {
+        "ref_count": 6,
+        "total_components": 37,
+        "refs_with_components": 6
+      },
+      "inference_time_seconds": 1.1852,
+      "id": "1a992d3e-e0bf-47bd-a31c-7519e3ef5c54",
+      "page": 14,
+      "bbox": {
+        "x1": 18,
+        "y1": 569,
+        "x2": 512,
+        "y2": 817
+      },
+      "confidence": 0.9575170874595642,
+      "spans": [
+        {
+          "page": 14,
+          "bbox": {
+            "x1": 18,
+            "y1": 569,
+            "x2": 512,
+            "y2": 817
+          }
+        }
+      ]
+    },
+    {
+      "text": "23 A expressão é de Matthew Ramsey, \"The Politics of Professional Monopoly in Nineteenth-Century Medicine: The French Model and Its Rivals\". Em Gerald L. Geison (ed.), Professions and the French State, 1700-1900. Philadelphia, University of Pennsylvania Press, 1984, 225-305.",
+      "references": [
+        {
+          "text": "Matthew Ramsey, \"The Politics of Professional Monopoly in Nineteenth-Century Medicine: The French Model and Its Rivals\". Em Gerald L. Geison (ed.), Professions and the French State, 1700-1900. Philadelphia, University of Pennsylvania Press, 1984, 225-305.",
+          "confidence": 0.9999951124191284,
+          "start": 20,
+          "end": 275,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Matthew Ramsey",
+              "confidence": 0.9989610910415649,
+              "start": 20,
+              "end": 34,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Matthew",
+                  "confidence": 0.9981409311294556,
+                  "start": 20,
+                  "end": 27,
+                  "id": "4b6f2b1f-6478-49dd-997d-e21d781c89d6"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Ramsey",
+                  "confidence": 0.9964619278907776,
+                  "start": 28,
+                  "end": 34,
+                  "id": "89027e74-8cd6-4e1f-8cd5-147d5dab2eb8"
+                }
+              ],
+              "id": "80f4d2c1-0c43-4645-b808-852860bdcd50"
+            },
+            {
+              "label": "Title",
+              "text": "\"",
+              "confidence": 0.722707211971283,
+              "start": 36,
+              "end": 37,
+              "id": "ad24c4af-f96e-4896-a21a-b27eba8eb936"
+            },
+            {
+              "label": "Title",
+              "text": "Politics of Professional Monopoly in Nineteenth-Century Medicine: The French Model and Its Rivals",
+              "confidence": 0.9998605251312256,
+              "start": 41,
+              "end": 138,
+              "id": "419dc83a-0ebb-401c-bdc2-0ffdcce55512"
+            },
+            {
+              "label": "Editor",
+              "text": "Gerald L. Geison",
+              "confidence": 0.9989864230155945,
+              "start": 144,
+              "end": 160,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Gerald L.",
+                  "confidence": 0.9978078007698059,
+                  "start": 144,
+                  "end": 153,
+                  "id": "f27921db-927b-4495-b1ef-700be1667e01"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Geison",
+                  "confidence": 0.9920030832290649,
+                  "start": 154,
+                  "end": 160,
+                  "id": "f9219b9f-8f08-49e4-a081-85b603538a6b"
+                }
+              ],
+              "id": "494a587b-532c-437a-8dda-de61667c1fa8"
+            },
+            {
+              "label": "BookTitle",
+              "text": "Professions and the French State, 1700-1900",
+              "confidence": 0.998991072177887,
+              "start": 168,
+              "end": 211,
+              "id": "4e714453-653d-4a6b-b2f6-c11100d9e901"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Philadelphia",
+              "confidence": 0.998272180557251,
+              "start": 213,
+              "end": 225,
+              "id": "a2f8ad14-ecd0-4d70-82ee-33eafe7b1621"
+            },
+            {
+              "label": "Publisher",
+              "text": "University of Pennsylvania Press",
+              "confidence": 0.9996610879898071,
+              "start": 227,
+              "end": 259,
+              "id": "3406108f-8b3a-484a-94ed-cd93c0b25629"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1984",
+              "confidence": 0.999798595905304,
+              "start": 261,
+              "end": 265,
+              "id": "a2de1e45-e8bf-4235-a338-3195d9f48af2"
+            },
+            {
+              "label": "Pages",
+              "text": "225-305",
+              "confidence": 0.9996435642242432,
+              "start": 267,
+              "end": 274,
+              "id": "cbf8493d-5503-4bc5-8953-fa9387e63aed"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "f37796d1-cca7-48fd-826c-6628ce7ffbd5"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 9,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2963,
+      "id": "c0e5cc91-024b-4238-b276-737b8b528914",
+      "page": 14,
+      "bbox": {
+        "x1": 18,
+        "y1": 569,
+        "x2": 512,
+        "y2": 817
+      },
+      "confidence": 0.9575170874595642,
+      "spans": [
+        {
+          "page": 14,
+          "bbox": {
+            "x1": 18,
+            "y1": 569,
+            "x2": 512,
+            "y2": 817
+          }
+        }
+      ]
+    },
+    {
+      "text": "24 Em 1807, o número de hospitalizados seria de 37.473; em 1817, 41.000; em 1827, 53.000 e 83.643 em 1843. Para se ter uma idéia da magnitude destes números: em 1851 havia 7.619 hospitalizados na Inglaterra. Estas estatísticas estão em Waddington, op. cit.",
+      "references": [
+        {
+          "text": "Waddington, op. cit.",
+          "confidence": 0.9998630285263062,
+          "start": 236,
+          "end": 256,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Waddington",
+              "confidence": 0.999081015586853,
+              "start": 236,
+              "end": 246,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Waddington",
+                  "confidence": 0.9945530891418457,
+                  "start": 236,
+                  "end": 246,
+                  "id": "0b629fe6-f8f1-44d0-a043-8264d14863aa"
+                }
+              ],
+              "id": "924a8faa-a162-42f0-ae92-fe6965270307"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit.",
+              "confidence": 0.9996114373207092,
+              "start": 248,
+              "end": 256,
+              "id": "bbf871ae-dc5c-47bb-971c-bf831b42c2fa"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "e6c37cd1-621a-4ce5-9b77-97f971121354",
+          "inferred_from": "4a2b7d4b-7011-43fd-a14a-ad4c8475f492",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Waddington, I"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2457,
+      "id": "8d6fcbab-93be-45cb-a796-ca00ab6a25e3",
+      "page": 15,
+      "bbox": {
+        "x1": 53,
+        "y1": 695,
+        "x2": 548,
+        "y2": 818
+      },
+      "confidence": 0.9498317241668701,
+      "spans": [
+        {
+          "page": 15,
+          "bbox": {
+            "x1": 53,
+            "y1": 695,
+            "x2": 548,
+            "y2": 818
+          }
+        }
+      ]
+    },
+    {
+      "text": "25 Quando o governo, por volta de 1840, tentou colocar limites à facilidade com que se dispunha para necrópsias dos corpos dos pacientes que faleciam, os médicos forçaram o recuo das autoridades. Muitos médicos ingleses deslocavam-se para Paris atraídos por tal liberalidade. Ver Waddington, op. cit.",
+      "references": [
+        {
+          "text": "Waddington, op. cit",
+          "confidence": 0.9999516010284424,
+          "start": 280,
+          "end": 299,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Waddington",
+              "confidence": 0.9990004897117615,
+              "start": 280,
+              "end": 290,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Waddington",
+                  "confidence": 0.9945530891418457,
+                  "start": 280,
+                  "end": 290,
+                  "id": "d40c0287-b85e-41c4-9872-161a31231c25"
+                }
+              ],
+              "id": "d2b12d1e-b610-4b81-aa96-7c829fd3d231"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "op. cit",
+              "confidence": 0.9993795156478882,
+              "start": 292,
+              "end": 299,
+              "id": "5e0bf3ad-84d8-46ff-9259-96ba7b77d04e"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "3c365902-0244-40c7-ad55-a5921659b22c",
+          "inferred_from": "4a2b7d4b-7011-43fd-a14a-ad4c8475f492",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "Waddington, I"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2462,
+      "id": "4196f70a-d695-468f-b2e6-e7d7ff1e182f",
+      "page": 15,
+      "bbox": {
+        "x1": 53,
+        "y1": 695,
+        "x2": 548,
+        "y2": 818
+      },
+      "confidence": 0.9498317241668701,
+      "spans": [
+        {
+          "page": 15,
+          "bbox": {
+            "x1": 53,
+            "y1": 695,
+            "x2": 548,
+            "y2": 818
+          }
+        }
+      ]
+    },
+    {
+      "text": "26 Jewson, N. D., \"The disappearance of the sick-man from medical cosmology, 1770-1870\". Sociology, 10, 2. May 1976, 225-244. Já Figlio observa que a relação médico-paciente evoluiu para uma \"degradação da noção de um self que se estende num volume corpóreo singular e inviolável. Figlio, K. \"The historiography of scientific medicine: an invitation to the human sciences\". Comparative Studies in Society and History, 19, 3, July 1977, p. 262-286.",
+      "references": [
+        {
+          "text": "Jewson, N. D., \"The disappearance of the sick-man from medical cosmology, 1770-1870\". Sociology, 10, 2. May 1976, 225-244.",
+          "confidence": 0.9999958276748657,
+          "start": 3,
+          "end": 125,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Jewson, N. D.",
+              "confidence": 0.9995591044425964,
+              "start": 3,
+              "end": 16,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Jewson",
+                  "confidence": 0.9946436882019043,
+                  "start": 3,
+                  "end": 9,
+                  "id": "8b70a43f-4572-4618-bf89-5895a3022d4a"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "N. D.",
+                  "confidence": 0.9977654218673706,
+                  "start": 11,
+                  "end": 16,
+                  "id": "658872bc-91c0-49ae-a35a-f7c7858af187"
+                }
+              ],
+              "id": "e580d208-8c6e-42cf-99ee-441f809802c2"
+            },
+            {
+              "label": "Title",
+              "text": "\"The disappearance of the sick-man from medical cosmology, 1770-1870\".",
+              "confidence": 0.9998787641525269,
+              "start": 18,
+              "end": 88,
+              "id": "af9c4638-ff00-472a-9ab3-0c87a77168a0"
+            },
+            {
+              "label": "Journal",
+              "text": "Sociology",
+              "confidence": 0.996862530708313,
+              "start": 89,
+              "end": 98,
+              "id": "470063cf-0e94-4fa3-b3b3-7f622e349ae8"
+            },
+            {
+              "label": "Volume",
+              "text": "10",
+              "confidence": 0.9959432482719421,
+              "start": 100,
+              "end": 102,
+              "id": "d59ef3c7-8bdd-4ae6-a037-bac3f7574f8d"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1976",
+              "confidence": 0.9991288781166077,
+              "start": 111,
+              "end": 115,
+              "id": "77f8fefe-1bbd-4d9e-afeb-40ac8b854395"
+            },
+            {
+              "label": "Pages",
+              "text": "225-244",
+              "confidence": 0.9996750354766846,
+              "start": 117,
+              "end": 124,
+              "id": "d61ff857-253c-498f-87ae-d89715bc355e"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "85c01bca-b960-4eb6-94b4-e996a57de4b0"
+        },
+        {
+          "text": "Figlio, K. \"The historiography of scientific medicine: an invitation to the human sciences\". Comparative Studies in Society and History, 19, 3, July 1977, p. 262-286",
+          "confidence": 0.9999932050704956,
+          "start": 281,
+          "end": 446,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Figlio, K.",
+              "confidence": 0.9994730353355408,
+              "start": 281,
+              "end": 291,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Figlio",
+                  "confidence": 0.9945205450057983,
+                  "start": 281,
+                  "end": 287,
+                  "id": "976c1826-e62c-4df4-8344-2ea1e5e2e3a2"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "K.",
+                  "confidence": 0.9973199963569641,
+                  "start": 289,
+                  "end": 291,
+                  "id": "a2d9e272-62f8-4232-89c5-1030542655d6"
+                }
+              ],
+              "id": "9470fa8c-14a9-484b-a8b7-6cae8604ae8d"
+            },
+            {
+              "label": "Title",
+              "text": "\"The historiography of scientific medicine: an invitation to the human sciences\".",
+              "confidence": 0.9998420476913452,
+              "start": 292,
+              "end": 373,
+              "id": "70e4d534-4cc6-42be-a53a-5d8ea6208ec7"
+            },
+            {
+              "label": "Journal",
+              "text": "Comparative Studies in Society and History",
+              "confidence": 0.9986120462417603,
+              "start": 374,
+              "end": 416,
+              "id": "efa60957-642f-4299-91a5-2825b089670b"
+            },
+            {
+              "label": "Volume",
+              "text": "19,",
+              "confidence": 0.9911613464355469,
+              "start": 418,
+              "end": 421,
+              "id": "9c9763d8-d56c-4358-9373-6130fb2c3dbe"
+            },
+            {
+              "label": "Issue",
+              "text": "3",
+              "confidence": 0.8748109936714172,
+              "start": 422,
+              "end": 423,
+              "id": "d411382a-363d-4cd3-8ae2-c12aa61e7349"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1977",
+              "confidence": 0.9993307590484619,
+              "start": 430,
+              "end": 434,
+              "id": "a01c7a6b-9ed3-41d5-b0a5-72882e86c093"
+            },
+            {
+              "label": "Pages",
+              "text": "262-286",
+              "confidence": 0.9997527003288269,
+              "start": 439,
+              "end": 446,
+              "id": "210e4fec-7f9c-42cc-a6f4-3d890751dbe0"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "84a86d88-0a5b-4ba6-bcbd-21de84051523"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 13,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.3949,
+      "id": "b6b4c842-529e-4dbb-8dbb-780b099a80c1",
+      "page": 16,
+      "bbox": {
+        "x1": 41,
+        "y1": 734,
+        "x2": 535,
+        "y2": 820
+      },
+      "confidence": 0.9458048343658447,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 41,
+            "y1": 734,
+            "x2": 535,
+            "y2": 820
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "input_file": "machado-1995.pdf",
+    "total_footnotes_processed": 26,
+    "total_references_detected": 35,
+    "total_components_extracted": 153,
+    "references_with_components": 35,
+    "footnotes_with_inference": 0,
+    "total_inferred_components": 0,
+    "citation_type_distribution": {
+      "normal": 19,
+      "ibidem": 0,
+      "opus_citatum": 16
+    },
+    "references_split_multi_work": 0,
+    "processing_date": "2026-12-08T17:50:27.274857",
+    "processing_time_seconds": 27.21,
+    "od_inference_time_seconds": 0.3689,
+    "ocr_inference_time_seconds": 17.3819,
+    "models_used": [
+      "YOLOv8",
+      "Enhanced_NER_Reference_BERT",
+      "Enhanced_NER_Component_BERT"
+    ],
+    "debug_mode": false,
+    "structure": "enhanced_hierarchical_references_with_citation_type_classification_and_author_matching",
+    "version": "2.0",
+    "success_rates": {
+      "footnote_detection": "26 footnotes",
+      "reference_detection": "35 references",
+      "component_extraction": "153 components",
+      "component_coverage": "35/35 (100.0%)",
+      "enhanced_processing": "0 ibidem + 16 opus citatum with 0 inferred components"
+    }
+  }
+}

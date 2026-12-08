@@ -1,0 +1,1785 @@
+{
+  "results": [
+    {
+      "text": "7 Ben interesante, en especial este último, para todo canto ten a ver coa correlación entre a recepción crítica inmediata ou mediata (unha forma de transdución entre as moitas posíbeis) e a repercusión deses textos críticos na historiografía literaria tamén próxima ou afastada. Téñase presente que nalgúns casos a historia literaria se constitúe como unha especie de precipitado ou aluvión de textos críticos, en parte da autoría do propio historiador e en parte escritos ao longo do tempo por terceiras persoas e resumidos, adaptados e/ou discutidos por aquel. Outro debate sería se ese resultado é propiamente historia literaria ou non o é. A inversión dese problema parece se callar máis premente. Cabe formulala así: hai historia literaria non-crítica? E mesmo: hai posibilidade de historia literaria non-teórica ou ateórica? A miña resposta ao conxunto destas prequntas, de todas elas, é resoltamente neqativa.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.199,
+      "id": "5af24b23-d6ca-4e6d-8ec2-661c5795be5d",
+      "page": 1,
+      "bbox": {
+        "x1": 80,
+        "y1": 485,
+        "x2": 371,
+        "y2": 590
+      },
+      "confidence": 0.8777875900268555,
+      "spans": [
+        {
+          "page": 1,
+          "bbox": {
+            "x1": 80,
+            "y1": 485,
+            "x2": 371,
+            "y2": 590
+          }
+        }
+      ]
+    },
+    {
+      "text": "8 Genette equiparou a transtextualidade ao que a tradición anterior, de maneira significada Michael Riffaterre, chamara intertextualidade. E aproveitou a ocasión para afear a esa mesma tradición a concentración nos fenómenos de tipo frástico, estilístico ou en xeral microestrutural. Razoou, así, que habería que ampliar o campo da transtextualidade ás outras catro parcelas por el sinaladas, nunca estancas nin incomunicadas entre si. A paratextualidade comprendería para Genette as relacións entre a obra en canto totalidade e os seus paratextos (título, prólogo, epígrafes, notas de rodapé, etc.).",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0994,
+      "id": "e666a1c5-063f-4aaa-85a6-af8ef6092412",
+      "page": 2,
+      "bbox": {
+        "x1": 80,
+        "y1": 440,
+        "x2": 372,
+        "y2": 587
+      },
+      "confidence": 0.8888749480247498,
+      "spans": [
+        {
+          "page": 2,
+          "bbox": {
+            "x1": 80,
+            "y1": 440,
+            "x2": 372,
+            "y2": 587
+          }
+        }
+      ]
+    },
+    {
+      "text": "9 Non poucas veces con concesións pretensiosas, ilusorias ou mesmo mendaces, polo que cabería falar de algo semellante a unha ‘falacia prologal’, como elemento de fascinación que aspira a lexitimar procedementos metodolóxicos, a alaudarse de determinados méritos ou simplemente a anoar con pretendida eficacia a atención lectora.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.099,
+      "id": "72c6a5d7-0331-4144-9a99-17efa0d59d41",
+      "page": 2,
+      "bbox": {
+        "x1": 80,
+        "y1": 440,
+        "x2": 372,
+        "y2": 587
+      },
+      "confidence": 0.8888749480247498,
+      "spans": [
+        {
+          "page": 2,
+          "bbox": {
+            "x1": 80,
+            "y1": 440,
+            "x2": 372,
+            "y2": 587
+          }
+        }
+      ]
+    },
+    {
+      "text": "10 Naturalmente, hai que conceder que outras veces, as menos, o prólogo historiográfico-literario forma parte do que Borges ([1975] 1998, 9) describiu como «oratoria de sobremesa», etiqueta na que resoará unha recoñecida práctica pública cultivada en sentido ‘antipoético’ por Nicanor Parra.",
+      "references": [
+        {
+          "text": "Borges ([1975] 1998, 9)",
+          "confidence": 0.9997085928916931,
+          "start": 117,
+          "end": 140,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Borges",
+              "confidence": 0.9984307885169983,
+              "start": 117,
+              "end": 123,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Borges",
+                  "confidence": 0.9932460188865662,
+                  "start": 117,
+                  "end": 123,
+                  "id": "71b9b61b-1c28-4318-800e-8d913d4a8d1b"
+                }
+              ],
+              "id": "9beba9e7-ba61-492a-bc9b-064fcdc8ab75"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1975",
+              "confidence": 0.9854810833930969,
+              "start": 126,
+              "end": 130,
+              "id": "e363d27f-8a9a-44d4-928e-38fa1325297a"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1998",
+              "confidence": 0.9628318548202515,
+              "start": 132,
+              "end": 136,
+              "id": "01e6fc16-3bd9-4443-abc8-df2b123a6767"
+            },
+            {
+              "label": "Pages",
+              "text": "9)",
+              "confidence": 0.9984800219535828,
+              "start": 138,
+              "end": 140,
+              "id": "5301956d-20ce-4996-b5bf-611caf9b6f21"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "6e3ea483-cced-4a58-bf1b-e90158e01a4e"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2478,
+      "id": "8217a9bd-b589-4aa6-9b72-ae1e1e29a3e8",
+      "page": 2,
+      "bbox": {
+        "x1": 80,
+        "y1": 440,
+        "x2": 372,
+        "y2": 587
+      },
+      "confidence": 0.8888749480247498,
+      "spans": [
+        {
+          "page": 2,
+          "bbox": {
+            "x1": 80,
+            "y1": 440,
+            "x2": 372,
+            "y2": 587
+          }
+        }
+      ]
+    },
+    {
+      "text": "11 En proxectos de autoría múltiple ou dunha complexidade especial óptase ás veces por unha seriación dos elementos paratextuais que establecen diálogo coa tradición historiográfica anterior e/ou problematizan o acto e os resultados historiográficos. E o caso, por exemplo, da publicación Literary Cultures of Latin America. A Comparative History, coordinada por Mario J. Valdés e Djelal Kadir (2004). Nas páxinas prologais do primeiro volume localízanse sucesivamente os apartados «Introduction: beyond Literary History», a cargo de Mario J. Valdés (XVII-XXV); «Series overview: Rethinking Literary History -comparatively», por Mario J. Valdés e Linda Hutcheon (XXVII-XXX); «History after history», por Djelal Kadir (XXXI-XXXVI); e finalmente a introdución específica ao primeiro volume da serie, a cargo de Luisa Campuzano, co título «For a more inclusive Literary History of Latin America» (XXXVII-XLII). En relación con este operativo faise preciso lembrar a posición teórica de Valdés a propósito do que -retomando a noción de Paul Ricœur- denominou 'historia efectiva', caracterizada pola natureza aberta de toda empresa historiográfica e por unha comprensión plural da interpretación histórica, na cal se fai fundamental asumir que facer historia responde á conxunción de dous cometidos diferentes e complementarios. O primeiro sería o de reconstruír, nalqunha medida, o ocorrido no pasado. O segundo suporía construír na contemporaneidade o significado actual daguel pasado e tamén dos sucesivos relatos historiográficos a el asociados; isto último entre o momento do seu efectivo transcurso histórico e o momento en que o historiador se dispuxo a dialogar con esa tradición de textos, máis ou menos ampla, e coas súas condicións específicas de escritura. Xustamente por este motivo o primeiro dos textos prologais de Valdés establecía un diálogo directo e inmediato, xa na primeira páxina, con algunhas das referencias bibliográficas que se entenden fundadoras ou constitutivas da tradición coa que se dispuña a entrar en debate desde a súa propia proposta: Pedro Henríquez Ureña, Enrigue Anderson-Imbert, A. James Arnold ou Sara Castro-Klaren, entre outros. Isto supón admitir, e parece esixíbel antes que plausíbel, que o historiador fala tamén -sempre- perante unha tradición de saber académico e de intervención sociocultural e política.",
+      "references": [
+        {
+          "text": "és",
+          "confidence": 0.7369866967201233,
+          "start": 376,
+          "end": 378,
+          "components": [],
+          "citation_type": "normal",
+          "id": "916a9c23-d22b-4c81-a7e2-a3b1536850b3"
+        },
+        {
+          "text": "Djelal Kadir (2004)",
+          "confidence": 0.9862231612205505,
+          "start": 381,
+          "end": 400,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Djelal Kadir",
+              "confidence": 0.9984867572784424,
+              "start": 381,
+              "end": 393,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Djelal",
+                  "confidence": 0.9959995746612549,
+                  "start": 381,
+                  "end": 387,
+                  "id": "9617aebf-7805-4f11-bd08-cb739e7ed06f"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Kadir",
+                  "confidence": 0.9943905472755432,
+                  "start": 388,
+                  "end": 393,
+                  "id": "42a3f61b-a2bd-467a-a5f8-ebdf365d1ce7"
+                }
+              ],
+              "id": "43356ca8-f4c9-4a3f-8e4f-91c7fb9d98ee"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "(2004)",
+              "confidence": 0.9994860887527466,
+              "start": 394,
+              "end": 400,
+              "id": "5065922c-94b5-4686-b8d6-69563dc2774f"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "c6e85369-a831-4b41-8eb1-63dfd4031ecc"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.6452,
+      "id": "60797911-c1ba-4ee7-9e2c-b98c0b75c571",
+      "page": 3,
+      "bbox": {
+        "x1": 81,
+        "y1": 263,
+        "x2": 372,
+        "y2": 592
+      },
+      "confidence": 0.8905476331710815,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 81,
+            "y1": 263,
+            "x2": 372,
+            "y2": 592
+          }
+        }
+      ]
+    },
+    {
+      "text": "12 É peculiar o xeito en que esa posibilidade de incorporación do debate teórico alcanza a hipertrofia cando nalgún sentido se reprimiu anteriormente a normal atención a posíbeis áreas de conflito epistemolóxico ou académico. Resulta paradigmática ao respecto a desmedida solución encontrada por Juan Luis Alborg no seu volume satírico Sobre crítica y críticos. Historia de la literatura española: Paréntesis teórico que apenas tiene que ver con la presente historia (1991), que dá continuidade, cun groso volume de 1006 páxinas, ao resto de volumes da colección.",
+      "references": [
+        {
+          "text": "Sobre crítica y críticos. Historia de la literatura española: Paréntesis teórico que apenas tiene que ver con la presente historia",
+          "confidence": 0.9996551275253296,
+          "start": 336,
+          "end": 466,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Sobre crítica y críticos.",
+              "confidence": 0.9901837706565857,
+              "start": 336,
+              "end": 361,
+              "id": "a5a11e0a-7f1d-4d21-a072-6a010ea0f87c"
+            },
+            {
+              "label": "Title",
+              "text": "de la literatura española: Paréntesis teórico que apenas tiene que ver con la presente historia",
+              "confidence": 0.9995073080062866,
+              "start": 371,
+              "end": 466,
+              "id": "75a311d0-4b4c-43ce-b41b-439fc4f9326b"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "49006c8e-f779-4b56-a325-da55fffa73ae"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1979,
+      "id": "36d39d34-32ca-44f3-8446-0a1ba7a7e61c",
+      "page": 3,
+      "bbox": {
+        "x1": 81,
+        "y1": 263,
+        "x2": 372,
+        "y2": 592
+      },
+      "confidence": 0.8905476331710815,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 81,
+            "y1": 263,
+            "x2": 372,
+            "y2": 592
+          }
+        }
+      ]
+    },
+    {
+      "text": "13 A periodización é outro asunto merecedor, de seu, de análises comparadas sobre o ámbito xeocultural que aquí se debate. Son de moita utilidade panorámicas como a fornecida por Joaquim Molas (1986).",
+      "references": [
+        {
+          "text": "Joaquim Molas (1986)",
+          "confidence": 0.9984170198440552,
+          "start": 179,
+          "end": 199,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Joaquim Molas",
+              "confidence": 0.9963298439979553,
+              "start": 179,
+              "end": 192,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Joaquim",
+                  "confidence": 0.998291552066803,
+                  "start": 179,
+                  "end": 186,
+                  "id": "aa4d1784-a88f-42c8-9c0a-6263edf87622"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Molas",
+                  "confidence": 0.9954665899276733,
+                  "start": 187,
+                  "end": 192,
+                  "id": "30ce8d6a-cc11-4d89-9b69-73c60b752fc2"
+                }
+              ],
+              "id": "ed94ea1f-f0ad-41fd-a4e0-b4c479041a90"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "(1986)",
+              "confidence": 0.9996053576469421,
+              "start": 193,
+              "end": 199,
+              "id": "e4d44ccc-99ee-4834-a762-39ab2b17f477"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "c197b7b2-538f-41f8-bbbb-1fd060d779a7"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2483,
+      "id": "dc44e38e-db23-4b0f-a287-9de834b22f3e",
+      "page": 4,
+      "bbox": {
+        "x1": 81,
+        "y1": 515,
+        "x2": 370,
+        "y2": 588
+      },
+      "confidence": 0.7029416561126709,
+      "spans": [
+        {
+          "page": 4,
+          "bbox": {
+            "x1": 81,
+            "y1": 515,
+            "x2": 370,
+            "y2": 588
+          }
+        }
+      ]
+    },
+    {
+      "text": "14 Para o caso galego, neste apartado específico, resultan tan relevantes como esta epígrafe o conxunto dos dous primeiros capítulos do volume Literatura qalega contemporánea (Problemas de método e interpretación), de Francisco Rodríguez Sánchez (1990, 5-39).",
+      "references": [
+        {
+          "text": "Literatura qalega contemporánea (Problemas de método e interpretación), de Francisco Rodríguez Sánchez (1990, 5-39)",
+          "confidence": 0.9999622106552124,
+          "start": 143,
+          "end": 258,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Literatura qalega contemporánea (Problemas de método e interpretación),",
+              "confidence": 0.9998165965080261,
+              "start": 143,
+              "end": 214,
+              "id": "bc479009-4b34-4822-a321-a27686a119fe"
+            },
+            {
+              "label": "Author",
+              "text": "Francisco Rodríguez Sánchez",
+              "confidence": 0.9816715121269226,
+              "start": 218,
+              "end": 245,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Francisco",
+                  "confidence": 0.9977188110351562,
+                  "start": 218,
+                  "end": 227,
+                  "id": "f81308e3-f32a-4774-8377-6ac07264e3a2"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Rodríguez Sánchez",
+                  "confidence": 0.9896025061607361,
+                  "start": 228,
+                  "end": 245,
+                  "id": "64c38c4d-4519-42db-813a-a0bc06b3c271"
+                }
+              ],
+              "id": "66c0e007-7f6f-4f19-b377-312519e5c04a"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1990",
+              "confidence": 0.9995909333229065,
+              "start": 247,
+              "end": 251,
+              "id": "d93da634-2adb-4584-8ff1-add6220017ed"
+            },
+            {
+              "label": "Pages",
+              "text": "5-39)",
+              "confidence": 0.9996144771575928,
+              "start": 253,
+              "end": 258,
+              "id": "c7edd426-48ac-4a92-832c-f614bb1b88c8"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "90e74f9c-ab30-4343-a4c7-4451ceed863f"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2488,
+      "id": "4337aa3d-20be-485b-aae9-0fc85eb1c9d9",
+      "page": 4,
+      "bbox": {
+        "x1": 81,
+        "y1": 515,
+        "x2": 370,
+        "y2": 588
+      },
+      "confidence": 0.7029416561126709,
+      "spans": [
+        {
+          "page": 4,
+          "bbox": {
+            "x1": 81,
+            "y1": 515,
+            "x2": 370,
+            "y2": 588
+          }
+        }
+      ]
+    },
+    {
+      "text": "16 Son escasos os exemplos que cabería aducir, nas series historiográficas aquí consideradas, en que exista concreción, cando menos referenciada, dalqunha das pontes posíbeis con esas formas neohistoriográficas. Un deses exemplos sería a Historia de la literatura vasca de Urquizu Sarasua et al. (2000), onde se menciona expresamente, nas «Notas preliminares» (18), a necesidade de tomar nota de rumbos como o da historia das mentalidades.",
+      "references": [
+        {
+          "text": "Urquizu Sarasua et al. (2000)",
+          "confidence": 0.9998451471328735,
+          "start": 273,
+          "end": 302,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Urquizu Sarasua et al.",
+              "confidence": 0.9991722106933594,
+              "start": 273,
+              "end": 295,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Urquizu",
+                  "confidence": 0.9969165325164795,
+                  "start": 273,
+                  "end": 280,
+                  "id": "d7a9273f-180e-4844-aac0-6b4196e14fbc"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Sarasua",
+                  "confidence": 0.9954829216003418,
+                  "start": 281,
+                  "end": 288,
+                  "id": "655a3767-1925-4d06-9da9-f81de79eb4d5"
+                }
+              ],
+              "id": "48bb4406-284e-4b26-ad3f-0589a4718ed2"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "(2000)",
+              "confidence": 0.9997255206108093,
+              "start": 296,
+              "end": 302,
+              "id": "bd544145-317d-44cd-a8d8-e25b8e71c24b"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "1166c2a1-0d45-4b29-8473-61c2f6ae589a"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2486,
+      "id": "0e4c5402-a1d1-4830-b3e4-27c17767594d",
+      "page": 8,
+      "bbox": {
+        "x1": 80,
+        "y1": 529,
+        "x2": 369,
+        "y2": 588
+      },
+      "confidence": 0.6512786149978638,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 80,
+            "y1": 529,
+            "x2": 369,
+            "y2": 588
+          }
+        }
+      ]
+    },
+    {
+      "text": "17 Desde outros puntos de vista asumiuno tamén Elias Amezaga (1989) en relación coa literatura vasca. Baixo postulados atentos a unha comprensión posnacional da cultura e da literatura, esta posición deféndena máis recentemente analistas como Joseba Gabilondo, con aplicacións tanto á literatura vasca (Gabilondo 2016; 2019) como á literatura qalega (Gabilondo 2009; 2011; cf. Hooper 2005; 2011; Miquélez Carballeira, Hooper 2009; Retolaza 2009). Con posterioridade á publicación orixinal deste artigo en 2010, tiven oportunidade de discutir algúns dos presupostos de Gabilondo noutro lugar (Casas 2019, 47-8). Véxase tamén o indicado na parte final da epígrafe «O sistema-único en perspectiva funcionalista» do terceiro capítulo deste libro.",
+      "references": [
+        {
+          "text": "Elias Amezaga (1989)",
+          "confidence": 0.9996678829193115,
+          "start": 47,
+          "end": 67,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Elias Amezaga",
+              "confidence": 0.9961722493171692,
+              "start": 47,
+              "end": 60,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Elias",
+                  "confidence": 0.9979009628295898,
+                  "start": 47,
+                  "end": 52,
+                  "id": "0622d28a-1235-495e-b4ca-37478ce407f2"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Amezaga",
+                  "confidence": 0.9956068396568298,
+                  "start": 53,
+                  "end": 60,
+                  "id": "20116459-d9e8-4fcb-bc20-4508019e524e"
+                }
+              ],
+              "id": "80ab4ab6-e4ce-48b7-a3ab-f6114b2113fb"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "(1989)",
+              "confidence": 0.9996167421340942,
+              "start": 61,
+              "end": 67,
+              "id": "558fb1ff-0363-47e4-9518-9dd104e9d144"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "771697cf-fa59-46bf-b7e9-109de393bbbd"
+        },
+        {
+          "text": "Gabilondo 2016; 2019",
+          "confidence": 0.9966552257537842,
+          "start": 303,
+          "end": 323,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gabilondo",
+              "confidence": 0.9962981343269348,
+              "start": 303,
+              "end": 312,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gabilondo",
+                  "confidence": 0.9927588701248169,
+                  "start": 303,
+                  "end": 312,
+                  "id": "fe94a3de-43f6-4a5b-bc00-3f0a84470519"
+                }
+              ],
+              "id": "d52489a0-a681-4886-9fa5-62f2ca8e7c6a"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2016",
+              "confidence": 0.9996964931488037,
+              "start": 313,
+              "end": 317,
+              "id": "c08b3502-0751-4066-a1ab-a5e354756211"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2019",
+              "confidence": 0.9860477447509766,
+              "start": 319,
+              "end": 323,
+              "id": "986c9a93-c3b8-404d-9a6e-5edd9b998d7a"
+            }
+          ],
+          "citation_type": "normal",
+          "works": [
+            {
+              "id": "b91d2f61-2b4b-41b1-b493-1562dceed522",
+              "start": 303,
+              "end": 317,
+              "how": "auto",
+              "citation_type": "normal",
+              "inherited": []
+            },
+            {
+              "id": "05beac08-4249-4a02-b9b8-bc0353a31e10",
+              "start": 319,
+              "end": 323,
+              "how": "auto",
+              "citation_type": "normal",
+              "inherited": [
+                {
+                  "label": "Author",
+                  "text": "Gabilondo",
+                  "source_component_id": "d52489a0-a681-4886-9fa5-62f2ca8e7c6a"
+                }
+              ]
+            }
+          ],
+          "id": "d3fe6de6-40b2-48ad-9b70-c6d701ccc71e"
+        },
+        {
+          "text": "Gabilondo 2009; 2011",
+          "confidence": 0.9985628724098206,
+          "start": 351,
+          "end": 371,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Gabilondo",
+              "confidence": 0.9962867498397827,
+              "start": 351,
+              "end": 360,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Gabilondo",
+                  "confidence": 0.9927588701248169,
+                  "start": 351,
+                  "end": 360,
+                  "id": "a07fd5b1-604e-4990-9144-4d8cce6a3b1f"
+                }
+              ],
+              "id": "24dd256d-4e91-472f-aa5b-3cf45e8f2558"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2009",
+              "confidence": 0.999612033367157,
+              "start": 361,
+              "end": 365,
+              "id": "e1d66fc2-1235-46e3-9bba-e8b4b9edd69d"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2011",
+              "confidence": 0.9948840737342834,
+              "start": 367,
+              "end": 371,
+              "id": "591e9f95-916b-4c11-b6f6-75ef8c256a16"
+            }
+          ],
+          "citation_type": "normal",
+          "works": [
+            {
+              "id": "da738e0b-bf9b-4f79-8e0d-3fee2011ce43",
+              "start": 351,
+              "end": 365,
+              "how": "auto",
+              "citation_type": "normal",
+              "inherited": []
+            },
+            {
+              "id": "0101c938-6b58-454b-9e45-471ff03faff6",
+              "start": 367,
+              "end": 371,
+              "how": "auto",
+              "citation_type": "normal",
+              "inherited": [
+                {
+                  "label": "Author",
+                  "text": "Gabilondo",
+                  "source_component_id": "24dd256d-4e91-472f-aa5b-3cf45e8f2558"
+                }
+              ]
+            }
+          ],
+          "id": "1620c1b6-93fa-4c72-b472-4c8d7dcbe0ab"
+        },
+        {
+          "text": "Hooper 2005; 2011",
+          "confidence": 0.9994034767150879,
+          "start": 377,
+          "end": 394,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Hooper",
+              "confidence": 0.9967792630195618,
+              "start": 377,
+              "end": 383,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Hooper",
+                  "confidence": 0.9942998886108398,
+                  "start": 377,
+                  "end": 383,
+                  "id": "a6928081-ab71-4627-8484-4d4a98fab8ba"
+                }
+              ],
+              "id": "be8daf3f-a71f-40e0-b349-8d0845fb99fb"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2005",
+              "confidence": 0.9997432827949524,
+              "start": 384,
+              "end": 388,
+              "id": "cbf1b2da-a07a-435a-9219-bd99980dbf48"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2011",
+              "confidence": 0.9965832829475403,
+              "start": 390,
+              "end": 394,
+              "id": "da72075e-4ec6-4021-8d9d-80c2e8bf6248"
+            }
+          ],
+          "citation_type": "normal",
+          "works": [
+            {
+              "id": "b121423a-e82e-4fc5-933a-e0c3a0562534",
+              "start": 377,
+              "end": 388,
+              "how": "auto",
+              "citation_type": "normal",
+              "inherited": []
+            },
+            {
+              "id": "409dee87-6749-40bd-89f7-17b4569ebd0c",
+              "start": 390,
+              "end": 394,
+              "how": "auto",
+              "citation_type": "normal",
+              "inherited": [
+                {
+                  "label": "Author",
+                  "text": "Hooper",
+                  "source_component_id": "be8daf3f-a71f-40e0-b349-8d0845fb99fb"
+                }
+              ]
+            }
+          ],
+          "id": "0f62373e-35e4-40de-9a2e-5291a0c007b7"
+        },
+        {
+          "text": "Miquélez Carballeira, Hooper 2009",
+          "confidence": 0.9996007084846497,
+          "start": 396,
+          "end": 429,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Miquélez Carballeira",
+              "confidence": 0.9977941513061523,
+              "start": 396,
+              "end": 416,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Miquélez",
+                  "confidence": 0.9976886510848999,
+                  "start": 396,
+                  "end": 404,
+                  "id": "487bfc82-61c8-40bf-90c8-1667a1643591"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Carballeira",
+                  "confidence": 0.9965227842330933,
+                  "start": 405,
+                  "end": 416,
+                  "id": "62f2946b-4cc2-4e90-a03a-ae1f77221a90"
+                }
+              ],
+              "id": "ac1a915d-b331-4acd-91ea-0ea1e56bf39c"
+            },
+            {
+              "label": "Author",
+              "text": "Hooper",
+              "confidence": 0.997840166091919,
+              "start": 418,
+              "end": 424,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Hooper",
+                  "confidence": 0.9942998886108398,
+                  "start": 418,
+                  "end": 424,
+                  "id": "554d0d32-dcad-4e02-937b-fc8ed619f4c9"
+                }
+              ],
+              "id": "3efe2185-c91b-4542-b655-2d372dc82f78"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2009",
+              "confidence": 0.9995933175086975,
+              "start": 425,
+              "end": 429,
+              "id": "6e07c074-1602-4d7a-8513-5f54d72a7d5e"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "fcbccae2-e840-479d-ba29-c01b6b4533af"
+        },
+        {
+          "text": "Retolaza 2009)",
+          "confidence": 0.999721348285675,
+          "start": 431,
+          "end": 445,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Retolaza",
+              "confidence": 0.9969885945320129,
+              "start": 431,
+              "end": 439,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Retolaza",
+                  "confidence": 0.9923464059829712,
+                  "start": 431,
+                  "end": 439,
+                  "id": "73bebf08-aac5-4744-a71e-e422ebbdf95c"
+                }
+              ],
+              "id": "650bbe52-0350-41d6-964a-fd3ee8db9d3f"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2009)",
+              "confidence": 0.9993278980255127,
+              "start": 440,
+              "end": 445,
+              "id": "e291b49b-560b-46e2-b4c3-5474f298c1e3"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "744cd41a-aa86-4a4b-a3f7-df7f45f409f4"
+        },
+        {
+          "text": "Casas 2019, 47-8",
+          "confidence": 0.9998452663421631,
+          "start": 592,
+          "end": 608,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Casas",
+              "confidence": 0.9979098439216614,
+              "start": 592,
+              "end": 597,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Casas",
+                  "confidence": 0.993240237236023,
+                  "start": 592,
+                  "end": 597,
+                  "id": "ea2378ed-c649-4391-bd6a-677dd6052c9a"
+                }
+              ],
+              "id": "ac678ed8-6ec5-4b28-95f4-2310b78754d8"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2019",
+              "confidence": 0.9996539354324341,
+              "start": 598,
+              "end": 602,
+              "id": "ceeb06f9-c26c-45c6-a1b4-2ab06c51ba23"
+            },
+            {
+              "label": "Pages",
+              "text": "47-8",
+              "confidence": 0.999568521976471,
+              "start": 604,
+              "end": 608,
+              "id": "209a9021-fbdf-42a0-9320-6c6d898f33df"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "370f2994-81e0-4977-a418-655669648676"
+        }
+      ],
+      "summary": {
+        "ref_count": 7,
+        "total_components": 19,
+        "refs_with_components": 7
+      },
+      "inference_time_seconds": 1.2928,
+      "id": "8facba42-8a4d-4cd4-9266-bdb8618ea635",
+      "page": 9,
+      "bbox": {
+        "x1": 80,
+        "y1": 502,
+        "x2": 370,
+        "y2": 588
+      },
+      "confidence": 0.8462033271789551,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 80,
+            "y1": 502,
+            "x2": 370,
+            "y2": 588
+          }
+        }
+      ]
+    },
+    {
+      "text": "19 Esa ecuación acabou proxectando usos subsidiarios nas introducións ás historias literarias. O máis evidente é o que resolve que unha historia literaria debe comezar, obrigatoriamente, con algún capítulo ou algunhas páxinas prologais dedicadas especificamente á linqua, incluso á historia da linqua en cuestión. Apréciase, aínda que co paso do tempo cada vez menos, en modelos como o de Julio Cejador ([1915-22] 1972-73], cun capítulo I titulado «Nacimiento del romance» (1-48). Ou no de António José Saraiva, na súa História da literatura portuquesa (das origens a 1970), cunhas páxinas tituladas «Introdução: a línqua» ([1949] (1979) 7-13). A prestixiosa História da literatura portuguesa do propio Saraiva e Oscar Lopes non renunciou tampouco a incorporar unhas páxinas prologais (Saraiva, Lopes [1955] 1985, 15-26) dedicadas á lingua portuguesa. E o propio resolveu Josep Vallverdú na súa Història de la literatura catalana (1978), onde a «Introducció» está dedicada integramente a tratar sobre la lingua catalá (11-16). Ou Sarasola ([1971] 1976), certo que xa cunha inclinación de signo sociolinquístico.",
+      "references": [
+        {
+          "text": "António José Saraiva,",
+          "confidence": 0.8920109272003174,
+          "start": 490,
+          "end": 511,
+          "components": [
+            {
+              "label": "Author",
+              "text": "António José Saraiva",
+              "confidence": 0.9966625571250916,
+              "start": 490,
+              "end": 510,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "António José",
+                  "confidence": 0.9974595904350281,
+                  "start": 490,
+                  "end": 502,
+                  "id": "235e84dd-7b1e-4736-b7c5-800cdc267182"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Saraiva",
+                  "confidence": 0.9932251572608948,
+                  "start": 503,
+                  "end": 510,
+                  "id": "0f5d77f8-8ead-4456-b3ab-03eb9c6c17d7"
+                }
+              ],
+              "id": "e66c358e-cdcc-4820-ac0a-ed24945801e9"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "8dac11af-1e8f-40e9-89a0-96d140e19092"
+        },
+        {
+          "text": "da literatura portu",
+          "confidence": 0.8163309097290039,
+          "start": 528,
+          "end": 547,
+          "components": [
+            {
+              "label": "Title",
+              "text": "da literatura",
+              "confidence": 0.8405225276947021,
+              "start": 528,
+              "end": 541,
+              "id": "7ab0e002-e4ca-4dca-81c7-c1d60dd64771"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "ace19719-56c8-4a8c-ae26-95f1a313271b"
+        },
+        {
+          "text": "a (das origens a 1970),",
+          "confidence": 0.9507806897163391,
+          "start": 551,
+          "end": 574,
+          "components": [
+            {
+              "label": "PublicationYear",
+              "text": "1970",
+              "confidence": 0.9916374087333679,
+              "start": 568,
+              "end": 572,
+              "id": "10a2741f-bb71-408b-ae79-4526a3653bd6"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "db220019-7040-4fd3-bae5-95b6d37e1441"
+        },
+        {
+          "text": "Introdução: a",
+          "confidence": 0.837866485118866,
+          "start": 601,
+          "end": 614,
+          "components": [],
+          "citation_type": "normal",
+          "id": "4f4bb966-2d80-4c0a-8b2a-dfde94064188"
+        },
+        {
+          "text": "[1949] (1979) 7-13)",
+          "confidence": 0.9194533824920654,
+          "start": 624,
+          "end": 643,
+          "components": [
+            {
+              "label": "PublicationYear",
+              "text": "1949",
+              "confidence": 0.9882127642631531,
+              "start": 625,
+              "end": 629,
+              "id": "13ab2cac-33bd-4b61-a5dd-bc9bf0cd1014"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "(1979)",
+              "confidence": 0.9987590312957764,
+              "start": 631,
+              "end": 637,
+              "id": "ecf80ee0-ed67-42cb-b210-ca97ff1d5fa6"
+            },
+            {
+              "label": "Pages",
+              "text": "7-13)",
+              "confidence": 0.9992914199829102,
+              "start": 638,
+              "end": 643,
+              "id": "ed502b6d-e1be-4f08-985c-064d3582d2a9"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "f2388f4b-f8c4-40ce-b4b4-53d7a3910ebf"
+        },
+        {
+          "text": "Saraiva, Lopes [1955] 1985, 15-26)",
+          "confidence": 0.9993696808815002,
+          "start": 786,
+          "end": 820,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Saraiva",
+              "confidence": 0.997856080532074,
+              "start": 786,
+              "end": 793,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Saraiva",
+                  "confidence": 0.9932977557182312,
+                  "start": 786,
+                  "end": 793,
+                  "id": "fe62d195-58a8-400d-bf79-136235703c01"
+                }
+              ],
+              "id": "45f46f88-21ee-4dd2-b40d-0181a05dd824"
+            },
+            {
+              "label": "Author",
+              "text": "Lopes",
+              "confidence": 0.997596800327301,
+              "start": 795,
+              "end": 800,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Lopes",
+                  "confidence": 0.9929280877113342,
+                  "start": 795,
+                  "end": 800,
+                  "id": "2f237515-913e-45e4-8261-004fbdeef46a"
+                }
+              ],
+              "id": "2ac76b99-2dd4-4765-a356-15956746afc0"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1955",
+              "confidence": 0.9992285966873169,
+              "start": 802,
+              "end": 806,
+              "id": "4ebd61fe-20d9-47f0-b5d5-d797d9c523bd"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1985",
+              "confidence": 0.9989633560180664,
+              "start": 808,
+              "end": 812,
+              "id": "e90938fc-c094-4671-8743-a69a37ec8f9e"
+            },
+            {
+              "label": "Pages",
+              "text": "15-26)",
+              "confidence": 0.9991536140441895,
+              "start": 814,
+              "end": 820,
+              "id": "7f01c8ad-6d07-454d-a134-c770066fece9"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "1991d794-0421-4f79-b44b-c92d4305576d"
+        },
+        {
+          "text": "Josep Vallverdú",
+          "confidence": 0.9434258937835693,
+          "start": 872,
+          "end": 887,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Josep Vallverdú",
+              "confidence": 0.9978910088539124,
+              "start": 872,
+              "end": 887,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Josep",
+                  "confidence": 0.9980059266090393,
+                  "start": 872,
+                  "end": 877,
+                  "id": "e294fbee-1282-4735-ab3a-3d54dc45a47c"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Vallverdú",
+                  "confidence": 0.9972411394119263,
+                  "start": 878,
+                  "end": 887,
+                  "id": "a4a308a3-69a2-4ff9-8f3c-1d5e5ceb407d"
+                }
+              ],
+              "id": "5f62a67b-d170-4259-8ca2-d04664002370"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "b52f4e3b-d44b-4ea6-b739-fa2930e2ff87"
+        }
+      ],
+      "summary": {
+        "ref_count": 7,
+        "total_components": 12,
+        "refs_with_components": 6
+      },
+      "inference_time_seconds": 1.089,
+      "id": "5bd4ba8a-e1ab-49a4-a089-a579ae3184bf",
+      "page": 11,
+      "bbox": {
+        "x1": 81,
+        "y1": 353,
+        "x2": 372,
+        "y2": 595
+      },
+      "confidence": 0.9014900326728821,
+      "spans": [
+        {
+          "page": 11,
+          "bbox": {
+            "x1": 81,
+            "y1": 353,
+            "x2": 372,
+            "y2": 595
+          }
+        }
+      ]
+    },
+    {
+      "text": "20 Kirsty Hooper (2005, 67-8) orientou este debate noutra dirección e, en diálogo con Linda Hutcheon (2002) e Stephen Greenblatt (2002), propuxo non diferenciar de forma especial as respostas concretas de renovación historiográfico-literaria que poidan ofrecer as culturas que cumpriron ese ciclo de lexitimación historiográfica e outras culturas que, como a galega, non o fixeron.",
+      "references": [
+        {
+          "text": "Kirsty Hooper (2005, 67-8)",
+          "confidence": 0.9999427795410156,
+          "start": 3,
+          "end": 29,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Kirsty Hooper",
+              "confidence": 0.9981086254119873,
+              "start": 3,
+              "end": 16,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Kirsty",
+                  "confidence": 0.9976651668548584,
+                  "start": 3,
+                  "end": 9,
+                  "id": "697c6319-08b5-4be9-b07f-7c9508f30bd9"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Hooper",
+                  "confidence": 0.9967156648635864,
+                  "start": 10,
+                  "end": 16,
+                  "id": "21a7aedf-b1bb-4d33-84c9-cbc39fbf98d7"
+                }
+              ],
+              "id": "2785ceb5-a7ae-465e-bddc-e2b4b455dbe2"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "2005",
+              "confidence": 0.9997143149375916,
+              "start": 18,
+              "end": 22,
+              "id": "2fb50a8f-1e45-4b31-87c8-c95945078382"
+            },
+            {
+              "label": "Pages",
+              "text": "67-8",
+              "confidence": 0.999119222164154,
+              "start": 24,
+              "end": 28,
+              "id": "19ab57f0-eb06-4781-be25-f44183b881cf"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "50e39c42-1594-4769-bc42-9a58391f64e8"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2492,
+      "id": "f8fe5143-a89b-45dc-8fab-a19981ffb578",
+      "page": 11,
+      "bbox": {
+        "x1": 81,
+        "y1": 353,
+        "x2": 372,
+        "y2": 595
+      },
+      "confidence": 0.9014900326728821,
+      "spans": [
+        {
+          "page": 11,
+          "bbox": {
+            "x1": 81,
+            "y1": 353,
+            "x2": 372,
+            "y2": 595
+          }
+        }
+      ]
+    },
+    {
+      "text": "21 Noutro terreo, xorde a mesma dúbida: tivo algún correlato noutras entidades nacionais o debate sobre o neohistoricismo e a condición posnacional que emerxeu en Alemaña a finais dos pasados anos oitenta, no cal por certo tivo un papel central Jürgen Habermas? Non o parece. Entre outras razóns porque o xeito, a fin de contas exemplar, en que Alemaña asumiu o significado e as consecuencias de Auschwitz non é doadamente homologábel a outras prácticas estatais relativas aos vínculos co pasado nacional nos seus episodios e fases menos honorábeis.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0991,
+      "id": "fc1053f3-ca72-4a28-8ee5-95f102cc1d48",
+      "page": 11,
+      "bbox": {
+        "x1": 81,
+        "y1": 353,
+        "x2": 372,
+        "y2": 595
+      },
+      "confidence": 0.9014900326728821,
+      "spans": [
+        {
+          "page": 11,
+          "bbox": {
+            "x1": 81,
+            "y1": 353,
+            "x2": 372,
+            "y2": 595
+          }
+        }
+      ]
+    },
+    {
+      "text": "excepción. [ ... ] Salvo en lo estrictamente necesario, no nos hemos impuesto unos criterios uniformes: nuestra historia presenta la misma variedad de enfoques y opiniones que cabe esperar de un buen departamento universitario de literatura, y confiamos en que esa variedad sea un estímulo para el lector» (en Deyermond [1971] 1973, 9). Cabe supor que cando Jones fala nesas liñas da variedade como indicio de calidade nos departamentos universitarios o que ten en realidade en mente son as universidades británicas, ou anglosaxoas en xeral. Non outras naquela data.",
+      "references": [
+        {
+          "text": "Deyermond [1971] 1973, 9)",
+          "confidence": 0.999919056892395,
+          "start": 310,
+          "end": 335,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Deyermond",
+              "confidence": 0.9978519678115845,
+              "start": 310,
+              "end": 319,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Deyermond",
+                  "confidence": 0.9930954575538635,
+                  "start": 310,
+                  "end": 319,
+                  "id": "e472233a-e4a7-4288-9db6-0a0c17ea9a32"
+                }
+              ],
+              "id": "73a3b58a-d8f1-49ef-bc09-2b82f908b0bb"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1971",
+              "confidence": 0.9987877011299133,
+              "start": 321,
+              "end": 325,
+              "id": "301929fc-341e-414f-ad20-10a97f3e45ba"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1973",
+              "confidence": 0.9966490864753723,
+              "start": 327,
+              "end": 331,
+              "id": "0fb96ad0-8573-4cb1-a063-763e0a8e86c2"
+            },
+            {
+              "label": "Pages",
+              "text": "9)",
+              "confidence": 0.9969371557235718,
+              "start": 333,
+              "end": 335,
+              "id": "dd59ede9-cd8a-4fa2-bec7-f278d061e037"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "7baf056b-4b6d-49ca-9676-cda82c8712e1"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.3475,
+      "id": "08c81fb5-2486-4f50-a8c1-3715bb4c3dd7",
+      "page": 13,
+      "bbox": {
+        "x1": 80,
+        "y1": 480,
+        "x2": 372,
+        "y2": 588
+      },
+      "confidence": 0.7079524397850037,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 80,
+            "y1": 480,
+            "x2": 372,
+            "y2": 588
+          }
+        }
+      ]
+    },
+    {
+      "text": "23 Pénsese na Historia crítica de la literatura española (1861-65) de Amador de los Ríos, cos seus nove apartados e as súas 106 páxinas introdutorias, dedicados ao carácter da crítica española, con atención especial ao século XIX, e a trazar o obxecto e plan da obra.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "104b026f-38c9-479a-a200-63d8ed947953",
+      "page": 13,
+      "bbox": {
+        "x1": 80,
+        "y1": 480,
+        "x2": 372,
+        "y2": 588
+      },
+      "confidence": 0.7079524397850037,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 80,
+            "y1": 480,
+            "x2": 372,
+            "y2": 588
+          }
+        }
+      ]
+    },
+    {
+      "text": "24 López-Iglésias Samartim (2011) refirese a esta mesma pauta, penso que con maior precisión, como «critério identitário». O concepto de ‘conciencia nacional’ é de extraordinaria complexidade, malia non acabar de perder vixencia no espazo discursivo historiográfico-literario. Na História e antologia da literatura portuquesa. Séculos XIII-XIV (2007), coordinada por Isabel Allegro de Magalhães, o autor do capítulo inicial. «A formação da nacionalidade» (5-18), José Mattoso, dedica varias páxinas xustamente a isto, e concede preeminencia ao papel das elites e ao plano simbólico. Resulta significativa, en calquera caso, a excepcionalidade dese tratamento. Ou doutro parello, expresábel do sequinte modo: en que medida a conciencia nacional e a adscrición nacionalista de quen fan historia literaria incide nos seus resultados? Dedicaron reflexións ao asunto, nas súas respectivas propostas sobre as literaturas galega e vasca, Dolores Vilavedra (1999) e Ion Kortazar (1990). No caso de militancia nacionalista marcada do historiador. consciente ou non consciente, pode dicirse que a probabilidade de tratar o asunto tende a cero. No campo do nacionalismo español, por exemplo, o que se acaba de sinalar é unha evidencia moito máis estendida do que se recoñece.",
+      "references": [
+        {
+          "text": "López-Iglésias Samartim (2011)",
+          "confidence": 0.9989023208618164,
+          "start": 3,
+          "end": 33,
+          "components": [
+            {
+              "label": "Author",
+              "text": "López-Iglésias Samartim",
+              "confidence": 0.9963523149490356,
+              "start": 3,
+              "end": 26,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "López-Iglésias",
+                  "confidence": 0.9947894811630249,
+                  "start": 3,
+                  "end": 17,
+                  "id": "2f647d87-7f34-4a98-b8d4-22a04c59f6c2"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Samartim",
+                  "confidence": 0.993311882019043,
+                  "start": 18,
+                  "end": 26,
+                  "id": "15f2ab96-5135-46c7-90a6-a99f50d36241"
+                }
+              ],
+              "id": "a60f72e2-0109-4d68-ad97-e2ba215fb767"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "(2011)",
+              "confidence": 0.9996954202651978,
+              "start": 27,
+              "end": 33,
+              "id": "39241d67-b7ce-4b05-a652-b8351cdf7047"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "202e6c2a-1c0a-4c5d-ab78-1fcd7ae59b0f"
+        },
+        {
+          "text": "Dolor",
+          "confidence": 0.8908737301826477,
+          "start": 931,
+          "end": 936,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Dolor",
+              "confidence": 0.7673450112342834,
+              "start": 931,
+              "end": 936,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Dolor",
+                  "confidence": 0.9928191304206848,
+                  "start": 931,
+                  "end": 936,
+                  "id": "8d8d6433-7ce1-4e01-8b98-c1284e5c8152"
+                }
+              ],
+              "id": "0ad00108-153d-40c5-a00c-9555afe49864"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "e0daea7c-91db-4790-ae91-2accde1ede23"
+        },
+        {
+          "text": "dra (1999)",
+          "confidence": 0.8553637862205505,
+          "start": 945,
+          "end": 955,
+          "components": [
+            {
+              "label": "Author",
+              "text": "dra",
+              "confidence": 0.9945803284645081,
+              "start": 945,
+              "end": 948,
+              "id": "10bf7aa5-f43f-461b-993a-b4d095636dd4"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "(1999)",
+              "confidence": 0.9996678829193115,
+              "start": 949,
+              "end": 955,
+              "id": "73b66379-8120-4bdc-9b6e-4c38be153a8a"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "a3415076-94df-47ff-9dcf-c8f3b10f047d"
+        },
+        {
+          "text": "Ion Kortazar (1990)",
+          "confidence": 0.9829423427581787,
+          "start": 958,
+          "end": 977,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Ion Kortazar",
+              "confidence": 0.9964690208435059,
+              "start": 958,
+              "end": 970,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Ion",
+                  "confidence": 0.9978501796722412,
+                  "start": 958,
+                  "end": 961,
+                  "id": "f96dfdd1-8603-418b-b25d-c6c88fd9ef6d"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Kortazar",
+                  "confidence": 0.9958875775337219,
+                  "start": 962,
+                  "end": 970,
+                  "id": "30a72a1b-daba-4d02-9bc6-67a9782b3932"
+                }
+              ],
+              "id": "d59880c1-801f-4495-8343-c287e221da05"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "(1990)",
+              "confidence": 0.9995319843292236,
+              "start": 971,
+              "end": 977,
+              "id": "af17783f-7b88-4d42-9e01-2906d152163c"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "ba3e74c9-4d27-49a4-82f4-694e6b1e8918"
+        }
+      ],
+      "summary": {
+        "ref_count": 4,
+        "total_components": 7,
+        "refs_with_components": 4
+      },
+      "inference_time_seconds": 0.8927,
+      "id": "df2cd90d-9e42-43f6-9283-dfb642c3271a",
+      "page": 14,
+      "bbox": {
+        "x1": 80,
+        "y1": 427,
+        "x2": 372,
+        "y2": 587
+      },
+      "confidence": 0.8068819046020508,
+      "spans": [
+        {
+          "page": 14,
+          "bbox": {
+            "x1": 80,
+            "y1": 427,
+            "x2": 372,
+            "y2": 587
+          }
+        }
+      ]
+    },
+    {
+      "text": "25 Véxase unha descrición do proxecto en http://www.crilcq.org/projet/ la-vie-litteraire-au-quebec.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0988,
+      "id": "5ae80315-1100-43c5-87be-a9547f14e1c9",
+      "page": 14,
+      "bbox": {
+        "x1": 80,
+        "y1": 427,
+        "x2": 372,
+        "y2": 587
+      },
+      "confidence": 0.8068819046020508,
+      "spans": [
+        {
+          "page": 14,
+          "bbox": {
+            "x1": 80,
+            "y1": 427,
+            "x2": 372,
+            "y2": 587
+          }
+        }
+      ]
+    },
+    {
+      "text": "26 Tampouco se visibiliza a cuestión nacional en exceso no prólogo á monumental Història de la literatura catalana de Martí de Riquer, Antoni Comas e Joaquim Molas, cuxa primeira edición foi de 1964.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "ddce655f-c9fe-4e41-8bc8-eb783d864e92",
+      "page": 15,
+      "bbox": {
+        "x1": 80,
+        "y1": 533,
+        "x2": 372,
+        "y2": 588
+      },
+      "confidence": 0.7869170308113098,
+      "spans": [
+        {
+          "page": 15,
+          "bbox": {
+            "x1": 80,
+            "y1": 533,
+            "x2": 372,
+            "y2": 588
+          }
+        }
+      ]
+    },
+    {
+      "text": "27 A última referencia debe interpretarse en sentido histórico, por alusión á etapa de sometemento de Portugal á coroa dos Austrias.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "4e0ee1b1-6a2f-47fe-a576-d7758b4136ee",
+      "page": 15,
+      "bbox": {
+        "x1": 80,
+        "y1": 533,
+        "x2": 372,
+        "y2": 588
+      },
+      "confidence": 0.7869170308113098,
+      "spans": [
+        {
+          "page": 15,
+          "bbox": {
+            "x1": 80,
+            "y1": 533,
+            "x2": 372,
+            "y2": 588
+          }
+        }
+      ]
+    },
+    {
+      "text": "28 Si o estaba, moi brevemente, nunha nota á tradución ao castelán do libro de Deyermond mencionado. Esa nota (19-20), complemento do prólogo orixinal da edición inglesa, arqumentaba sobre a posíbel estrañeza de que unha historia da literatura medieval española non fixese mención da literatura catalá, máis aínda correspondendo a edición a unha empresa de Barcelona. Deyermond xustificaba a súa decisión aludindo ao proxecto de pu-",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.099,
+      "id": "e4d12c2a-b005-4938-9a86-2e25b71c3e63",
+      "page": 16,
+      "bbox": {
+        "x1": 80,
+        "y1": 537,
+        "x2": 370,
+        "y2": 587
+      },
+      "confidence": 0.6414671540260315,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 80,
+            "y1": 537,
+            "x2": 370,
+            "y2": 587
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "input_file": "casas-2021.pdf",
+    "total_footnotes_processed": 20,
+    "total_references_detected": 27,
+    "total_components_extracted": 61,
+    "references_with_components": 25,
+    "footnotes_with_inference": 0,
+    "total_inferred_components": 0,
+    "citation_type_distribution": {
+      "normal": 27,
+      "ibidem": 0,
+      "opus_citatum": 0
+    },
+    "references_split_multi_work": 3,
+    "processing_date": "2026-12-08T17:44:00.317630",
+    "processing_time_seconds": 21.13,
+    "od_inference_time_seconds": 0.3779,
+    "ocr_inference_time_seconds": 13.8047,
+    "models_used": [
+      "YOLOv8",
+      "Enhanced_NER_Reference_BERT",
+      "Enhanced_NER_Component_BERT"
+    ],
+    "debug_mode": false,
+    "structure": "enhanced_hierarchical_references_with_citation_type_classification_and_author_matching",
+    "version": "2.0",
+    "success_rates": {
+      "footnote_detection": "20 footnotes",
+      "reference_detection": "27 references",
+      "component_extraction": "61 components",
+      "component_coverage": "25/27 (92.6%)",
+      "enhanced_processing": "0 ibidem + 0 opus citatum with 0 inferred components"
+    }
+  }
+}

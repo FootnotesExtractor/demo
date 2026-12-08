@@ -1,0 +1,837 @@
+{
+  "results": [
+    {
+      "text": "1 Giehe hierzu Ndolf Wagner im Deutschen Worterbuch, X. 86. Leipzig 1867, S. 41, und b. Menfi= Rlarbach im Ofterreich. Staatsworterbuch. 2. Mufl. VI. Bb. Bien 1909, G. 428ff.",
+      "references": [
+        {
+          "text": "Ndolf Wagner im Deutschen Worterbuch, X. 86. Leipzig 1867, S. 41",
+          "confidence": 0.9999897480010986,
+          "start": 15,
+          "end": 79,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Ndolf Wagner",
+              "confidence": 0.9990139007568359,
+              "start": 15,
+              "end": 27,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Ndolf",
+                  "confidence": 0.9963363409042358,
+                  "start": 15,
+                  "end": 20,
+                  "id": "d2f61c72-e68c-4ae8-a44a-394b3e271ba7"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Wagner",
+                  "confidence": 0.9934535026550293,
+                  "start": 21,
+                  "end": 27,
+                  "id": "6fcdc7e5-c5b6-443d-9de0-f5165b767ace"
+                }
+              ],
+              "id": "bcd72811-553b-47aa-86c4-ac756fe152de"
+            },
+            {
+              "label": "BookTitle",
+              "text": "Worterbuch",
+              "confidence": 0.9876092672348022,
+              "start": 41,
+              "end": 51,
+              "id": "79b21aeb-9624-4260-9bc4-28e3bb42836f"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Leipzig",
+              "confidence": 0.9982163310050964,
+              "start": 60,
+              "end": 67,
+              "id": "d26ed42b-0e07-4cb1-a756-d0d6e3b0a327"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1867",
+              "confidence": 0.9996671676635742,
+              "start": 68,
+              "end": 72,
+              "id": "fa52054d-828e-4d48-9259-bdaf9cdcf759"
+            },
+            {
+              "label": "Pages",
+              "text": "41",
+              "confidence": 0.9985328912734985,
+              "start": 77,
+              "end": 79,
+              "id": "75b21bca-d393-414c-83f3-a6af18aa7b66"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "fb8e8db8-5dd6-4bf0-9595-cefb1dfa4e7c"
+        },
+        {
+          "text": "Menfi= Rlarbach im Ofterreich. Staatsworterbuch. 2. Mufl. VI. Bb. Bien 1909, G. 428ff.",
+          "confidence": 0.9999828338623047,
+          "start": 88,
+          "end": 174,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Menfi",
+              "confidence": 0.9858613014221191,
+              "start": 88,
+              "end": 93,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Menfi",
+                  "confidence": 0.9944508671760559,
+                  "start": 88,
+                  "end": 93,
+                  "id": "334ff617-cd41-42e5-be57-bbcd766aa583"
+                }
+              ],
+              "id": "ae0f0c8e-d230-455a-9c7c-4c249f6c25fd"
+            },
+            {
+              "label": "Title",
+              "text": "Rlarbach im Ofterreich",
+              "confidence": 0.9982901215553284,
+              "start": 95,
+              "end": 117,
+              "id": "1e214938-ac08-444a-9c64-ac3b70c749aa"
+            },
+            {
+              "label": "BookTitle",
+              "text": "worterbuch",
+              "confidence": 0.7951952219009399,
+              "start": 125,
+              "end": 135,
+              "id": "70a8f5c0-d772-48f5-a0a1-8b9b3a185f5a"
+            },
+            {
+              "label": "Volume",
+              "text": "Mufl. VI.",
+              "confidence": 0.9799134731292725,
+              "start": 140,
+              "end": 149,
+              "id": "c7fc4b7b-5d56-480a-a0d3-7ab533a70759"
+            },
+            {
+              "label": "Volume",
+              "text": "b. Bien",
+              "confidence": 0.8456745743751526,
+              "start": 151,
+              "end": 158,
+              "id": "99113c0f-3416-4150-b8cb-c93fcb7be173"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1909",
+              "confidence": 0.9467960000038147,
+              "start": 159,
+              "end": 163,
+              "id": "9ea456d2-727a-4e4a-b0dd-c2769c9c0bae"
+            },
+            {
+              "label": "Pages",
+              "text": "428ff",
+              "confidence": 0.990423321723938,
+              "start": 168,
+              "end": 173,
+              "id": "6b8935cf-a9da-47c5-a593-5f71333bef41"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "21f6524e-ec17-435f-b411-5fd5e2879d71"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 12,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.3994,
+      "id": "ff62b19e-8a51-4611-9fb4-1dadf6329f44",
+      "page": 7,
+      "bbox": {
+        "x1": 53,
+        "y1": 505,
+        "x2": 363,
+        "y2": 564
+      },
+      "confidence": 0.9315891265869141,
+      "spans": [
+        {
+          "page": 7,
+          "bbox": {
+            "x1": 53,
+            "y1": 505,
+            "x2": 363,
+            "y2": 564
+          }
+        }
+      ]
+    },
+    {
+      "text": "2 Rach perfonlichen Mitteilungen.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0981,
+      "id": "a0fba6ae-5b8d-4500-aabc-c3aa4038c01c",
+      "page": 7,
+      "bbox": {
+        "x1": 53,
+        "y1": 505,
+        "x2": 363,
+        "y2": 564
+      },
+      "confidence": 0.9315891265869141,
+      "spans": [
+        {
+          "page": 7,
+          "bbox": {
+            "x1": 53,
+            "y1": 505,
+            "x2": 363,
+            "y2": 564
+          }
+        }
+      ]
+    },
+    {
+      "text": "3 Rach versonlichen Mitteilungen.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0982,
+      "id": "fbdbcf44-bf59-4710-be39-47e998053df6",
+      "page": 7,
+      "bbox": {
+        "x1": 53,
+        "y1": 505,
+        "x2": 363,
+        "y2": 564
+      },
+      "confidence": 0.9315891265869141,
+      "spans": [
+        {
+          "page": 7,
+          "bbox": {
+            "x1": 53,
+            "y1": 505,
+            "x2": 363,
+            "y2": 564
+          }
+        }
+      ]
+    },
+    {
+      "text": "1 Dr. Friedrich Steiner, Notenbantpolitit und faatliche Unleihepolitif in den ofterreidjich ungarifchen Nachfolgestaaten. Schriften D. Rereins f. Sozialpolitit, 166. Bo., 1. Teil, München u. Leipzig 1924.",
+      "references": [
+        {
+          "text": "Dr. Friedrich Steiner, Notenbantpolitit und faatliche Unleihepolitif in den ofterreidjich ungarifchen Nachfolgestaaten. Schriften D. Rereins f. Sozialpolitit, 166. Bo., 1. Teil, München u. Leipzig 1924.",
+          "confidence": 0.9999945163726807,
+          "start": 2,
+          "end": 204,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Dr. Friedrich Steiner",
+              "confidence": 0.9993405938148499,
+              "start": 2,
+              "end": 23,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Dr. Friedrich",
+                  "confidence": 0.9933195114135742,
+                  "start": 2,
+                  "end": 15,
+                  "id": "0c3681f9-6435-4e13-8e3c-c27c2570f79f"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Steiner",
+                  "confidence": 0.993847668170929,
+                  "start": 16,
+                  "end": 23,
+                  "id": "4cdbfc8f-b490-494a-89d9-33486a8f3d44"
+                }
+              ],
+              "id": "3969de92-2a85-4164-8040-146c0d0dcb69"
+            },
+            {
+              "label": "Title",
+              "text": "Notenbantpolitit und faatliche Unleihepolitif in den ofterreidjich ungarifchen Nachfolgestaaten",
+              "confidence": 0.9998434782028198,
+              "start": 25,
+              "end": 120,
+              "id": "08dc58d4-4b10-4d29-a43b-7d1ef4802688"
+            },
+            {
+              "label": "Journal",
+              "text": "en D. Rereins f. Sozialpoliti",
+              "confidence": 0.8265870809555054,
+              "start": 129,
+              "end": 158,
+              "id": "92d66588-9003-42c4-9b39-93158f76496c"
+            },
+            {
+              "label": "Volume",
+              "text": "166. Bo.",
+              "confidence": 0.9717119932174683,
+              "start": 161,
+              "end": 169,
+              "id": "9193742b-93e4-4695-a95e-203ab08fa24a"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "München u. Leipzig",
+              "confidence": 0.9951974749565125,
+              "start": 180,
+              "end": 198,
+              "id": "d8ba04a7-fd82-436d-9b75-e659f9d3db4b"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1924",
+              "confidence": 0.9998780488967896,
+              "start": 199,
+              "end": 203,
+              "id": "f327ef93-e561-48f7-968b-bea77713a242"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "a682d763-43c8-429e-b35b-c542ceaa23e7"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 6,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2475,
+      "id": "b91e4140-dd00-4844-9b41-e1dbbc5c22f8",
+      "page": 9,
+      "bbox": {
+        "x1": 54,
+        "y1": 188,
+        "x2": 367,
+        "y2": 563
+      },
+      "confidence": 0.9420785903930664,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 54,
+            "y1": 188,
+            "x2": 367,
+            "y2": 563
+          }
+        }
+      ]
+    },
+    {
+      "text": "2 213 Quellenmaterial für die Unterfuchung müffen in erfter Linie Brojpette der Unleihen und Reitungsnotizen Dienen. Dierbei mußte auf den 3med ber Profpette, namlich für die betreffende Unleihe zu werben, Rudficht genommen werden, und cs ift ihnen deshalb grundfatlich nur Tatjachenmaterial und fein Urteil über den Wert der Unleihen entnommen. In gleicher Weife find diejenigen Zeitungsnotizen behandelt, welche nicht fritifcher Urt find und dementiprechend in der Sauptfache ebenfalls Werbezweden Dienen. Gine Nachprüfung der in Frage ftehenden Ungaben war dem Berfaffer in vielen Fällen möglich, einerfeits Dadurch, dag er infolge frühzeitiger Mitarbeit an der Frage der wertbeftandigen Unleißen mit einer großen Jahl von Stellen, welche folche Unleihen herausgebracht haben, in Berbindung ftand, andererfeits durch nachtragliche perfonliche Erfundigungen bei einer Reige von Banten, welche an der Serausbringung von Unleigen befonders beteiligt waren, forvie durch perfonliche Mitteilungen, welche der Berfaffer im preußifchen Innenminifterium erhielt. Für die Rursbewegung der wertbeftanbigen Unleihen fonnte in der Sauptfache auf Die amtlichen Rotierungen der Berliner Börfe zurudgegriffen werden, zum Leil mußten jedoch auch folche Rurfe berüdfichtigt werden, welche außerhalb der Börfe zuftande tamen. Dierbei mußte auf Mitteilungen von Banten zurudgegriffen werden, jedoch find hier nur gleichzeitige und feine nachträglichen Mitteilungen berüdfichtigt. Sinfichtlich Der Unterbringung Der Unleihen ftüßt fich der Berfaffer auf Reitungsnotizen und perfönliche Mitteilungen. - Sorveit in der Unterfuchung die Profpette und die fie erganzenden Reitungss notizen als Quellenmaterial gedient haben, ift Dies in den einzelnen Fallen nicht befonders erwähnt, da fonft eine faft ununterbrochene Unbringung des betreffenden Sinweijes notig gewefen ware. Bezüglich zufammenfaffender fritifcher Behandlungen der Frage der wertbeftanbigen Unleihen ift in erfter Linie hinzutveifen auf die Arbeit von Brof. Dr. Rarl Mug= Jena, Wertbeftandige Rapitalanlagen, Jahrb. f. Nationalotonomie u. Statiftif, 120. Bb., 5. (Mai=) Seft, G. 385ff. Die Urbeit behandelt befonders eingehend die voltswirthaftlichen Muswirtungen der wertbestandigen Unleifen und bermandter freditformen. Ferner das Buch von Brof. Dr. Brener, Roggenpapiere und Roggenfteuern, Jena 1923; Dasfelbe behandelt Die wertbeftändigen Unleißen faft ausschließlich unter dem Gefichtspuntt Des landwirtfchaftlichen Realfredits.",
+      "references": [
+        {
+          "text": "Dr. Rarl Mug= Jena, Wertbeftandige Rapitalanlagen, Jahrb. f. Nationalotonomie u",
+          "confidence": 0.9998517036437988,
+          "start": 2004,
+          "end": 2083,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Dr",
+              "confidence": 0.9817661046981812,
+              "start": 2004,
+              "end": 2006,
+              "id": "297c2cd8-d4d6-4053-9af6-ae1854fe7368"
+            },
+            {
+              "label": "Author",
+              "text": "Rarl Mug= Jena",
+              "confidence": 0.999211311340332,
+              "start": 2008,
+              "end": 2022,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Rarl",
+                  "confidence": 0.9913740754127502,
+                  "start": 2008,
+                  "end": 2012,
+                  "id": "a0d5f9f0-102c-4055-97a1-c8a245c2f3ae"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Mug= Jena",
+                  "confidence": 0.9907683730125427,
+                  "start": 2013,
+                  "end": 2022,
+                  "id": "484afc1b-faa1-45ea-bd25-3a331edc8a79"
+                }
+              ],
+              "id": "2a7b5481-2c4e-424d-88ca-7f74ba885971"
+            },
+            {
+              "label": "Title",
+              "text": "Wertbeftandige Rapitalanlagen",
+              "confidence": 0.999472439289093,
+              "start": 2024,
+              "end": 2053,
+              "id": "c96ad2fa-aed5-43d3-860c-70f7a02377a6"
+            },
+            {
+              "label": "Journal",
+              "text": "Nationalotonomie",
+              "confidence": 0.9675366878509521,
+              "start": 2065,
+              "end": 2081,
+              "id": "e45e39c9-0513-4d0d-9a2b-9c56f01c6c9f"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "b04da356-eb18-47c1-aae7-409cb10039f5"
+        },
+        {
+          "text": "Statiftif, 120. Bb., 5. (Mai=) Seft, G. 385ff.",
+          "confidence": 0.999734103679657,
+          "start": 2085,
+          "end": 2131,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Statiftif",
+              "confidence": 0.9941798448562622,
+              "start": 2085,
+              "end": 2094,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Statiftif",
+                  "confidence": 0.9926674962043762,
+                  "start": 2085,
+                  "end": 2094,
+                  "id": "9e76c7ee-fc56-40e8-8d3f-52c46c4097e4"
+                }
+              ],
+              "id": "6dc0c42c-9d76-4b30-adad-632eecae0ef4"
+            },
+            {
+              "label": "Pages",
+              "text": "120",
+              "confidence": 0.9608209729194641,
+              "start": 2096,
+              "end": 2099,
+              "id": "aee78eb5-fda0-47d7-8d5d-1e54f86d912c"
+            },
+            {
+              "label": "Author",
+              "text": "Seft, G",
+              "confidence": 0.938767671585083,
+              "start": 2116,
+              "end": 2123,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Seft",
+                  "confidence": 0.9943919777870178,
+                  "start": 2116,
+                  "end": 2120,
+                  "id": "190e4ad3-66d9-4942-b0f6-8fe426a0f14e"
+                },
+                {
+                  "label": "FirstName",
+                  "text": "G",
+                  "confidence": 0.9975881576538086,
+                  "start": 2122,
+                  "end": 2123,
+                  "id": "61fa386d-cae1-4168-b9ff-4701aa2d018a"
+                }
+              ],
+              "id": "a7711dc5-177f-486f-9c67-4c641f88f49e"
+            },
+            {
+              "label": "Pages",
+              "text": "385ff.",
+              "confidence": 0.9994669556617737,
+              "start": 2125,
+              "end": 2131,
+              "id": "a6ab0229-56b9-45d6-96d0-45561e0adda8"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "fa1324f7-da90-4e68-9add-b738f8c6e745"
+        },
+        {
+          "text": "Dr. Brener, Roggenpapiere und Roggenfteuern, Jena 1923",
+          "confidence": 0.9999678134918213,
+          "start": 2294,
+          "end": 2348,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Dr. Brener",
+              "confidence": 0.9992107152938843,
+              "start": 2294,
+              "end": 2304,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Dr.",
+                  "confidence": 0.9953806400299072,
+                  "start": 2294,
+                  "end": 2297,
+                  "id": "b794538f-ee36-4814-80c4-d3f7ec736321"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Brener",
+                  "confidence": 0.995868444442749,
+                  "start": 2298,
+                  "end": 2304,
+                  "id": "83ba737d-a512-4858-ba76-331d3baebfee"
+                }
+              ],
+              "id": "da13e2c2-8a5f-4278-8591-683c2c64f043"
+            },
+            {
+              "label": "Title",
+              "text": "Roggenpapiere und Roggenfteuern",
+              "confidence": 0.9996019005775452,
+              "start": 2306,
+              "end": 2337,
+              "id": "1383c73c-07d0-4911-8452-e33309472f7c"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Jena",
+              "confidence": 0.996864378452301,
+              "start": 2339,
+              "end": 2343,
+              "id": "395b05be-2fdd-415c-ab00-2abde623d858"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1923",
+              "confidence": 0.9998025298118591,
+              "start": 2344,
+              "end": 2348,
+              "id": "9f4c1822-732f-4f25-984c-dcc5d1d35d27"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "9e62c0bc-34f3-43f2-b22d-3ce05730805f"
+        }
+      ],
+      "summary": {
+        "ref_count": 3,
+        "total_components": 12,
+        "refs_with_components": 3
+      },
+      "inference_time_seconds": 1.0426,
+      "id": "6264aa85-9248-4efb-a2ab-329a77e0e898",
+      "page": 9,
+      "bbox": {
+        "x1": 54,
+        "y1": 188,
+        "x2": 367,
+        "y2": 563
+      },
+      "confidence": 0.9420785903930664,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 54,
+            "y1": 188,
+            "x2": 367,
+            "y2": 563
+          }
+        }
+      ]
+    },
+    {
+      "text": "Durch die Methode der Unterfuchung erhalt die Urbeit in hohem Grade ben Charatter einer politifchen Streitfchrift, eine Museinanderfegung mit dem genannten Buche tann nicht an einzelne Ergebniffe, fondern muß an die Methode der Arbeit antnüpfen. Da auch nur ein fleiner Seil des Buches fich mit dem in diefer Unterfuchung behandelten Thema befaßt, ift auf eine Auseinanderfegung mit demfelben an diefer Stelle verzichtet. Unter dem Gefichtspuntt der Cimvirtung auf den öffentlichen Saushalt hat Ratsaffeffor Sefzat=Baugen Die wertbeftandigen Unleifen behandelt in der Beiticht. für Rommunalwirtschaft, Jahrg. 1923, Nr. 5 unter ber Fragestellung „Wertbeftandige oder Bapiergeldanleihen?“ Die Urbeit leidet unter der Fragestellung infofern, als eine Beichaffung größerer Rapitalien durch Bapiergeldanleihen in jener Reit (Marz 1923) bereits ausgeschloffen war. zsers faffer ift in Mr. 7 der Reithchrift für Rommunalwittfchaft den Sefzatfchen Muss führungen entgegengetreten. Berfaffer ift dann in feinem Referat „Rrebitfragen unter befonderer Berüdfichtigung wertbeftandiger Unleihen“, erftattet in der gemeinfamen Sigung Des Borftandes und Arbeitsausschuffes Des Bereins für Rommunalivirtichaft und Sommunalpolitif am 6. Mpril 1923 in Breslau, veröffentlicht in der Reithrift für Rommunalwithchaft, Jahrg. 1923, Nr. 8, fritifch auf den Fragentomplex der wertbeständigen Unter befonderer Berüchichtigung des tommunalen Saushalts eingegangen. Für die neuefte Entwicklung ift von befonderer Bedeutung der Bortrag von Minifterialdirettor Dr. Mulert: „Die fommende Unleihewirtschaft der Gemeinden,\" gehalten auf der Lagung des Bereins für Sommunalwirthaft und Rommunalpolitif am 13. Dezember 1923 in Samburg, veröffentlicht in der Zeitichrift für Rommunalwirthaft, Jahrg. 1924, Nr. 3. Cine wertvolle ftatiftifche Urbeit über die wertbeftandigen Unleihen bringt die Beitichrift Birtichaft und Statiftif, Jahrg. 1924, Seft 3.",
+      "references": [
+        {
+          "text": "Rommunalwirtschaft, Jahrg. 1923, Nr. 5",
+          "confidence": 0.9993834495544434,
+          "start": 582,
+          "end": 620,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Rommunalwirtschaft",
+              "confidence": 0.8905927538871765,
+              "start": 582,
+              "end": 600,
+              "id": "68b7cdf8-94bc-487d-b3ed-47ba11daa68c"
+            },
+            {
+              "label": "Issue",
+              "text": "5",
+              "confidence": 0.9889145493507385,
+              "start": 619,
+              "end": 620,
+              "id": "2ad9fe91-87c2-4bd7-ae28-3c3b1ae0b93c"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "ce8eef70-7db9-40ad-b845-1d6b42b9a1eb"
+        },
+        {
+          "text": "Birtichaft und Statiftif, Jahrg. 1924, Seft 3.",
+          "confidence": 0.9960969090461731,
+          "start": 1871,
+          "end": 1917,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Birtichaft",
+              "confidence": 0.99835205078125,
+              "start": 1871,
+              "end": 1881,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Birtichaft",
+                  "confidence": 0.99204021692276,
+                  "start": 1871,
+                  "end": 1881,
+                  "id": "4788612f-015f-48ab-9da2-d979b80e5858"
+                }
+              ],
+              "id": "7826c0a8-dde3-499f-b7cc-04638c224a77"
+            },
+            {
+              "label": "Author",
+              "text": "Statiftif",
+              "confidence": 0.9984020590782166,
+              "start": 1886,
+              "end": 1895,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "Statiftif",
+                  "confidence": 0.9926674962043762,
+                  "start": 1886,
+                  "end": 1895,
+                  "id": "2d35bab9-88fd-4c48-b1c3-fa030bd0e399"
+                }
+              ],
+              "id": "bb7944b7-cbba-47db-bbc0-748aff92e6f7"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "0911a777-ce3f-4452-86db-4def34b07964"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 4,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.6943,
+      "id": "441c9d84-dc61-4091-8e8a-18ba4eabc55c",
+      "page": 10,
+      "bbox": {
+        "x1": 54,
+        "y1": 282,
+        "x2": 365,
+        "y2": 563
+      },
+      "confidence": 0.9442468881607056,
+      "spans": [
+        {
+          "page": 10,
+          "bbox": {
+            "x1": 54,
+            "y1": 282,
+            "x2": 365,
+            "y2": 563
+          }
+        }
+      ]
+    },
+    {
+      "text": "1 Mar v. Sedel, Urt. Unleihen, Sow. D. Staatsw., IV. Nufl., I. Bo., S. 320.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.098,
+      "id": "415056fa-3668-4647-9323-ee9f683d1ee7",
+      "page": 10,
+      "bbox": {
+        "x1": 54,
+        "y1": 282,
+        "x2": 365,
+        "y2": 563
+      },
+      "confidence": 0.9442468881607056,
+      "spans": [
+        {
+          "page": 10,
+          "bbox": {
+            "x1": 54,
+            "y1": 282,
+            "x2": 365,
+            "y2": 563
+          }
+        }
+      ]
+    },
+    {
+      "text": "1 Finanzivirtichaft, I. Bb., 3. Mufl., Leipzig 1883, G. 146, 47.",
+      "references": [
+        {
+          "text": "Finanzivirtichaft, I. Bb., 3. Mufl., Leipzig 1883, G. 146, 47.",
+          "confidence": 0.9999905824661255,
+          "start": 2,
+          "end": 64,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Finanzivirtichaft",
+              "confidence": 0.9988158941268921,
+              "start": 2,
+              "end": 19,
+              "id": "edda881b-a752-4403-a615-94f1f9f52540"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Leipzig",
+              "confidence": 0.998512327671051,
+              "start": 39,
+              "end": 46,
+              "id": "d682587c-ffc0-48c1-99e1-04b54c4f3edb"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1883",
+              "confidence": 0.9996925592422485,
+              "start": 47,
+              "end": 51,
+              "id": "7521d314-4e74-4e4e-a691-4d980819f480"
+            },
+            {
+              "label": "Pages",
+              "text": "47",
+              "confidence": 0.826453685760498,
+              "start": 61,
+              "end": 63,
+              "id": "eda86ab6-92f8-4d0d-96fd-0c254981ff49"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "2fffc6f0-2869-4ece-8cfa-6dac10753927"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1964,
+      "id": "9896076c-8f90-4cb6-8374-ebc91ee3ffae",
+      "page": 13,
+      "bbox": {
+        "x1": 66,
+        "y1": 545,
+        "x2": 315,
+        "y2": 563
+      },
+      "confidence": 0.7908627986907959,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 66,
+            "y1": 545,
+            "x2": 315,
+            "y2": 563
+          }
+        }
+      ]
+    },
+    {
+      "text": "1 Muß a. a. D. G. 391 berüdfichtigt die Frage ber Berfügbarteit nicht.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0983,
+      "id": "3424bc5a-b190-47ec-8f69-c8821b4499d5",
+      "page": 16,
+      "bbox": {
+        "x1": 66,
+        "y1": 546,
+        "x2": 354,
+        "y2": 564
+      },
+      "confidence": 0.7928277254104614,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 66,
+            "y1": 546,
+            "x2": 354,
+            "y2": 564
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "input_file": "stucken-1924.pdf",
+    "total_footnotes_processed": 9,
+    "total_references_detected": 9,
+    "total_components_extracted": 38,
+    "references_with_components": 9,
+    "footnotes_with_inference": 0,
+    "total_inferred_components": 0,
+    "citation_type_distribution": {
+      "normal": 9,
+      "ibidem": 0,
+      "opus_citatum": 0
+    },
+    "references_split_multi_work": 0,
+    "processing_date": "2026-12-08T17:38:34.403641",
+    "processing_time_seconds": 13.04,
+    "od_inference_time_seconds": 0.5637,
+    "ocr_inference_time_seconds": 5.6922,
+    "models_used": [
+      "YOLOv8",
+      "Enhanced_NER_Reference_BERT",
+      "Enhanced_NER_Component_BERT"
+    ],
+    "debug_mode": false,
+    "structure": "enhanced_hierarchical_references_with_citation_type_classification_and_author_matching",
+    "version": "2.0",
+    "success_rates": {
+      "footnote_detection": "9 footnotes",
+      "reference_detection": "9 references",
+      "component_extraction": "38 components",
+      "component_coverage": "9/9 (100.0%)",
+      "enhanced_processing": "0 ibidem + 0 opus citatum with 0 inferred components"
+    }
+  }
+}

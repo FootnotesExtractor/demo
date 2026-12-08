@@ -1,0 +1,4024 @@
+{
+  "results": [
+    {
+      "text": "4 WAPP. Min. b. Dzielnicy Pruskiej, sygn. 35, s. 30. Ubytek inwentarza żywego w czasie wojny w Wielkopolsce przedstawia się następująco: a) bydło rogate: w r. 1912- 911 484 sztuk, w r. 1918 - 707 789 sztuk, ubytek = 203 693 sztuk; b) trzoda chlewna: w r. 1912 - 1 114 592 sztuk, w r. 1918 - 594 368 sztuk, ubytek = 520 224 sztuk. W r. 1918 ubytek bydła wyniósł więc w Wielkopolsce około 22%, a trzody chlewnej aż 46%. 3 Z. Chojecki, Produkcja rolna i przemysł rolniczy w Polsce współczesnej. Warszawa 1937, s. 276.",
+      "references": [
+        {
+          "text": "Z. Chojecki, Produkcja rolna i przemysł rolniczy w Polsce współczesnej. Warszawa 1937, s. 276.",
+          "confidence": 0.9999873638153076,
+          "start": 420,
+          "end": 514,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Z. Chojecki",
+              "confidence": 0.9995751976966858,
+              "start": 420,
+              "end": 431,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Z.",
+                  "confidence": 0.9950785636901855,
+                  "start": 420,
+                  "end": 422,
+                  "id": "9630f335-3888-4f87-8f44-0145e70a4385"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Chojecki",
+                  "confidence": 0.9966412782669067,
+                  "start": 423,
+                  "end": 431,
+                  "id": "d449144d-b662-465c-bb3e-e1d624c86244"
+                }
+              ],
+              "id": "04e93d53-c9dd-4622-becd-d931c65ab8e9"
+            },
+            {
+              "label": "Title",
+              "text": "Produkcja rolna i przemysł rolniczy w Polsce współczesnej",
+              "confidence": 0.9997773766517639,
+              "start": 433,
+              "end": 490,
+              "id": "06b93fc1-5f8d-4cba-a676-1a03478d7841"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Warszawa",
+              "confidence": 0.999496340751648,
+              "start": 492,
+              "end": 500,
+              "id": "00051dc1-b7c9-49ee-b7e9-e6fa1a32f8b7"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1937",
+              "confidence": 0.9998701810836792,
+              "start": 501,
+              "end": 505,
+              "id": "0c6302fd-c52f-4ea8-9688-5ab372f41c94"
+            },
+            {
+              "label": "Pages",
+              "text": "276",
+              "confidence": 0.999325156211853,
+              "start": 510,
+              "end": 513,
+              "id": "b9066542-a227-42ce-89a3-1acb426f450b"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "de74e014-34ed-4abd-81dc-0a76cbb7c1c8"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 5,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2542,
+      "id": "13df2553-57d6-4033-8d2a-2263f8363dad",
+      "page": 1,
+      "bbox": {
+        "x1": 66,
+        "y1": 691,
+        "x2": 417,
+        "y2": 757
+      },
+      "confidence": 0.9383956789970398,
+      "spans": [
+        {
+          "page": 1,
+          "bbox": {
+            "x1": 66,
+            "y1": 691,
+            "x2": 417,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "6 WAPP. Min. b. Dzielnicy Pruskiej, sygn. 202, s. 138; sygn. 205, s. 20 i sygn. 224, s. 40. Powstanie suszarnictwa w zachodniej Polsce związane było z nadwyżkami ziemniaków, które najkorzystniej było przerabiać na miejscu, jeśli nie na spirytus, to na tzw. „płatki” lub „krajanke”, stanowiące bardzo wartościową pasze, odporną na gnicie i łatwa do przewozu. Pierwsze suszarnie ziemniaków powstały w Wielkopolsce w r. 1905 (6 suszarni). W r. 1914 było ich w tej dzielnicy 70, a w r. 1919 aż 174. Ten duży wzrost liczebny suszarni podczas wojny wywołany był „koniunktura” na suszonkę ziemniaczaną, której używano jako domieszki do maki chlebowej (por. S. Nowakowski, Geografia gospodarcza Polski zachodniej. T. II, Poznań 1930, s. 382 - 384 i S. Pernaczyński, Stan i postulaty przemysłu i handlu b. Dzieln. Pruskiej. Poznań 1924, s. 29).",
+      "references": [
+        {
+          "text": "S. Nowakowski, Geografia gospodarcza Polski zachodniej",
+          "confidence": 0.999971866607666,
+          "start": 650,
+          "end": 704,
+          "components": [
+            {
+              "label": "Author",
+              "text": "S. Nowakowski",
+              "confidence": 0.9994586110115051,
+              "start": 650,
+              "end": 663,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "S.",
+                  "confidence": 0.995205819606781,
+                  "start": 650,
+                  "end": 652,
+                  "id": "6098ed84-28db-4b46-93a9-5b4c28c8c67b"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Nowakowski",
+                  "confidence": 0.9961618185043335,
+                  "start": 653,
+                  "end": 663,
+                  "id": "f3cf8d59-df4a-463b-bf1d-0dd9be5b6286"
+                }
+              ],
+              "id": "b7e93224-93af-4027-898e-60bd2463094d"
+            },
+            {
+              "label": "Title",
+              "text": "Geografia gospodarcza Polski zachodniej",
+              "confidence": 0.9997580647468567,
+              "start": 665,
+              "end": 704,
+              "id": "de385eb8-8fda-4dab-bb5e-985696fef508"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "0cc345db-ed5b-44d4-bf95-a87609bae03f"
+        },
+        {
+          "text": "T. II, Poznań 1930, s. 382 - 384",
+          "confidence": 0.9999879598617554,
+          "start": 706,
+          "end": 738,
+          "components": [
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9991119503974915,
+              "start": 713,
+              "end": 719,
+              "id": "599d95d1-fa0e-4747-bf6c-136e711bfe78"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1930",
+              "confidence": 0.9997732043266296,
+              "start": 720,
+              "end": 724,
+              "id": "dcf39a05-ea39-4b59-8d00-a76df1b77c6b"
+            },
+            {
+              "label": "Pages",
+              "text": "382 -",
+              "confidence": 0.9996116757392883,
+              "start": 729,
+              "end": 734,
+              "id": "2156f658-9b78-4320-b4e7-37c590e253ae"
+            },
+            {
+              "label": "Pages",
+              "text": "384",
+              "confidence": 0.9991384744644165,
+              "start": 735,
+              "end": 738,
+              "id": "6285bed3-3a13-4da1-a27c-352aedcb3cd3"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "c3ae4576-16ee-4ad4-b410-f6bc6813982b"
+        },
+        {
+          "text": "S. Pernaczyński, Stan i postulaty przemysłu i handlu b. Dzieln. Pruskiej. Poznań 1924, s. 29",
+          "confidence": 0.9999960660934448,
+          "start": 741,
+          "end": 833,
+          "components": [
+            {
+              "label": "Author",
+              "text": "S. Pernaczyński",
+              "confidence": 0.9995740056037903,
+              "start": 741,
+              "end": 756,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "S.",
+                  "confidence": 0.9953125715255737,
+                  "start": 741,
+                  "end": 743,
+                  "id": "baa87455-5de2-4186-84a5-098a8ca0ae38"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Pernaczyński",
+                  "confidence": 0.9955224990844727,
+                  "start": 744,
+                  "end": 756,
+                  "id": "06d214a8-7ef7-48bd-a7e3-5cf2de382e8b"
+                }
+              ],
+              "id": "372cd669-c233-4b7d-aaa3-6856188cf511"
+            },
+            {
+              "label": "Title",
+              "text": "Stan i postulaty przemysłu i handlu b. Dzieln. Pruskiej.",
+              "confidence": 0.9998493194580078,
+              "start": 758,
+              "end": 814,
+              "id": "f7dd567a-9deb-4728-b2cc-f36f25add6f2"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.999195396900177,
+              "start": 815,
+              "end": 821,
+              "id": "2ca02fc6-b6c8-4af7-8f27-f02b87d3efbb"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1924",
+              "confidence": 0.9997771382331848,
+              "start": 822,
+              "end": 826,
+              "id": "11398f17-aef0-4449-8704-33008a3ccd05"
+            },
+            {
+              "label": "Pages",
+              "text": "29",
+              "confidence": 0.998985230922699,
+              "start": 831,
+              "end": 833,
+              "id": "44f264f1-3af1-4dc5-8aee-ae591cfc88d5"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "1554d968-fa18-4fa8-906e-610706f07424"
+        }
+      ],
+      "summary": {
+        "ref_count": 3,
+        "total_components": 11,
+        "refs_with_components": 3
+      },
+      "inference_time_seconds": 0.5951,
+      "id": "a881c559-5283-429c-87cc-7281f08b2b18",
+      "page": 2,
+      "bbox": {
+        "x1": 67,
+        "y1": 644,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9458760023117065,
+      "spans": [
+        {
+          "page": 2,
+          "bbox": {
+            "x1": 67,
+            "y1": 644,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "7 Tamże.",
+      "references": [
+        {
+          "text": "Tamże.",
+          "confidence": 0.999901533126831,
+          "start": 2,
+          "end": 8,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 2,
+              "end": 7,
+              "id": "1031c7d3-2cbb-4906-b274-5a15396a3dfb"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "fb0ec34e-79c8-45b3-9df4-fc191ce9546f",
+          "inferred_from": "1554d968-fa18-4fa8-906e-610706f07424",
+          "inference_left_out": [
+            {
+              "label": "Pages",
+              "text": "29"
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "S. Pernaczyński",
+              "confidence": 0.9995740056037903,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 2,
+              "end": 7,
+              "id": "1031c7d3-2cbb-4906-b274-5a15396a3dfb"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.999195396900177,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1924",
+              "confidence": 0.9997771382331848,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Title",
+              "text": "Stan i postulaty przemysłu i handlu b. Dzieln. Pruskiej.",
+              "confidence": 0.9998493194580078,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 6,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1971,
+      "id": "6599037d-3e48-4b34-b8dd-d3aa37b2ba6b",
+      "page": 2,
+      "bbox": {
+        "x1": 67,
+        "y1": 644,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9458760023117065,
+      "spans": [
+        {
+          "page": 2,
+          "bbox": {
+            "x1": 67,
+            "y1": 644,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "S. Pernaczyński",
+          "confidence": 0.9995740056037903,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Stan i postulaty przemysłu i handlu b. Dzieln. Pruskiej.",
+          "confidence": 0.9998493194580078,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "Poznań",
+          "confidence": 0.999195396900177,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1924",
+          "confidence": 0.9997771382331848,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "8 WAPP. Min. b. Dzieln. Pruskiej, sygn. 202, s. 138; por. Z. Chojecki, jw., s. 314.",
+      "references": [
+        {
+          "text": "Z. Chojecki, jw., s. 314",
+          "confidence": 0.9999110698699951,
+          "start": 58,
+          "end": 82,
+          "components": [
+            {
+              "label": "Author",
+              "text": "Z. Chojecki",
+              "confidence": 0.9990015625953674,
+              "start": 58,
+              "end": 69,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "Z.",
+                  "confidence": 0.9950785636901855,
+                  "start": 58,
+                  "end": 60,
+                  "id": "7fd1290a-4b89-4648-86c0-9c2a570b2a3e"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Chojecki",
+                  "confidence": 0.9966412782669067,
+                  "start": 61,
+                  "end": 69,
+                  "id": "5c47040c-a6a9-4b16-b600-a4d80cad5776"
+                }
+              ],
+              "id": "1f1e9e3e-340d-4521-b703-e89e7b841d9f"
+            },
+            {
+              "label": "Pages",
+              "text": "314",
+              "confidence": 0.999509334564209,
+              "start": 79,
+              "end": 82,
+              "id": "e3676289-4431-44da-82f5-dcdd95b0d47d"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "ba7bff65-15c8-4d6a-8663-fdc7514974f5"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2472,
+      "id": "05661a29-0cd1-4e61-bb3b-8861fb30a0d0",
+      "page": 2,
+      "bbox": {
+        "x1": 67,
+        "y1": 644,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9458760023117065,
+      "spans": [
+        {
+          "page": 2,
+          "bbox": {
+            "x1": 67,
+            "y1": 644,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "9 B. Kasprowicz, Przemysł spirytusowy b. Dzielnicy Pruskiej. Poznań 1922, s. 13. W r. 1912/13 było w Wielkopolsce 558 gorzelni rolniczych, a na Pomorzu 235. Udział gorzelni samej tylko Wielkopolski w ogólnoniemieckiej produkcji wynosił około 20%. (WAPP. Min. b. Dzieln. Pruskiej, sygn. 202 s. 138).",
+      "references": [
+        {
+          "text": "B. Kasprowicz, Przemysł spirytusowy b. Dzielnicy Pruskiej. Poznań 1922, s. 13.",
+          "confidence": 0.9999942779541016,
+          "start": 2,
+          "end": 80,
+          "components": [
+            {
+              "label": "Author",
+              "text": "B. Kasprowicz",
+              "confidence": 0.9994171857833862,
+              "start": 2,
+              "end": 15,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "B.",
+                  "confidence": 0.9960044026374817,
+                  "start": 2,
+                  "end": 4,
+                  "id": "6818cc93-f6bb-4afe-b010-63055b72dbfc"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Kasprowicz",
+                  "confidence": 0.9952704310417175,
+                  "start": 5,
+                  "end": 15,
+                  "id": "19491aa5-ee71-46f6-94aa-a9a994826e42"
+                }
+              ],
+              "id": "112115d7-55b5-4577-b42a-8e68246d79a9"
+            },
+            {
+              "label": "Title",
+              "text": "Przemysł spirytusowy b. Dzielnicy Pruskiej.",
+              "confidence": 0.9998466968536377,
+              "start": 17,
+              "end": 60,
+              "id": "13cfdfd3-d584-434c-a9f8-4a5fe44e5bba"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9989557266235352,
+              "start": 61,
+              "end": 67,
+              "id": "3aec13ce-0db4-405e-b41d-dd2aec5d0999"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1922",
+              "confidence": 0.9998214840888977,
+              "start": 68,
+              "end": 72,
+              "id": "1c83995d-48b0-4a85-979e-7e08890e9215"
+            },
+            {
+              "label": "Pages",
+              "text": "13.",
+              "confidence": 0.9983958601951599,
+              "start": 77,
+              "end": 80,
+              "id": "ba3a16eb-7bce-40f7-a525-aabef40643e8"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "c9795416-c2db-4f10-9d8d-2ad2392f5857"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 5,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2483,
+      "id": "df576290-eb5c-4d45-a96a-e10f7ba4f09d",
+      "page": 3,
+      "bbox": {
+        "x1": 67,
+        "y1": 575,
+        "x2": 418,
+        "y2": 753
+      },
+      "confidence": 0.9426586627960205,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 67,
+            "y1": 575,
+            "x2": 418,
+            "y2": 753
+          }
+        }
+      ]
+    },
+    {
+      "text": "10 WAPP. Min. b. Dzieln. Pruskiej, sygn. 202, s. 138.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0979,
+      "id": "fd5aba3f-fc0b-40e8-a53f-82e125c8c6f7",
+      "page": 3,
+      "bbox": {
+        "x1": 67,
+        "y1": 575,
+        "x2": 418,
+        "y2": 753
+      },
+      "confidence": 0.9426586627960205,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 67,
+            "y1": 575,
+            "x2": 418,
+            "y2": 753
+          }
+        }
+      ]
+    },
+    {
+      "text": "11 Przemysł cukrowniczy zachodniej Polski podług stanu z r. 1920/21, z. I. Poznań 1922, s. 9; Wiadomości statystyczne z zakresu statystyki gospodarczej b. dzielnicy pruskiej. Poznań 1922, s. 230 Cukrownia Znin 1894-1944, Wydanie Jubileuszowe. Poznań 1946, s. 6; S. Nowakowski, iw., s. 282; S. Werner, Przemysł na Pomorzu i jego przyszłość. Poznań 1935, s. 26. Cukrownia Nieżychowo, spalona w r. 1915, została następnie przekształcona na suszarnie buraków i ostatecznie zlikwidowana w r. 1926. Cukrownia Kowalewo, nieczynna od r. 1916/17, zlikwidowana w r. 1922. Cukrownia natomiast w Tczewie była jeszcze czynna w kampanii 1920/21; likwidacja tej cukrowni nastąpiła wskutek tego, że przeważająca część jej plantacji buraczanych pozostała na terytorium W. M. Gdańska.",
+      "references": [
+        {
+          "text": "Przemysł cukrowniczy zachodniej Polski podług stanu z r. 1920/21, z. I. Poznań 1922, s. 9",
+          "confidence": 0.9999376535415649,
+          "start": 3,
+          "end": 92,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Przemysł cukrowniczy zachodniej Polski podług stanu z r",
+              "confidence": 0.9998096823692322,
+              "start": 3,
+              "end": 58,
+              "id": "87010b3e-62af-48c5-b9fb-af5089d908ce"
+            },
+            {
+              "label": "Title",
+              "text": "1920/21",
+              "confidence": 0.9997664093971252,
+              "start": 60,
+              "end": 67,
+              "id": "b769bc97-010f-436a-b5b1-d45be398e4fb"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9983525276184082,
+              "start": 75,
+              "end": 81,
+              "id": "d476b2b1-c515-49c2-a8d4-4fd78b8bebb9"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1922",
+              "confidence": 0.9990021586418152,
+              "start": 82,
+              "end": 86,
+              "id": "62f24a85-e2f7-4048-99ac-f4dce34e1a0b"
+            },
+            {
+              "label": "Pages",
+              "text": "9",
+              "confidence": 0.9903408885002136,
+              "start": 91,
+              "end": 92,
+              "id": "b9efa675-fdf5-4fa5-b18b-01297f93b780"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "23b7669d-052b-491d-a5fe-632c96ae817a"
+        },
+        {
+          "text": "Wiadomości statystyczne z zakresu statystyki gospodarczej b. dzielnicy pruskiej. Poznań 1922, s. 230",
+          "confidence": 0.9999600648880005,
+          "start": 94,
+          "end": 194,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Wiadomości statystyczne z zakresu statystyki gospodarczej b. dzielnicy pruskiej.",
+              "confidence": 0.9998300075531006,
+              "start": 94,
+              "end": 174,
+              "id": "1dff8b4a-aca9-4078-ba84-dcab52105437"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9987515211105347,
+              "start": 175,
+              "end": 181,
+              "id": "ce622eb7-bb60-4624-85f2-6d63322c300d"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1922",
+              "confidence": 0.9997692704200745,
+              "start": 182,
+              "end": 186,
+              "id": "a38c2711-6eef-4297-b3b1-220920fccedf"
+            },
+            {
+              "label": "Pages",
+              "text": "230",
+              "confidence": 0.998519241809845,
+              "start": 191,
+              "end": 194,
+              "id": "4f54ed2a-8ca8-424e-8a1b-9e9d34c893d8"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "d462e234-d209-4c18-a840-42f49764617d"
+        },
+        {
+          "text": "Cukrownia Znin 1894-1944, Wydanie Jubileuszowe. Poznań 1946, s. 6",
+          "confidence": 0.9999619722366333,
+          "start": 195,
+          "end": 260,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Cukrownia Znin 1894-1944",
+              "confidence": 0.9992952346801758,
+              "start": 195,
+              "end": 219,
+              "id": "cfbac300-569d-4a3d-a4ea-3157ac2ec2c4"
+            },
+            {
+              "label": "Title",
+              "text": ".",
+              "confidence": 0.8571193218231201,
+              "start": 241,
+              "end": 242,
+              "id": "bfe2bbdb-b98e-4201-8c04-236cd6ef7e5b"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9989325404167175,
+              "start": 243,
+              "end": 249,
+              "id": "98823809-4b80-45c9-af5c-0a5460138457"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1946",
+              "confidence": 0.9996626377105713,
+              "start": 250,
+              "end": 254,
+              "id": "484fcebe-901c-412f-b61c-598431500055"
+            },
+            {
+              "label": "Pages",
+              "text": "6",
+              "confidence": 0.9985938668251038,
+              "start": 259,
+              "end": 260,
+              "id": "a472fd22-3cb3-47f0-84a3-50b3e27d8c18"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "bcfc1d42-10aa-4a96-8412-4358d1206131"
+        },
+        {
+          "text": "S. Nowakowski, iw., s. 282",
+          "confidence": 0.9999852180480957,
+          "start": 262,
+          "end": 288,
+          "components": [
+            {
+              "label": "Author",
+              "text": "S. Nowakowski",
+              "confidence": 0.9989216327667236,
+              "start": 262,
+              "end": 275,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "S.",
+                  "confidence": 0.995205819606781,
+                  "start": 262,
+                  "end": 264,
+                  "id": "ccb64ec0-43f7-4130-af95-124ce2b72b7e"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Nowakowski",
+                  "confidence": 0.9961618185043335,
+                  "start": 265,
+                  "end": 275,
+                  "id": "57095f29-89e5-46ec-abf5-145b14e5a22b"
+                }
+              ],
+              "id": "bf11a61d-2127-45c3-a682-5255a7c46bdb"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "i",
+              "confidence": 0.7125315070152283,
+              "start": 277,
+              "end": 278,
+              "id": "096d3e5d-5be7-4241-99ae-86f79b506226"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": ".",
+              "confidence": 0.7717915773391724,
+              "start": 279,
+              "end": 280,
+              "id": "47fdb9b5-9888-40b6-b5f9-250d83c7055c"
+            },
+            {
+              "label": "Pages",
+              "text": "282",
+              "confidence": 0.9993405938148499,
+              "start": 285,
+              "end": 288,
+              "id": "abe5e5be-ac1c-46bd-bc3a-935c64838678"
+            }
+          ],
+          "citation_type": "opus_citatum",
+          "id": "9ecbab2c-a06f-425e-bf7c-b898660c8ac6",
+          "inferred_from": "0cc345db-ed5b-44d4-bf95-a87609bae03f",
+          "inference_left_out": [
+            {
+              "label": "Author",
+              "text": "S. Nowakowski"
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "S. Nowakowski",
+              "confidence": 0.9989216327667236,
+              "start": 262,
+              "end": 275,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "S.",
+                  "confidence": 0.995205819606781,
+                  "start": 262,
+                  "end": 264,
+                  "id": "ccb64ec0-43f7-4130-af95-124ce2b72b7e"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Nowakowski",
+                  "confidence": 0.9961618185043335,
+                  "start": 265,
+                  "end": 275,
+                  "id": "57095f29-89e5-46ec-abf5-145b14e5a22b"
+                }
+              ],
+              "id": "bf11a61d-2127-45c3-a682-5255a7c46bdb"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": "i",
+              "confidence": 0.7125315070152283,
+              "start": 277,
+              "end": 278,
+              "id": "096d3e5d-5be7-4241-99ae-86f79b506226"
+            },
+            {
+              "label": "OpusCitatum",
+              "text": ".",
+              "confidence": 0.7717915773391724,
+              "start": 279,
+              "end": 280,
+              "id": "47fdb9b5-9888-40b6-b5f9-250d83c7055c"
+            },
+            {
+              "label": "Pages",
+              "text": "282",
+              "confidence": 0.9993405938148499,
+              "start": 285,
+              "end": 288,
+              "id": "abe5e5be-ac1c-46bd-bc3a-935c64838678"
+            },
+            {
+              "label": "Title",
+              "text": "Geografia gospodarcza Polski zachodniej",
+              "confidence": 0.9997580647468567,
+              "inferred": true,
+              "inference_type": "opus_citatum"
+            }
+          ]
+        },
+        {
+          "text": "S. Werner, Przemysł na Pomorzu i jego przyszłość. Poznań 1935, s. 26.",
+          "confidence": 0.9999909400939941,
+          "start": 290,
+          "end": 359,
+          "components": [
+            {
+              "label": "Author",
+              "text": "S. Werner",
+              "confidence": 0.9994999170303345,
+              "start": 290,
+              "end": 299,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "S.",
+                  "confidence": 0.9955384135246277,
+                  "start": 290,
+                  "end": 292,
+                  "id": "91ad74ae-407e-4548-8896-741ffe4a2baa"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Werner",
+                  "confidence": 0.994989812374115,
+                  "start": 293,
+                  "end": 299,
+                  "id": "1efdb37e-d694-4406-a59c-da7a33812c20"
+                }
+              ],
+              "id": "35d858ae-3cd6-43e1-b480-2671fc2115f4"
+            },
+            {
+              "label": "Title",
+              "text": "Przemysł na Pomorzu i jego przyszłość.",
+              "confidence": 0.9996278285980225,
+              "start": 301,
+              "end": 339,
+              "id": "84adacfd-928d-4f7a-aea8-a9a20b329a82"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9993537068367004,
+              "start": 340,
+              "end": 346,
+              "id": "6e260c31-5758-4334-87b4-c5be8efb9500"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1935",
+              "confidence": 0.9998148083686829,
+              "start": 347,
+              "end": 351,
+              "id": "dcc3d952-7f2e-482b-b57f-9c757039924c"
+            },
+            {
+              "label": "Pages",
+              "text": "26.",
+              "confidence": 0.9991078972816467,
+              "start": 356,
+              "end": 359,
+              "id": "cd395d37-47ad-4c32-82c4-4d2a0e31e04f"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "4d0b1c9e-a1d2-4165-8082-1ae505d684b7"
+        }
+      ],
+      "summary": {
+        "ref_count": 5,
+        "total_components": 23,
+        "refs_with_components": 5
+      },
+      "inference_time_seconds": 0.7908,
+      "id": "17d58b28-d2d1-4c8b-a4f6-9622ba5567b6",
+      "page": 3,
+      "bbox": {
+        "x1": 67,
+        "y1": 575,
+        "x2": 418,
+        "y2": 753
+      },
+      "confidence": 0.9426586627960205,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 67,
+            "y1": 575,
+            "x2": 418,
+            "y2": 753
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "Geografia gospodarcza Polski zachodniej",
+          "confidence": 0.9997580647468567,
+          "inferred": true,
+          "inference_type": "opus_citatum"
+        }
+      ]
+    },
+    {
+      "text": "12 Tamże.",
+      "references": [
+        {
+          "text": "Tamże.",
+          "confidence": 0.9999186992645264,
+          "start": 3,
+          "end": 9,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "260a0dec-ef39-4e57-9223-be9be0741d58"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "6280f446-2823-4bce-a4e0-eaa2a584afad",
+          "inferred_from": "4d0b1c9e-a1d2-4165-8082-1ae505d684b7",
+          "inference_left_out": [
+            {
+              "label": "Pages",
+              "text": "26."
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "S. Werner",
+              "confidence": 0.9994999170303345,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "260a0dec-ef39-4e57-9223-be9be0741d58"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9993537068367004,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1935",
+              "confidence": 0.9998148083686829,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Title",
+              "text": "Przemysł na Pomorzu i jego przyszłość.",
+              "confidence": 0.9996278285980225,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 6,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1954,
+      "id": "eb040d61-3f63-4a07-91b2-ad8e8aa3e37c",
+      "page": 3,
+      "bbox": {
+        "x1": 67,
+        "y1": 575,
+        "x2": 418,
+        "y2": 753
+      },
+      "confidence": 0.9426586627960205,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 67,
+            "y1": 575,
+            "x2": 418,
+            "y2": 753
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "S. Werner",
+          "confidence": 0.9994999170303345,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Przemysł na Pomorzu i jego przyszłość.",
+          "confidence": 0.9996278285980225,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "Poznań",
+          "confidence": 0.9993537068367004,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1935",
+          "confidence": 0.9998148083686829,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "13 Tamże.",
+      "references": [
+        {
+          "text": "Tamże.",
+          "confidence": 0.9999082088470459,
+          "start": 3,
+          "end": 9,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "d09219d8-b585-4a40-8cb6-8227a7d567a3"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "bca17f36-d826-4456-ac50-4ae6cf589446",
+          "inferred_from": "4d0b1c9e-a1d2-4165-8082-1ae505d684b7",
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "S. Werner",
+              "confidence": 0.9994999170303345,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "d09219d8-b585-4a40-8cb6-8227a7d567a3"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9993537068367004,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1935",
+              "confidence": 0.9998148083686829,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Title",
+              "text": "Przemysł na Pomorzu i jego przyszłość.",
+              "confidence": 0.9996278285980225,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 6,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1965,
+      "id": "2343449a-9efd-4620-b6b2-f276dc305d11",
+      "page": 3,
+      "bbox": {
+        "x1": 67,
+        "y1": 575,
+        "x2": 418,
+        "y2": 753
+      },
+      "confidence": 0.9426586627960205,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 67,
+            "y1": 575,
+            "x2": 418,
+            "y2": 753
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "S. Werner",
+          "confidence": 0.9994999170303345,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "Poznań",
+          "confidence": 0.9993537068367004,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1935",
+          "confidence": 0.9998148083686829,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Przemysł na Pomorzu i jego przyszłość.",
+          "confidence": 0.9996278285980225,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "14 WAPP. Min. b. Dzieln. Pruskiej, Dep. Rolny, sygn. 127, s. 130; por. Przemysł cukrowniczy ... jw., s. 38.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.099,
+      "id": "cefcc264-68c7-4203-adef-cea9f8b541db",
+      "page": 3,
+      "bbox": {
+        "x1": 67,
+        "y1": 575,
+        "x2": 418,
+        "y2": 753
+      },
+      "confidence": 0.9426586627960205,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 67,
+            "y1": 575,
+            "x2": 418,
+            "y2": 753
+          }
+        }
+      ]
+    },
+    {
+      "text": "15 WAPP. Min. b. Dzieln. Pruskiej, Dep. Rolny, sygn. 587, s. 131; por. Przemysł cukrowniczy..., jw., s. 9.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "d8e3a711-6d8d-4b4e-bfcc-b62e7198c3e3",
+      "page": 3,
+      "bbox": {
+        "x1": 67,
+        "y1": 575,
+        "x2": 418,
+        "y2": 753
+      },
+      "confidence": 0.9426586627960205,
+      "spans": [
+        {
+          "page": 3,
+          "bbox": {
+            "x1": 67,
+            "y1": 575,
+            "x2": 418,
+            "y2": 753
+          }
+        }
+      ]
+    },
+    {
+      "text": "16 WAPP. Min. b. Dzieln. Pruskiej, Dep. Rolny, sygn. 3, s. 61. W latach 1918 — 20 rolnictwo wielkopolskie zużywało zaledwie ok. 5% nawozów sztucznych, wysiewanych przed wojną.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0987,
+      "id": "5b48df22-32d2-4d58-b59e-94df97553849",
+      "page": 4,
+      "bbox": {
+        "x1": 67,
+        "y1": 652,
+        "x2": 420,
+        "y2": 756
+      },
+      "confidence": 0.9437186121940613,
+      "spans": [
+        {
+          "page": 4,
+          "bbox": {
+            "x1": 67,
+            "y1": 652,
+            "x2": 420,
+            "y2": 756
+          }
+        }
+      ]
+    },
+    {
+      "text": "17 WAPP. ZZPPC, sygn. 221, aneks VII; por. Przemysł cukrowniczy..., jw., s. 40—41 i S. Nowakowski, Geografia Gospodarcza Polski Zachodniej. Tom II. Poznań 1930, s. 288-289.",
+      "references": [
+        {
+          "text": "Przemysł cukrowniczy..., jw., s. 40—41",
+          "confidence": 0.9737165570259094,
+          "start": 43,
+          "end": 81,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Przemysł cukrowniczy...",
+              "confidence": 0.9988956451416016,
+              "start": 43,
+              "end": 66,
+              "id": "14a6de77-24c6-41f8-839e-fcde5e9794ec"
+            },
+            {
+              "label": "Pages",
+              "text": "40—41",
+              "confidence": 0.9993376135826111,
+              "start": 76,
+              "end": 81,
+              "id": "89fa236f-5a3c-475d-89b9-12ff96e7b110"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "07aa40b2-9209-4abe-befc-45ce53ea2bdf"
+        },
+        {
+          "text": "S. Nowakowski, Geografia Gospodarcza Polski Zachodniej. Tom II. Poznań 1930, s. 288-289",
+          "confidence": 0.9999914169311523,
+          "start": 84,
+          "end": 171,
+          "components": [
+            {
+              "label": "Author",
+              "text": "S. Nowakowski",
+              "confidence": 0.9994505047798157,
+              "start": 84,
+              "end": 97,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "S.",
+                  "confidence": 0.995205819606781,
+                  "start": 84,
+                  "end": 86,
+                  "id": "c2eaf016-021d-48f4-904d-ae9c87b21960"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Nowakowski",
+                  "confidence": 0.9961618185043335,
+                  "start": 87,
+                  "end": 97,
+                  "id": "af5a13e6-d8a9-4c92-8c7d-8aecdaa89154"
+                }
+              ],
+              "id": "f3a7f956-eca9-4095-b7e9-015311a43ffb"
+            },
+            {
+              "label": "Title",
+              "text": "Geografia Gospodarcza Polski Zachodniej.",
+              "confidence": 0.9993908405303955,
+              "start": 99,
+              "end": 139,
+              "id": "d40f26ad-6f41-42e3-b89d-4e991fa1c588"
+            },
+            {
+              "label": "Volume",
+              "text": "II",
+              "confidence": 0.9083337783813477,
+              "start": 144,
+              "end": 146,
+              "id": "5afca7f0-1fdd-4dd3-9824-ba00cdd2cea0"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9994879961013794,
+              "start": 148,
+              "end": 154,
+              "id": "6cc2b72c-c72c-4124-b2b4-150c29e958b9"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1930",
+              "confidence": 0.9997896552085876,
+              "start": 155,
+              "end": 159,
+              "id": "ebeee0d3-9512-4d03-ac54-1c04473540f0"
+            },
+            {
+              "label": "Pages",
+              "text": "288-289",
+              "confidence": 0.9994819760322571,
+              "start": 164,
+              "end": 171,
+              "id": "0907bbd9-faa4-4fe8-b9d1-1a43ff54f28f"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "410c0c89-70ea-4471-99ec-11c099be6c00"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 8,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.3462,
+      "id": "9093365f-8194-4cbf-b729-c438eefe003e",
+      "page": 4,
+      "bbox": {
+        "x1": 67,
+        "y1": 652,
+        "x2": 420,
+        "y2": 756
+      },
+      "confidence": 0.9437186121940613,
+      "spans": [
+        {
+          "page": 4,
+          "bbox": {
+            "x1": 67,
+            "y1": 652,
+            "x2": 420,
+            "y2": 756
+          }
+        }
+      ]
+    },
+    {
+      "text": "18 Sprawozdanie Izby Przemysłowo-Handlowej w Poznaniu. Poznań 1922, s. 21, cyt.: „… zaopatrzenie cukrowni w weqiel na kampanie 1919 - 20 r. było zupełnie niewystarczające i tak dalece opóźnione, że cukrownie rozpoczeły kampanie dopiero w czasie, w którym zazwyczaj kampania była już ukończona. Skutkiem tego wiele buraków zupełnie zgniło, zaś reszta z powodu zmarznięcia i nagnicia wydała bardzo mało cukru\".",
+      "references": [
+        {
+          "text": "Sprawozdanie Izby Przemysłowo-Handlowej w Poznaniu. Poznań 1922, s. 21,",
+          "confidence": 0.9999483823776245,
+          "start": 3,
+          "end": 74,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Sprawozdanie Izby Przemysłowo-Handlowej w Poznaniu.",
+              "confidence": 0.9995138645172119,
+              "start": 3,
+              "end": 54,
+              "id": "292a3191-e18c-43f8-bd96-51e1e872e3a4"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9986405968666077,
+              "start": 55,
+              "end": 61,
+              "id": "21d5c617-1ddd-4a19-aac8-4550f671fddc"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1922",
+              "confidence": 0.9997426867485046,
+              "start": 62,
+              "end": 66,
+              "id": "edc5418b-b6c8-4606-be4e-674774dbf7aa"
+            },
+            {
+              "label": "Pages",
+              "text": "21,",
+              "confidence": 0.9984330534934998,
+              "start": 71,
+              "end": 74,
+              "id": "3eb638e6-a2e2-47af-8d79-0db7ec4f1c25"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "e9b02207-b524-4322-a0d2-c29a7d3cd04c"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1976,
+      "id": "af87f045-76fd-4601-982f-1f1602e57763",
+      "page": 4,
+      "bbox": {
+        "x1": 67,
+        "y1": 652,
+        "x2": 420,
+        "y2": 756
+      },
+      "confidence": 0.9437186121940613,
+      "spans": [
+        {
+          "page": 4,
+          "bbox": {
+            "x1": 67,
+            "y1": 652,
+            "x2": 420,
+            "y2": 756
+          }
+        }
+      ]
+    },
+    {
+      "text": "19 Tamże.",
+      "references": [
+        {
+          "text": "Tamże.",
+          "confidence": 0.9999088048934937,
+          "start": 3,
+          "end": 9,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "74d60b54-138b-449d-97cd-43ea3dbd61eb"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "7244bd30-3f8f-44da-9eaf-e9779b60393e",
+          "inferred_from": "e9b02207-b524-4322-a0d2-c29a7d3cd04c",
+          "inference_left_out": [
+            {
+              "label": "Pages",
+              "text": "21,"
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "74d60b54-138b-449d-97cd-43ea3dbd61eb"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9986405968666077,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1922",
+              "confidence": 0.9997426867485046,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Title",
+              "text": "Sprawozdanie Izby Przemysłowo-Handlowej w Poznaniu.",
+              "confidence": 0.9995138645172119,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 5,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1964,
+      "id": "e0aa0e73-61dc-4a68-8e59-5d97f6b61861",
+      "page": 4,
+      "bbox": {
+        "x1": 67,
+        "y1": 652,
+        "x2": 420,
+        "y2": 756
+      },
+      "confidence": 0.9437186121940613,
+      "spans": [
+        {
+          "page": 4,
+          "bbox": {
+            "x1": 67,
+            "y1": 652,
+            "x2": 420,
+            "y2": 756
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "Sprawozdanie Izby Przemysłowo-Handlowej w Poznaniu.",
+          "confidence": 0.9995138645172119,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "PublicationPlace",
+          "text": "Poznań",
+          "confidence": 0.9986405968666077,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "PublicationYear",
+          "text": "1922",
+          "confidence": 0.9997426867485046,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "20 Przemysł cukrowniczy..., jw., s. 60 — 61.",
+      "references": [
+        {
+          "text": "Przemysł cukrowniczy..., jw., s. 60 — 61.",
+          "confidence": 0.9999860525131226,
+          "start": 3,
+          "end": 44,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Przemysł cukrowniczy...",
+              "confidence": 0.9988301396369934,
+              "start": 3,
+              "end": 26,
+              "id": "d315a8a3-ffc8-4215-9ed6-83de7d0ca666"
+            },
+            {
+              "label": "Pages",
+              "text": "60 — 61",
+              "confidence": 0.9976442456245422,
+              "start": 36,
+              "end": 43,
+              "id": "12edbf3e-3c12-496a-945c-3298a63da3ad"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "2f62e91f-9c99-4c19-81d2-ad0d8b6bed8a"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1963,
+      "id": "35293bb5-ace4-4628-9ae0-6ccf3944c659",
+      "page": 5,
+      "bbox": {
+        "x1": 70,
+        "y1": 730,
+        "x2": 226,
+        "y2": 754
+      },
+      "confidence": 0.8025153875350952,
+      "spans": [
+        {
+          "page": 5,
+          "bbox": {
+            "x1": 70,
+            "y1": 730,
+            "x2": 226,
+            "y2": 754
+          }
+        }
+      ]
+    },
+    {
+      "text": "21 Tamże.",
+      "references": [
+        {
+          "text": "Tamże.",
+          "confidence": 0.9999158382415771,
+          "start": 3,
+          "end": 9,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "f765eb01-0cc0-4d58-86d1-fa09d326f65f"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "dea13f76-36c4-4167-838f-a64c763ba275",
+          "inferred_from": "2f62e91f-9c99-4c19-81d2-ad0d8b6bed8a",
+          "inference_left_out": [
+            {
+              "label": "Pages",
+              "text": "60 — 61"
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "f765eb01-0cc0-4d58-86d1-fa09d326f65f"
+            },
+            {
+              "label": "Title",
+              "text": "Przemysł cukrowniczy...",
+              "confidence": 0.9988301396369934,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1961,
+      "id": "960f4ef1-d508-461d-8bb5-a40335f4548c",
+      "page": 5,
+      "bbox": {
+        "x1": 70,
+        "y1": 730,
+        "x2": 226,
+        "y2": 754
+      },
+      "confidence": 0.8025153875350952,
+      "spans": [
+        {
+          "page": 5,
+          "bbox": {
+            "x1": 70,
+            "y1": 730,
+            "x2": 226,
+            "y2": 754
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Title",
+          "text": "Przemysł cukrowniczy...",
+          "confidence": 0.9988301396369934,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "22 W podobnych warunkach rozwijał się także zachodniopolski przemysł młynarski. Przed wojną czołowa role w tym przemysle odgrywały tzw. młyny handlowe, nastawione głównie na produkcje eksportowa. Były one wyposażone w nowoczesne urządzenia, zapewniające im wysoką sprawność przemiału. Młynów handlowych o średniej sprawności około 70 ton na dobę liczono w Wielkopolsce 17, a na Pomorzu 8. Wysoka zdolność produkcyjna młynów w byłym zaborze pruskim zapewniała tej dzielnicy wyróżniające miejsce w porównaniu z młynarstwem innych części Polski. Bezpośrednio po wojnie młynarstwo zachodniej Polski, podobnie jak wszystkie inne przemysły rolne tej dzielnicy, przeżywało poważny kryzys (por. S. Nowakowski, jw., s. 264-265).",
+      "references": [
+        {
+          "text": "S. Nowakowski, jw., s. 264-265",
+          "confidence": 0.999982476234436,
+          "start": 687,
+          "end": 717,
+          "components": [
+            {
+              "label": "Author",
+              "text": "S. Nowakowski",
+              "confidence": 0.9988300204277039,
+              "start": 687,
+              "end": 700,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "S.",
+                  "confidence": 0.995205819606781,
+                  "start": 687,
+                  "end": 689,
+                  "id": "68db5b81-082a-4d56-b1bf-fb3a723bd244"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Nowakowski",
+                  "confidence": 0.9961618185043335,
+                  "start": 690,
+                  "end": 700,
+                  "id": "97511ff3-aa8b-43a6-8885-a0c8842af3e0"
+                }
+              ],
+              "id": "c66a8473-0efa-420f-ac7b-1cc664a19cf1"
+            },
+            {
+              "label": "Pages",
+              "text": "264-265",
+              "confidence": 0.9994753003120422,
+              "start": 710,
+              "end": 717,
+              "id": "0ca85664-9597-4ba2-9717-488282e4dba9"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "d198ff02-a304-4b71-aa15-1e45aea8a966"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 2,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.3463,
+      "id": "360d90ad-c304-42dc-8e9e-44133d1e827d",
+      "page": 6,
+      "bbox": {
+        "x1": 67,
+        "y1": 673,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9214674830436707,
+      "spans": [
+        {
+          "page": 6,
+          "bbox": {
+            "x1": 67,
+            "y1": 673,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "23 WAPP. ZZPPC, sygn. 164: Statut Cukrowni Środa SA i innych.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "e89a52c1-826e-41e0-a587-4590f2991a12",
+      "page": 7,
+      "bbox": {
+        "x1": 68,
+        "y1": 701,
+        "x2": 418,
+        "y2": 757
+      },
+      "confidence": 0.9377558827400208,
+      "spans": [
+        {
+          "page": 7,
+          "bbox": {
+            "x1": 68,
+            "y1": 701,
+            "x2": 418,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "24 Były jednak wyjątki; w niektórych cukrowniach, jak np. w Cukrowni Środa, Cukrowni Kujawy i Cukrowni Tuczno skład zarządu zależał od uznania rady nadzorczej. Statuty tych cukrowni nie wykluczały jednoosobowego zarządu. W praktyce jednak i w tych wymienionych cukrowniach zarządy były paroosobowe.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0989,
+      "id": "08749ed8-9abe-44fa-b9cb-67d7bf2bf31c",
+      "page": 7,
+      "bbox": {
+        "x1": 68,
+        "y1": 701,
+        "x2": 418,
+        "y2": 757
+      },
+      "confidence": 0.9377558827400208,
+      "spans": [
+        {
+          "page": 7,
+          "bbox": {
+            "x1": 68,
+            "y1": 701,
+            "x2": 418,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "25 WAPP. ZZPPC, sygn. 164: Statuty cukrowni ZZPPC.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0983,
+      "id": "af8dd9d1-0f75-4204-b66d-095046b34c2d",
+      "page": 8,
+      "bbox": {
+        "x1": 67,
+        "y1": 566,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9551704525947571,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 67,
+            "y1": 566,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "26 Wyjatek stanowiły cukrownie: SA Nakło i Unisław oraz Sp. z ogr. por. — Witaszyce-Zduny i Spółdz. z ogr. odp. - Gostyń. W wymienionych cukrowniach zarząd wybierany był wprost przez walne zgromadzenie akcjonariuszy lub zebranie udziałowców.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0989,
+      "id": "52f8d065-e007-4ed7-bd2b-8cfc8a46ad16",
+      "page": 8,
+      "bbox": {
+        "x1": 67,
+        "y1": 566,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9551704525947571,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 67,
+            "y1": 566,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "27 Wyiatek stanowiły cukrownie: Nakło SA i Witaszyce — Zduny, Sp. z ogr. por.; w pierwszej ceny buraków cukrowych ustalał zarząd za zgodą rady nadzorczej, a w drugiej - walne zebranie udziałowców (WAPP. ZZPPC, sygn. 164).",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0986,
+      "id": "a1d9cd80-f16b-42f1-b8ae-8a75ebb2516a",
+      "page": 8,
+      "bbox": {
+        "x1": 67,
+        "y1": 566,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9551704525947571,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 67,
+            "y1": 566,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "28 WAPP. ZZPPC, sygn. 164: Statuty cukrowni ZZPPC.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0982,
+      "id": "bcfbb052-964c-4649-8a51-a4dab8ac6f13",
+      "page": 8,
+      "bbox": {
+        "x1": 67,
+        "y1": 566,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9551704525947571,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 67,
+            "y1": 566,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "29 WAPP. ZZPPC, sygn. 164. W Cukrowni Pelplin SA i Witaszyce — Zduny Sp. z ogr. por. — rok obrachunkowy trwał od 1 IV do 31 III; w Cukrowni Gostyń, Spóldz. z ogr. odp. - od 1 V do 30 IV, w Cukrowni Swiecie, Sp. z ogr. por. - od 1 VI do 31 V.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.099,
+      "id": "808fd8eb-7f9c-469f-8709-23c0c240b8ea",
+      "page": 8,
+      "bbox": {
+        "x1": 67,
+        "y1": 566,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9551704525947571,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 67,
+            "y1": 566,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "30 WAPP. ZZPPC, sygn. 164. Statuty Cukrowni Chełmża i Pelplin. Zwołanie walnego zgromadzenia akcjonariuszy lub zebrania udziałowców wymagało dopełnienia pewnych określonych statutem i prawem spółkowym form, w szczególności zaś obowiązku dwukrotnego ogłoszenia terminu zebrania w Monitorze Polskim, w kolejno następujących po sobie 10-dniowych odstępach czasu. Ogłoszenia te umieszczano ponadto w „Gazecie Cukrowniczej” i w jednej z gazet lokalnych.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0995,
+      "id": "2c20c91e-dcc1-49ea-ac32-482c934ea084",
+      "page": 8,
+      "bbox": {
+        "x1": 67,
+        "y1": 566,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9551704525947571,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 67,
+            "y1": 566,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "31 WAPP. ZZPPC, sygn. 164. Statut Cukrowni Chełmża z r. 1931: „Posiadanie jednej do ośmiu akcji daje na walnym zgromadzeniu prawo jednego głosu z każdej posiadanej akcji, posiadanie każdych dwóch akcji - prawo jednego głosu więcej\".",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0986,
+      "id": "2d4e2b66-cf2d-4713-a37c-aab5a06ccd1e",
+      "page": 8,
+      "bbox": {
+        "x1": 67,
+        "y1": 566,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9551704525947571,
+      "spans": [
+        {
+          "page": 8,
+          "bbox": {
+            "x1": 67,
+            "y1": 566,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "32 WAPP. ZZPPC, sygn. 164. Statuty cukrowni ZZPPC.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0988,
+      "id": "c0a630c1-78b0-4566-a4fb-a078d6f50e5d",
+      "page": 9,
+      "bbox": {
+        "x1": 68,
+        "y1": 701,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9273233413696289,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 68,
+            "y1": 701,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "33 Przemysł cukrowniczy zachodniej Polski podług stanu z r. 19201/21, z. I. Poznań 1922, s. 25; S. Werner, Przemysł na Pomorzu i jego przyszłość. Poznań 1935, s. 29; „Gazeta Cukrownicza” 1929, t. LXIV, s. 7 i dalsze.",
+      "references": [
+        {
+          "text": "Przemysł cukrowniczy zachodniej Polski podług stanu z r. 19201/21, z. I. Poznań 1922, s. 25",
+          "confidence": 0.9999879598617554,
+          "start": 3,
+          "end": 94,
+          "components": [
+            {
+              "label": "Title",
+              "text": "Przemysł cukrowniczy zachodniej Polski podług stanu z r",
+              "confidence": 0.9998063445091248,
+              "start": 3,
+              "end": 58,
+              "id": "a91153e8-2d3b-4271-8f0f-8acd0a6c5d7e"
+            },
+            {
+              "label": "Title",
+              "text": "19201/21",
+              "confidence": 0.9995006322860718,
+              "start": 60,
+              "end": 68,
+              "id": "f373d51f-cd8a-4d42-bae0-74218bfda9e0"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9984169006347656,
+              "start": 76,
+              "end": 82,
+              "id": "69139b2d-2c6a-42e1-a732-da67187fe04b"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1922",
+              "confidence": 0.9990014433860779,
+              "start": 83,
+              "end": 87,
+              "id": "f3645403-ac2f-475c-a87a-9ebb77f3b92e"
+            },
+            {
+              "label": "Pages",
+              "text": "25",
+              "confidence": 0.9938126802444458,
+              "start": 92,
+              "end": 94,
+              "id": "86938ea0-d6d9-4c00-97c1-22280673bdd4"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "395ac867-733b-4cbd-952b-594c9275df7c"
+        },
+        {
+          "text": "S. Werner, Przemysł na Pomorzu i jego przyszłość. Poznań 1935, s. 29",
+          "confidence": 0.9999954700469971,
+          "start": 96,
+          "end": 164,
+          "components": [
+            {
+              "label": "Author",
+              "text": "S. Werner",
+              "confidence": 0.9995063543319702,
+              "start": 96,
+              "end": 105,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "S.",
+                  "confidence": 0.9955384135246277,
+                  "start": 96,
+                  "end": 98,
+                  "id": "c9c4cc51-2a58-448f-aee7-bce503f3e084"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Werner",
+                  "confidence": 0.994989812374115,
+                  "start": 99,
+                  "end": 105,
+                  "id": "c46325ae-c2bf-48de-b753-f29c4c86c6aa"
+                }
+              ],
+              "id": "374d1f6a-c50f-48b6-a93a-a749f048fd0a"
+            },
+            {
+              "label": "Title",
+              "text": "Przemysł na Pomorzu i jego przyszłość.",
+              "confidence": 0.9996535778045654,
+              "start": 107,
+              "end": 145,
+              "id": "ffc5c44a-6831-43e2-96b8-c10132437722"
+            },
+            {
+              "label": "PublicationPlace",
+              "text": "Poznań",
+              "confidence": 0.9993357062339783,
+              "start": 146,
+              "end": 152,
+              "id": "13c531b0-473c-4d76-aad1-c49be5bc02f3"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1935",
+              "confidence": 0.999823272228241,
+              "start": 153,
+              "end": 157,
+              "id": "abaa7569-fa7d-4ee1-bdf3-68d9b08ba421"
+            },
+            {
+              "label": "Pages",
+              "text": "29",
+              "confidence": 0.9991300702095032,
+              "start": 162,
+              "end": 164,
+              "id": "59a1e122-f786-41c6-9ea0-417ef5146c4c"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "d251331e-0435-427a-973f-2b31998a3a75"
+        },
+        {
+          "text": "„Gazeta Cukrownicza” 1929, t. LXIV, s. 7 i dalsze",
+          "confidence": 0.9999754428863525,
+          "start": 166,
+          "end": 215,
+          "components": [
+            {
+              "label": "Journal",
+              "text": "„Gazeta Cukrownicza”",
+              "confidence": 0.9961681962013245,
+              "start": 166,
+              "end": 186,
+              "id": "1c4c3135-d39a-4bcb-881a-cb89c6ecf9d5"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1929",
+              "confidence": 0.9995779395103455,
+              "start": 187,
+              "end": 191,
+              "id": "6215cfb3-ba27-422f-8307-1aa2da7445d6"
+            },
+            {
+              "label": "Volume",
+              "text": "LXIV",
+              "confidence": 0.9931315779685974,
+              "start": 196,
+              "end": 200,
+              "id": "0bdf03c8-e691-4b36-b31d-35b5bd3f5563"
+            },
+            {
+              "label": "Pages",
+              "text": "s. 7 i dalsze",
+              "confidence": 0.9982286095619202,
+              "start": 202,
+              "end": 215,
+              "id": "a01e3bce-f553-4593-b41f-a9c4450f2763"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "a2c0736c-353f-48ac-9705-55878042b7a7"
+        }
+      ],
+      "summary": {
+        "ref_count": 3,
+        "total_components": 14,
+        "refs_with_components": 3
+      },
+      "inference_time_seconds": 0.4437,
+      "id": "98db7feb-a4fd-4200-8596-edd8867f275e",
+      "page": 9,
+      "bbox": {
+        "x1": 68,
+        "y1": 701,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9273233413696289,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 68,
+            "y1": 701,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "34 WAPP. ZZPPC, sygn. 165. Ustawa ZPC b. Dzieln. Pruskiej RP, T. z. w Poznaniu.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0985,
+      "id": "68ee06dd-ee1d-4119-9c68-785b6c32c767",
+      "page": 9,
+      "bbox": {
+        "x1": 68,
+        "y1": 701,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9273233413696289,
+      "spans": [
+        {
+          "page": 9,
+          "bbox": {
+            "x1": 68,
+            "y1": 701,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "35 WAPP. ZZPPC, sygn. 165. Ustawa ZZPPC, T. z. w Poznaniu. 86 WAPP. ZZPPC, svqn. 164. W r. 1937/38 wystąpiła z ZZPPC Cukrownia Opalenica SA i zgłosiła swój akces do związku warszawskiego (ZZC). Pośrednia przyczyna tego leżała w tym, że grupa kapitalistów warszawskich związana z ZZC wykupiła główny pakiet akcji tej cukrowni już wcześniej, (głównie z rąk kapitału holenderskiego); bezpośredniej przyczyny jednak nie udało się - w świetle zachowanych dokumentów - ustalić. Jednak sprawę załatwiono w końcu kompromisowo: Cukrownia Opalenica pozostała nadal w ZZPPC, a jej główni akcjonariusze - Broniewski i Pannenko (ten ostatni był prezesem ZZC) zostali dokooptowani do Wydziału ZZPPC.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0994,
+      "id": "82b71185-89df-4116-baf4-ffc334dde9b4",
+      "page": 10,
+      "bbox": {
+        "x1": 68,
+        "y1": 603,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9524029493331909,
+      "spans": [
+        {
+          "page": 10,
+          "bbox": {
+            "x1": 68,
+            "y1": 603,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "37 WAPP. ZZPPC, sygn. 242. Cukrownia Choceń SA należała do ZZPPC w latach 1925/26-1932/33.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0985,
+      "id": "9ac08681-52fa-4597-81db-19f65158a6c8",
+      "page": 10,
+      "bbox": {
+        "x1": 68,
+        "y1": 603,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9524029493331909,
+      "spans": [
+        {
+          "page": 10,
+          "bbox": {
+            "x1": 68,
+            "y1": 603,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "38 Główną przyczyną dla której pertraktacje w tej dziedzinie nie doprowadziły do pozytywnych rezultatów były poważne sprzeczności interesów jakie istniały między cukrowniami Polski zachodniej a cukrowniami innych dzielnic. Te sprzeczności wynikały przede wszystkim z odmiennych warunków produkcji.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0989,
+      "id": "db4ade32-4b80-4448-88fe-352a830d159a",
+      "page": 10,
+      "bbox": {
+        "x1": 68,
+        "y1": 603,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9524029493331909,
+      "spans": [
+        {
+          "page": 10,
+          "bbox": {
+            "x1": 68,
+            "y1": 603,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "39 WAPP. ZZPPC, sygn. 165. Ustawa ZZPPC, T. z. Poznaniu.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0981,
+      "id": "c210440a-195b-48f8-96d9-198d7394f1fb",
+      "page": 10,
+      "bbox": {
+        "x1": 68,
+        "y1": 603,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9524029493331909,
+      "spans": [
+        {
+          "page": 10,
+          "bbox": {
+            "x1": 68,
+            "y1": 603,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "40",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.098,
+      "id": "8415ffee-99d9-44d4-a555-f913789e71a7",
+      "page": 10,
+      "bbox": {
+        "x1": 68,
+        "y1": 603,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9524029493331909,
+      "spans": [
+        {
+          "page": 10,
+          "bbox": {
+            "x1": 68,
+            "y1": 603,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "41 Spośród obszarników należy w pierwszym rzędzie wymienić dra Alfreda i Mieczysława Chłapowskich, Józefa Zychlińskiego, Turno i innych; z przedstawicieli natomiast kapitału finansowego - Natansona, Dra Levy'ego, Broniewskiego i innych.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "da0d2fb8-d61e-4a83-b300-abf3fc766679",
+      "page": 11,
+      "bbox": {
+        "x1": 66,
+        "y1": 682,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9356281161308289,
+      "spans": [
+        {
+          "page": 11,
+          "bbox": {
+            "x1": 66,
+            "y1": 682,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "42 Pierwszym prezydentem Wydziału wybrany został dr Alfred Chłapowski — jeden z głównych założycieli ZZPPC. Po powołaniu go na ambasadora RP we Francji prezydentem ZZPPC został Józef Zychliński — obszarnik i akcjonariusz wielu cukrowni zachodniej Polski. Zychliński piastował to stanowisko bez przerwy od r. 1923 do września 1939 r.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0988,
+      "id": "79ba5a1d-af83-4fdc-8107-a464382bc451",
+      "page": 11,
+      "bbox": {
+        "x1": 66,
+        "y1": 682,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9356281161308289,
+      "spans": [
+        {
+          "page": 11,
+          "bbox": {
+            "x1": 66,
+            "y1": 682,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "43 „Gazeta Cukrownicza” 1920, nr 24. Rozporządzenie o obrocie cukrowym i burakami cukrowymi w województwie poznańskim i pomorskim.",
+      "references": [
+        {
+          "text": "„Gazeta Cukrownicza” 1920, nr 24.",
+          "confidence": 0.9999468326568604,
+          "start": 3,
+          "end": 36,
+          "components": [
+            {
+              "label": "Journal",
+              "text": "„Gazeta Cukrownicza”",
+              "confidence": 0.9976567029953003,
+              "start": 3,
+              "end": 23,
+              "id": "6fea4080-1435-4b23-a7a9-141da7b8c749"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1920",
+              "confidence": 0.9997766613960266,
+              "start": 24,
+              "end": 28,
+              "id": "ee1719fc-0f9f-4d50-b059-f32998a3b66f"
+            },
+            {
+              "label": "Issue",
+              "text": "24.",
+              "confidence": 0.9685559868812561,
+              "start": 33,
+              "end": 36,
+              "id": "376de9fe-c21e-4c2d-b92d-6b3f2eeda4c8"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "72c90a3b-63ac-46f8-b228-8c35c7c30359"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1967,
+      "id": "e389d8f1-33a0-4885-a9b4-ffbbdd4a9132",
+      "page": 12,
+      "bbox": {
+        "x1": 68,
+        "y1": 631,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9526558518409729,
+      "spans": [
+        {
+          "page": 12,
+          "bbox": {
+            "x1": 68,
+            "y1": 631,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "44 „Gazeta Cukrownicza” 1925, nr 21/22, art. W. Osten-Sackena, Stan obecny cukrownictwa w Polsce.",
+      "references": [
+        {
+          "text": "„Gazeta Cukrownicza” 1925, nr 21/22, art.",
+          "confidence": 0.9999634027481079,
+          "start": 3,
+          "end": 44,
+          "components": [
+            {
+              "label": "Journal",
+              "text": "„Gazeta Cukrownicza”",
+              "confidence": 0.9978075623512268,
+              "start": 3,
+              "end": 23,
+              "id": "e10050fc-e939-4205-a9a9-bc5a88d9c00f"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1925",
+              "confidence": 0.9996874332427979,
+              "start": 24,
+              "end": 28,
+              "id": "9d3b0e5d-9895-4fb1-9a05-7dcfc1c651df"
+            },
+            {
+              "label": "Issue",
+              "text": "nr 21/22",
+              "confidence": 0.9866645336151123,
+              "start": 30,
+              "end": 38,
+              "id": "8ab27753-1780-490c-8e0e-8a6492cdb366"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "b0538bb1-d666-4800-857d-b37465cda2a1"
+        },
+        {
+          "text": "W. Osten-Sackena, Stan obecny cukrownictwa w Polsce.",
+          "confidence": 0.9999701976776123,
+          "start": 45,
+          "end": 97,
+          "components": [
+            {
+              "label": "Author",
+              "text": "W. Osten-Sackena",
+              "confidence": 0.999455988407135,
+              "start": 45,
+              "end": 61,
+              "names": [
+                {
+                  "label": "FirstName",
+                  "text": "W.",
+                  "confidence": 0.9937498569488525,
+                  "start": 45,
+                  "end": 47,
+                  "id": "810b8214-81b3-4350-86cf-08aabc3c8770"
+                },
+                {
+                  "label": "LastName",
+                  "text": "Osten-Sackena",
+                  "confidence": 0.9947940707206726,
+                  "start": 48,
+                  "end": 61,
+                  "id": "246868e2-883d-4cb9-b2f7-3ff6bc849a06"
+                }
+              ],
+              "id": "d62bbc46-f124-4c0f-bdbc-b833d1d4fbef"
+            },
+            {
+              "label": "Title",
+              "text": "Stan obecny cukrownictwa w Polsce",
+              "confidence": 0.9996629953384399,
+              "start": 63,
+              "end": 96,
+              "id": "ea761cd1-57ef-4bd8-92bc-d2bdddbc3651"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "f7cbac4e-4d70-4dd7-93e8-9b45387decf9"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 5,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.345,
+      "id": "780133c5-b916-439a-8b61-8021794d7b61",
+      "page": 12,
+      "bbox": {
+        "x1": 68,
+        "y1": 631,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9526558518409729,
+      "spans": [
+        {
+          "page": 12,
+          "bbox": {
+            "x1": 68,
+            "y1": 631,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "45 WAPP. ZZPPC, sygn 1. Protokoły walnych zebrań ZZPPC.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "d14e6a50-8b9d-482a-8844-47a32b6809a5",
+      "page": 12,
+      "bbox": {
+        "x1": 68,
+        "y1": 631,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9526558518409729,
+      "spans": [
+        {
+          "page": 12,
+          "bbox": {
+            "x1": 68,
+            "y1": 631,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "46 AAN Warszawa, ZZC. sygn, 127. Umowa kartelowa ZZPPC z 1 VII 1929 r., art. I.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0981,
+      "id": "b27d2e8e-80f6-4aca-aaa8-91fada9d3604",
+      "page": 12,
+      "bbox": {
+        "x1": 68,
+        "y1": 631,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9526558518409729,
+      "spans": [
+        {
+          "page": 12,
+          "bbox": {
+            "x1": 68,
+            "y1": 631,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "47 Tamże, art. III: „Członek kartelu oddaje związkowi nieodwołalnie swe wyłączne prawo rozporządzania wszelkiego rodzaju cukrem, wytworzonym przez siebie - - i przyznaje mu prawo do powierzania zbytu tego cukru osobom trzecim. Tym samym członek zrzeka się bez zastrzeżeń na rzecz Związku rawa swobodnego rozporządzania cukrem wszelkiego rodzaju, wytworzonym przez siebie - - i zobowiązuje się cukru tego nie zastawiać, ani też innych czynności prawnych co do niego nie dokonywać\".",
+      "references": [
+        {
+          "text": "Tamże, art. III",
+          "confidence": 0.9765895009040833,
+          "start": 3,
+          "end": 18,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9851247072219849,
+              "start": 3,
+              "end": 8,
+              "id": "7c46fd37-3553-4980-88f0-d3c7639a6440"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "f50e8865-7f05-4b1f-9636-dfefe1438ecd",
+          "inferred_from": "f7cbac4e-4d70-4dd7-93e8-9b45387decf9",
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "W. Osten-Sackena",
+              "confidence": 0.999455988407135,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9851247072219849,
+              "start": 3,
+              "end": 8,
+              "id": "7c46fd37-3553-4980-88f0-d3c7639a6440"
+            },
+            {
+              "label": "Title",
+              "text": "Stan obecny cukrownictwa w Polsce",
+              "confidence": 0.9996629953384399,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1969,
+      "id": "db62c69b-ad26-4373-b586-a2327c992d55",
+      "page": 12,
+      "bbox": {
+        "x1": 68,
+        "y1": 631,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9526558518409729,
+      "spans": [
+        {
+          "page": 12,
+          "bbox": {
+            "x1": 68,
+            "y1": 631,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "W. Osten-Sackena",
+          "confidence": 0.999455988407135,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Stan obecny cukrownictwa w Polsce",
+          "confidence": 0.9996629953384399,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "48 AAN Warszawa, ZZC, sygn. 127. Umowa kartelowa ZZPPC. art. XX, XXXVI.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0981,
+      "id": "3f19eeab-af03-4ba9-a427-e7fe6aef4d41",
+      "page": 12,
+      "bbox": {
+        "x1": 68,
+        "y1": 631,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9526558518409729,
+      "spans": [
+        {
+          "page": 12,
+          "bbox": {
+            "x1": 68,
+            "y1": 631,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "49 Tamże, art. X.",
+      "references": [
+        {
+          "text": "Tamże, art. X.",
+          "confidence": 0.9999635219573975,
+          "start": 3,
+          "end": 17,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9805691242218018,
+              "start": 3,
+              "end": 8,
+              "id": "6b3b96f4-841b-4dac-aacd-c34a354cce1e"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "6c19f93d-ed9b-4f65-a636-5c3dc92061cf",
+          "inferred_from": "f7cbac4e-4d70-4dd7-93e8-9b45387decf9",
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "W. Osten-Sackena",
+              "confidence": 0.999455988407135,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9805691242218018,
+              "start": 3,
+              "end": 8,
+              "id": "6b3b96f4-841b-4dac-aacd-c34a354cce1e"
+            },
+            {
+              "label": "Title",
+              "text": "Stan obecny cukrownictwa w Polsce",
+              "confidence": 0.9996629953384399,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1959,
+      "id": "5d69ad63-47ca-4679-a733-90b68baa3ebb",
+      "page": 12,
+      "bbox": {
+        "x1": 68,
+        "y1": 631,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9526558518409729,
+      "spans": [
+        {
+          "page": 12,
+          "bbox": {
+            "x1": 68,
+            "y1": 631,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "W. Osten-Sackena",
+          "confidence": 0.999455988407135,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Stan obecny cukrownictwa w Polsce",
+          "confidence": 0.9996629953384399,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "50 Tamże, art. VIII.",
+      "references": [
+        {
+          "text": "Tamże, art. VIII.",
+          "confidence": 0.9999734163284302,
+          "start": 3,
+          "end": 20,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9816552400588989,
+              "start": 3,
+              "end": 8,
+              "id": "88cac2c8-dc35-48a2-af8e-4319954562b6"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "8c3ee95a-41d4-4c63-8772-d3686ff37f8f",
+          "inferred_from": "f7cbac4e-4d70-4dd7-93e8-9b45387decf9",
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "W. Osten-Sackena",
+              "confidence": 0.999455988407135,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9816552400588989,
+              "start": 3,
+              "end": 8,
+              "id": "88cac2c8-dc35-48a2-af8e-4319954562b6"
+            },
+            {
+              "label": "Title",
+              "text": "Stan obecny cukrownictwa w Polsce",
+              "confidence": 0.9996629953384399,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1965,
+      "id": "83ccac6c-43ca-4bbb-9a77-e52d0005e095",
+      "page": 13,
+      "bbox": {
+        "x1": 71,
+        "y1": 689,
+        "x2": 369,
+        "y2": 756
+      },
+      "confidence": 0.937637984752655,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 71,
+            "y1": 689,
+            "x2": 369,
+            "y2": 756
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "W. Osten-Sackena",
+          "confidence": 0.999455988407135,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Stan obecny cukrownictwa w Polsce",
+          "confidence": 0.9996629953384399,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "51 Tamże, art. IX; por. WAPP. ZZPPC, sygn. 40 i AAN Warszawa, ZZC, sygn. 135, s. 33.",
+      "references": [
+        {
+          "text": "Tamże, art. IX",
+          "confidence": 0.9450305104255676,
+          "start": 3,
+          "end": 17,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9858332872390747,
+              "start": 3,
+              "end": 8,
+              "id": "6d0fd10e-8b48-47ca-b736-88e92547b805"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "36102371-7d47-4fbe-8eb6-d6b92614551a",
+          "inferred_from": "f7cbac4e-4d70-4dd7-93e8-9b45387decf9",
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "W. Osten-Sackena",
+              "confidence": 0.999455988407135,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9858332872390747,
+              "start": 3,
+              "end": 8,
+              "id": "6d0fd10e-8b48-47ca-b736-88e92547b805"
+            },
+            {
+              "label": "Title",
+              "text": "Stan obecny cukrownictwa w Polsce",
+              "confidence": 0.9996629953384399,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1965,
+      "id": "cc00b25a-c76c-498d-b474-085870a097ab",
+      "page": 13,
+      "bbox": {
+        "x1": 71,
+        "y1": 689,
+        "x2": 369,
+        "y2": 756
+      },
+      "confidence": 0.937637984752655,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 71,
+            "y1": 689,
+            "x2": 369,
+            "y2": 756
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "W. Osten-Sackena",
+          "confidence": 0.999455988407135,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Stan obecny cukrownictwa w Polsce",
+          "confidence": 0.9996629953384399,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "52 WAPP. ZZPPC, sygn. 40; por. WAPP. ZZPPC, sygn. 8.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0981,
+      "id": "1d5a5735-b8db-4b3f-bb73-3ed9dd3ce8ff",
+      "page": 13,
+      "bbox": {
+        "x1": 71,
+        "y1": 689,
+        "x2": 369,
+        "y2": 756
+      },
+      "confidence": 0.937637984752655,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 71,
+            "y1": 689,
+            "x2": 369,
+            "y2": 756
+          }
+        }
+      ]
+    },
+    {
+      "text": "53 WAPP. ZZPPC, sygn. 40; por. AAN Warszawa, ZZC, sygn. 127.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0977,
+      "id": "410d54c7-5602-4a16-a70c-33ad94f17f6d",
+      "page": 13,
+      "bbox": {
+        "x1": 71,
+        "y1": 689,
+        "x2": 369,
+        "y2": 756
+      },
+      "confidence": 0.937637984752655,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 71,
+            "y1": 689,
+            "x2": 369,
+            "y2": 756
+          }
+        }
+      ]
+    },
+    {
+      "text": "54 Tamże.",
+      "references": [
+        {
+          "text": "Tamże.",
+          "confidence": 0.9999037981033325,
+          "start": 3,
+          "end": 9,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "074c6121-2d69-45a5-b825-3aa8a87afe52"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "25c4c34f-621a-425b-9b7d-ad6a64f8bfbd",
+          "inferred_from": "f7cbac4e-4d70-4dd7-93e8-9b45387decf9",
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "W. Osten-Sackena",
+              "confidence": 0.999455988407135,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "074c6121-2d69-45a5-b825-3aa8a87afe52"
+            },
+            {
+              "label": "Title",
+              "text": "Stan obecny cukrownictwa w Polsce",
+              "confidence": 0.9996629953384399,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1963,
+      "id": "28cc2460-bc03-4881-b47e-48c479105116",
+      "page": 13,
+      "bbox": {
+        "x1": 71,
+        "y1": 689,
+        "x2": 369,
+        "y2": 756
+      },
+      "confidence": 0.937637984752655,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 71,
+            "y1": 689,
+            "x2": 369,
+            "y2": 756
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "W. Osten-Sackena",
+          "confidence": 0.999455988407135,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Stan obecny cukrownictwa w Polsce",
+          "confidence": 0.9996629953384399,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "55 AAN Warszawa, ZZC, sygn. 127. Umowa kartelowa ZZPPC, art. VII.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0981,
+      "id": "1b443703-7704-4680-8cc5-bdc4e04a09ff",
+      "page": 13,
+      "bbox": {
+        "x1": 71,
+        "y1": 689,
+        "x2": 369,
+        "y2": 756
+      },
+      "confidence": 0.937637984752655,
+      "spans": [
+        {
+          "page": 13,
+          "bbox": {
+            "x1": 71,
+            "y1": 689,
+            "x2": 369,
+            "y2": 756
+          }
+        }
+      ]
+    },
+    {
+      "text": "66 W przypadku naruszenia umowy przez członka kartelu, wydział nakładał na winnego — po uprzednim wysłuchaniu odpowiedniej komisji — karę konwencjonalną. Ukarana cukrownia mogła odwołać się do sądu rozjemczego, którego orzeczenie było ostateczne.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0987,
+      "id": "3df3fdf9-9431-44e4-a416-4f44bd07e0aa",
+      "page": 14,
+      "bbox": {
+        "x1": 67,
+        "y1": 722,
+        "x2": 418,
+        "y2": 757
+      },
+      "confidence": 0.8599694967269897,
+      "spans": [
+        {
+          "page": 14,
+          "bbox": {
+            "x1": 67,
+            "y1": 722,
+            "x2": 418,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "57 Związek Zawodowy Cukrowni byłego Królestwa Polskiego założony został w r. 1906. Szerszą działalność związek ten rozwinał dopiero w r. 1921, czyli po zniesieniu państwowego monopolu cukrem i zaprowadzeniu wolnego handlu cukrem. Wówczas powstało przy ZZC tzw. Centralne Biuro Sprzedaży, Zadaniem tego biura, stanowiącego zalążek przyszłego kartelu, była scentralizowana sprzedaż cukru zrzeszonych w ZZC cukrowni. W r. 1924 wspomniane wyżej Biuro Sprzedaży zostało przekształone w kartel pod nazwa Spółki Handlowej Cukrowni Związkowych (SHC). Wymieniona spółka prowadziła na własny lub komisowy rachunek handel cukrem i innymi produktami oraz materiałami związanymi z przemysłem cukrowniczym. Do ZZC jako organizacji cukrowniczej o charakterze zawodowo-reprezentacyjnym należały prawie wszystkie cukrownie byłej Kongresówki, Małopolski i Słąska (Chybie), Natomiast do SHC jako organizacji o charakterze kartelowym część cukrowni ZZC, posiadających własne organizacje sprzedaży cukru, nie przystąpiła. W ten sposób w strukturze organizacyjnej cukrowni zachodnich i pozostałych w krąju istniała poważna różnica. Przynależność bowiem do ZZPPC, jako organizacji zawodowo-reprezentacyjnej, pociągała za sobą jednocześnie przymus należenia do kartelu ZZPPC. Jak wynika z tego, ZZPPC posiadał dwoisty charakter: zawodowy i kartelowy. Przynależność natomiast do ZZC nie pociągała za sobą obowiązku wstąpienia do kartelu SHC. W związku z tym sprawy dotyczące reprezentacji interesów całego polskiego cukrownictwa, a w szczególności prowadzenia jednolitej polityki w dziedzinie najważniejszej - jak ceny cukru - uzgadniane były na terenie Rady Naczelnej pomiędzy ZZPPC i ZZC w drodze zawieranych corocznie względnie na dłuższe okresy tzw. konwencji międzyzwiązkowych. Natomiast sprawy o charakterze ściśle technicznohandlowym, w szczególności zaś sprawa powierzenia Bankowi Cukrownictwa komisowej sprzedaży cukru skartelizowanych cukrowni, tzn. prowadzących sprzedaż cukru poprzez kartele a nie we własnym zakresie, regulowane były również na terenie Rady Naczelnej PPC, lecz tym razem już pomiędzy ZZPPC jako kartelem - z jednej strony, a SHC - z drugiej. Po r. 1930 porozumienia pomiedzy obu wymienionymi kartelami nosiły nazwę umów handlowych, które miały na celu - jak mówi jedna z nich „zorqanizowanie najracjonalniejszej gospodarki cukrem przez scentralizowanie handlu cukrem”. („Gazeta Cukrownicza” 1929, t. LXIV, s. 7; „Gazeta Cukrownicza” 1924, s. 448).",
+      "references": [
+        {
+          "text": "Gazeta Cukrownicza” 1929, t. LXIV, s. 7",
+          "confidence": 0.9999841451644897,
+          "start": 2376,
+          "end": 2415,
+          "components": [
+            {
+              "label": "PublicationYear",
+              "text": "1929",
+              "confidence": 0.9995724558830261,
+              "start": 2396,
+              "end": 2400,
+              "id": "ee30a695-6499-40e2-8f7d-db44560138fd"
+            },
+            {
+              "label": "Volume",
+              "text": "LXIV",
+              "confidence": 0.9944190382957458,
+              "start": 2405,
+              "end": 2409,
+              "id": "ad2ea7b1-16f9-458b-97b7-b954a70bfe29"
+            },
+            {
+              "label": "Pages",
+              "text": "7",
+              "confidence": 0.9961026906967163,
+              "start": 2414,
+              "end": 2415,
+              "id": "4a5cc6b0-53f7-4239-b70e-46736d19989a"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "3426bd02-d9fd-4ba6-9460-3d2d1c7e638a"
+        },
+        {
+          "text": "„Gazeta Cukrownicza” 1924, s. 448)",
+          "confidence": 0.999955415725708,
+          "start": 2417,
+          "end": 2451,
+          "components": [
+            {
+              "label": "Journal",
+              "text": "„Gazeta Cukrownicza”",
+              "confidence": 0.9973145127296448,
+              "start": 2417,
+              "end": 2437,
+              "id": "e2b0e44a-267c-4805-a501-8417634b13cc"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1924",
+              "confidence": 0.9997379183769226,
+              "start": 2438,
+              "end": 2442,
+              "id": "2fdf6412-511b-42e3-98f9-ca640df5010b"
+            },
+            {
+              "label": "Pages",
+              "text": "448)",
+              "confidence": 0.9995104074478149,
+              "start": 2447,
+              "end": 2451,
+              "id": "b9fbddb6-ca80-40a7-9eed-2350065b1be1"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "9f46d543-a348-4b08-87b7-8611d275b7cf"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 6,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.6945,
+      "id": "32e68f0b-bec6-46ef-8428-c4b4a63bb998",
+      "page": 15,
+      "bbox": {
+        "x1": 67,
+        "y1": 444,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9561172127723694,
+      "spans": [
+        {
+          "page": 15,
+          "bbox": {
+            "x1": 67,
+            "y1": 444,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "58 AAN Warszawa, ZZC, sygn. 124. Układ międzyzwiązkowy w sprawie powołania Rady Naczelnej PPC z dn. 8 IX 1922 r.; „Gazeta Cukrownicza“ 1924, s. 448; „Gazeta Cukrownicza” 1929, t. LXIV, s. 7.",
+      "references": [
+        {
+          "text": "s. 448",
+          "confidence": 0.8406807780265808,
+          "start": 141,
+          "end": 147,
+          "components": [
+            {
+              "label": "Pages",
+              "text": "448",
+              "confidence": 0.9990830421447754,
+              "start": 144,
+              "end": 147,
+              "id": "06f34133-ac17-44f1-aa9b-82ed87c8eb04"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "2f2ae999-adc0-495b-9d08-f05b77e319fb"
+        },
+        {
+          "text": "„Gazeta Cukrownicza” 1929, t. LXIV, s. 7.",
+          "confidence": 0.9986953139305115,
+          "start": 149,
+          "end": 190,
+          "components": [
+            {
+              "label": "Journal",
+              "text": "„Gazeta Cukrownicza”",
+              "confidence": 0.9962982535362244,
+              "start": 149,
+              "end": 169,
+              "id": "002b4c06-71fe-4cfb-9481-3974bdf882d0"
+            },
+            {
+              "label": "PublicationYear",
+              "text": "1929",
+              "confidence": 0.9996015429496765,
+              "start": 170,
+              "end": 174,
+              "id": "87b1d95a-fe07-40c6-8287-2cac5467f2c0"
+            },
+            {
+              "label": "Volume",
+              "text": "LXIV",
+              "confidence": 0.9950200319290161,
+              "start": 179,
+              "end": 183,
+              "id": "5006e268-2da3-4a09-9053-505e2945cc90"
+            },
+            {
+              "label": "Pages",
+              "text": "7.",
+              "confidence": 0.9973384737968445,
+              "start": 188,
+              "end": 190,
+              "id": "171013fb-bbfc-4552-9d45-32979a45e0d1"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "ec0b4b93-5f94-486e-9274-80e8d192ef83"
+        }
+      ],
+      "summary": {
+        "ref_count": 2,
+        "total_components": 5,
+        "refs_with_components": 2
+      },
+      "inference_time_seconds": 0.2948,
+      "id": "4348d721-bc39-430a-a615-5d83581bd2f9",
+      "page": 15,
+      "bbox": {
+        "x1": 67,
+        "y1": 444,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9561172127723694,
+      "spans": [
+        {
+          "page": 15,
+          "bbox": {
+            "x1": 67,
+            "y1": 444,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "59 AAN Warszawa, ZZC, sygn. 124: „Jednomyślne uchwały obowiązują układające się Związki. Związki zobowiązują się uchwały te wykonywać i wprowadzać w życie wszystkimi rozporządzalnymi środkami” (pkt. 4 układu). Por. AAN Warszawa, ZZC,, sygn. 127. Regulamin Rady Naczelnej PPC.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0986,
+      "id": "42a8f31c-278f-4a17-93da-7726e8e512d8",
+      "page": 15,
+      "bbox": {
+        "x1": 67,
+        "y1": 444,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9561172127723694,
+      "spans": [
+        {
+          "page": 15,
+          "bbox": {
+            "x1": 67,
+            "y1": 444,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "60 WAPP. ZZPPC. Konwencje międzyzwiązkowe: por. WAPP, Banie Cukrownictwa, sygn. 75, s. 162.",
+      "references": [
+        {
+          "text": "WAPP, Banie Cukrownictwa, sygn. 75, s. 162",
+          "confidence": 0.9999358654022217,
+          "start": 48,
+          "end": 90,
+          "components": [
+            {
+              "label": "Author",
+              "text": "WAPP",
+              "confidence": 0.9983924031257629,
+              "start": 48,
+              "end": 52,
+              "names": [
+                {
+                  "label": "LastName",
+                  "text": "WAPP",
+                  "confidence": 0.9763012528419495,
+                  "start": 48,
+                  "end": 52,
+                  "id": "5e750a14-b02f-489a-a523-206efb6253df"
+                }
+              ],
+              "id": "04a99184-7a74-4323-8bfb-e08b5c6972cd"
+            },
+            {
+              "label": "Title",
+              "text": "Banie Cukrownictwa",
+              "confidence": 0.9990424513816833,
+              "start": 54,
+              "end": 72,
+              "id": "60e824d0-2c61-47ff-ab38-21cc44ac9b52"
+            },
+            {
+              "label": "Pages",
+              "text": "162",
+              "confidence": 0.998646080493927,
+              "start": 87,
+              "end": 90,
+              "id": "1f43cfa5-6bea-410a-96aa-81b058bfa475"
+            }
+          ],
+          "citation_type": "normal",
+          "id": "f57c7050-c1c4-4e75-82db-34ebc2ddd415"
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 3,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.2474,
+      "id": "6f81cfa5-82e3-4e16-aeee-b6d00219bfa1",
+      "page": 15,
+      "bbox": {
+        "x1": 67,
+        "y1": 444,
+        "x2": 419,
+        "y2": 757
+      },
+      "confidence": 0.9561172127723694,
+      "spans": [
+        {
+          "page": 15,
+          "bbox": {
+            "x1": 67,
+            "y1": 444,
+            "x2": 419,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "61 Tamże.",
+      "references": [
+        {
+          "text": "Tamże.",
+          "confidence": 0.9999090433120728,
+          "start": 3,
+          "end": 9,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "78e003d9-0f0e-497b-9d16-c184108b57e6"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "22bbd2ac-8754-4c46-a9d5-ac19f8fb2bd0",
+          "inferred_from": "f57c7050-c1c4-4e75-82db-34ebc2ddd415",
+          "inference_left_out": [
+            {
+              "label": "Pages",
+              "text": "162"
+            }
+          ],
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "WAPP",
+              "confidence": 0.9983924031257629,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "78e003d9-0f0e-497b-9d16-c184108b57e6"
+            },
+            {
+              "label": "Title",
+              "text": "Banie Cukrownictwa",
+              "confidence": 0.9990424513816833,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1962,
+      "id": "fe627531-96fb-4bc4-93fc-558bc45668a2",
+      "page": 16,
+      "bbox": {
+        "x1": 68,
+        "y1": 671,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9247379899024963,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 68,
+            "y1": 671,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "WAPP",
+          "confidence": 0.9983924031257629,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Banie Cukrownictwa",
+          "confidence": 0.9990424513816833,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "62 ANN Warszawa, ZZC, sygn. 127. Regulamin Rady Naczelnej PPC z dn. 23 V 1928 r., art. X.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0978,
+      "id": "38163eef-3137-4a59-9a66-b71637c41358",
+      "page": 16,
+      "bbox": {
+        "x1": 68,
+        "y1": 671,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9247379899024963,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 68,
+            "y1": 671,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "63 Tamże.",
+      "references": [
+        {
+          "text": "Tamże.",
+          "confidence": 0.9999042749404907,
+          "start": 3,
+          "end": 9,
+          "components": [
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "544b0afc-4c9d-452a-8731-e82063a9a4d8"
+            }
+          ],
+          "citation_type": "ibidem",
+          "id": "dd785fa1-0b4d-49e5-9931-92d85544ae9e",
+          "inferred_from": "f57c7050-c1c4-4e75-82db-34ebc2ddd415",
+          "components_inferred": [
+            {
+              "label": "Author",
+              "text": "WAPP",
+              "confidence": 0.9983924031257629,
+              "inferred": true,
+              "inference_type": "ibidem"
+            },
+            {
+              "label": "Ibidem",
+              "text": "Tamże",
+              "confidence": 0.9917888045310974,
+              "start": 3,
+              "end": 8,
+              "id": "544b0afc-4c9d-452a-8731-e82063a9a4d8"
+            },
+            {
+              "label": "Title",
+              "text": "Banie Cukrownictwa",
+              "confidence": 0.9990424513816833,
+              "inferred": true,
+              "inference_type": "ibidem"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "ref_count": 1,
+        "total_components": 4,
+        "refs_with_components": 1
+      },
+      "inference_time_seconds": 0.1961,
+      "id": "1817768e-786b-4e11-b2f4-62ccc27e8a32",
+      "page": 16,
+      "bbox": {
+        "x1": 68,
+        "y1": 671,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9247379899024963,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 68,
+            "y1": 671,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ],
+      "inferred_components": [
+        {
+          "label": "Author",
+          "text": "WAPP",
+          "confidence": 0.9983924031257629,
+          "inferred": true,
+          "inference_type": "ibidem"
+        },
+        {
+          "label": "Title",
+          "text": "Banie Cukrownictwa",
+          "confidence": 0.9990424513816833,
+          "inferred": true,
+          "inference_type": "ibidem"
+        }
+      ]
+    },
+    {
+      "text": "64 AAN Warszawa, sygn. 124. Układ międzyzwiązkowy w sprawie powołania Rady Naczelnej PPC, pkt. 5.",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0981,
+      "id": "d77bea84-2b52-4815-9a6f-1204b50b6c90",
+      "page": 16,
+      "bbox": {
+        "x1": 68,
+        "y1": 671,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9247379899024963,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 68,
+            "y1": 671,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    },
+    {
+      "text": "65 „Celem — współdziałania dla zapewnienia rozwoju przemysłowi cukrowniczemu i osiągnięcia najracjonalniejszej gospodarki cukrem\" (Konwencja międzyzwiązkowa z r. 1932/33).",
+      "references": [],
+      "summary": {
+        "ref_count": 0,
+        "total_components": 0,
+        "refs_with_components": 0
+      },
+      "inference_time_seconds": 0.0984,
+      "id": "fa5ead9a-1434-4c58-82c2-dc82fd0e6bb7",
+      "page": 16,
+      "bbox": {
+        "x1": 68,
+        "y1": 671,
+        "x2": 420,
+        "y2": 757
+      },
+      "confidence": 0.9247379899024963,
+      "spans": [
+        {
+          "page": 16,
+          "bbox": {
+            "x1": 68,
+            "y1": 671,
+            "x2": 420,
+            "y2": 757
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "input_file": "wykretowicz-1962.pdf",
+    "total_footnotes_processed": 60,
+    "total_references_detected": 39,
+    "total_components_extracted": 147,
+    "references_with_components": 39,
+    "footnotes_with_inference": 12,
+    "total_inferred_components": 37,
+    "citation_type_distribution": {
+      "normal": 27,
+      "ibidem": 12,
+      "opus_citatum": 0
+    },
+    "references_split_multi_work": 0,
+    "processing_date": "2026-12-08T17:39:54.652051",
+    "processing_time_seconds": 33.8,
+    "od_inference_time_seconds": 0.4551,
+    "ocr_inference_time_seconds": 22.0443,
+    "models_used": [
+      "YOLOv8",
+      "Enhanced_NER_Reference_BERT",
+      "Enhanced_NER_Component_BERT"
+    ],
+    "debug_mode": false,
+    "structure": "enhanced_hierarchical_references_with_citation_type_classification_and_author_matching",
+    "version": "2.0",
+    "success_rates": {
+      "footnote_detection": "60 footnotes",
+      "reference_detection": "39 references",
+      "component_extraction": "147 components",
+      "component_coverage": "39/39 (100.0%)",
+      "enhanced_processing": "12 ibidem + 0 opus citatum with 37 inferred components"
+    }
+  }
+}
